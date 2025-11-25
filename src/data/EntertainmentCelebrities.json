@@ -1,0 +1,753 @@
+[
+  {
+    "id": 1,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major Hollywood movie studio announces it will only produce sequels to films released between 1980 and 1983."
+  },
+  {
+    "id": 2,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous musician releases a triple album composed entirely of highly detailed sound effects of someone eating soup."
+  },
+  {
+    "id": 3,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity known for their extravagant lifestyle opens a highly successful chain of artisanal pencil sharpening boutiques."
+  },
+  {
+    "id": 4,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A critically panned, low-budget puppet show unexpectedly wins the most prestigious acting award of the year."
+  },
+  {
+    "id": 5,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular streaming service mistakenly uploads a 10-hour loop of a blank wall instead of its most anticipated original series premiere."
+  },
+  {
+    "id": 6,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The entire cast of a famous ensemble sitcom unexpectedly reunites to record a 45-minute audio drama about competitive crocheting."
+  },
+  {
+    "id": 7,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major pop star's new song breaks global streaming records despite consisting entirely of the word 'cucumber' repeated rhythmically."
+  },
+  {
+    "id": 8,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A historical documentary about ancient basket weaving becomes the most-watched piece of online content for three consecutive weeks."
+  },
+  {
+    "id": 9,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity chef introduces a highly successful line of frozen dinners that are designed to taste exactly like cardboard for an 'authentic' experience."
+  },
+  {
+    "id": 10,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most famous action star in the world retires to become a quiet, prolific author of children's picture books about friendly garden slugs."
+  },
+  {
+    "id": 11,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new movie genre, known as 'Silent Western Musical,' is unexpectedly introduced and immediately dominates the box office."
+  },
+  {
+    "id": 12,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous rapper launches a bizarre viral trend where fans attempt to recreate the sounds of household appliances using only their mouths."
+  },
+  {
+    "id": 13,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly anticipated video game is released and immediately hailed as a masterpiece despite consisting only of a highly detailed, non-interactive digital room."
+  },
+  {
+    "id": 14,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major award show is interrupted when the host accidentally releases a flock of non-threatening, slightly confused doves into the audience."
+  },
+  {
+    "id": 15,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular film franchise announces its next installment will be filmed entirely underwater with no dialogue."
+  },
+  {
+    "id": 16,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor wins a prestigious award for a role where they only communicate through highly dramatic blinking."
+  },
+  {
+    "id": 17,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major record label signs a contract with a musician whose entire repertoire consists of whistling extremely complex classical compositions."
+  },
+  {
+    "id": 18,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most popular toy of the year is a simple, highly polished metal sphere marketed as 'The Contemplation Orb.'"
+  },
+  {
+    "id": 19,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous social media influencer accidentally becomes a global expert on rare medieval tapestries after posting a single incorrect fact."
+  },
+  {
+    "id": 20,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A widely released film is temporarily pulled from theaters because viewers keep cheering too loudly during a specific, very boring scene."
+  },
+  {
+    "id": 21,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A beloved former child star announces a new career as a competitive unicyclist in niche, highly complex obstacle courses."
+  },
+  {
+    "id": 22,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major streaming service accidentally leaks the entire script of its upcoming flagship series, which turns out to be a detailed recipe for beef stew."
+  },
+  {
+    "id": 23,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular music festival announces that all attendees must wear novelty oversized foam fingers throughout the entire weekend."
+  },
+  {
+    "id": 24,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The world's most famous painting is stolen, only to be found days later perfectly re-framed and slightly improved with miniature, non-toxic stickers."
+  },
+  {
+    "id": 25,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A renowned director announces their next project will be a three-hour film entirely dedicated to the lifecycle of a single suburban lawn flamingo."
+  },
+  {
+    "id": 26,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity endorsement deal goes viral after a famous athlete mistakenly promotes a niche brand of antique ceramic mugs."
+  },
+  {
+    "id": 27,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular reality TV show is unexpectedly canceled mid-season when the entire cast decides to collectively move to a remote, quiet monastery."
+  },
+  {
+    "id": 28,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The newest, most advanced video game console is released, but its launch title is a highly complex, photorealistic knitting simulator."
+  },
+  {
+    "id": 29,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous singer releases a highly successful line of premium canned vegetables, marketed as 'Culinary Chaos.'"
+  },
+  {
+    "id": 30,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A classic Hollywood movie is re-released in theaters, but every character's voice has been dubbed over by a different type of duck quack."
+  },
+  {
+    "id": 31,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A viral dance trend starts that requires participants to look intensely bored while performing highly athletic, complex movements."
+  },
+  {
+    "id": 32,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most exclusive, sought-after concert tickets of the year are for a performance where the artist only silently stares at the audience for two hours."
+  },
+  {
+    "id": 33,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major TV network announces a new reality show where contestants must compete to see who can write the most compelling instruction manual for a paper towel dispenser."
+  },
+  {
+    "id": 34,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor reveals they prepare for every role by spending two weeks exclusively communicating through elaborate hand puppet shows."
+  },
+  {
+    "id": 35,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular comic book franchise releases a new issue where the protagonist spends the entire story calmly organizing a junk drawer."
+  },
+  {
+    "id": 36,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A music video featuring a non-stop, 4-minute continuous close-up of a rotating pineapple becomes a global phenomenon."
+  },
+  {
+    "id": 37,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famed documentary filmmaker releases a highly anticipated film whose subject is revealed to be the surprisingly dramatic history of fluorescent lighting."
+  },
+  {
+    "id": 38,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A television channel dedicated entirely to broadcasting slow-motion footage of kittens sleeping quietly achieves massive ratings."
+  },
+  {
+    "id": 39,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity known for lavish parties pivots to hosting highly exclusive events where the only activity is competitive jigsaw puzzling."
+  },
+  {
+    "id": 40,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A movie trailer for a major summer blockbuster accidentally uses the audio track from a 1950s public service announcement about dental hygiene."
+  },
+  {
+    "id": 41,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous comedian starts a wildly successful tour where they only read aloud excerpts from historical agricultural almanacs."
+  },
+  {
+    "id": 42,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most fashionable item of the year is a simple, non-designer, reusable canvas grocery bag."
+  },
+  {
+    "id": 43,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major streaming platform launches a new feature that automatically translates subtitles into highly elaborate, dramatic Shakespearean verse."
+  },
+  {
+    "id": 44,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A beloved children's animated character is revealed to have a secret, extremely complex backstory as a retired theoretical physicist."
+  },
+  {
+    "id": 45,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous director announces a new cinematic universe based entirely on the surprisingly deep lore of a minor condiment brand."
+  },
+  {
+    "id": 46,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The winner of a major singing competition turns down the recording contract to instead pursue a career in experimental spoon-playing."
+  },
+  {
+    "id": 47,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A viral social media trend starts where people try to perfectly match the color of their clothing to a random, obscure piece of produce."
+  },
+  {
+    "id": 48,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular fantasy novel series is adapted into a multi-season television show, but the entire script is delivered through interpretive dance."
+  },
+  {
+    "id": 49,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous musician releases a limited edition vinyl that is intentionally pressed onto a floppy, slightly chewy, non-toxic material."
+  },
+  {
+    "id": 50,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major video game studio announces its next title will be an open-world simulation of meticulously sorting mismatched socks."
+  },
+  {
+    "id": 51,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A respected film critic publishes a highly influential review that is entirely written using only emojis."
+  },
+  {
+    "id": 52,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The celebrity who goes viral for the most views is someone filmed calmly stacking 50 tiny pancakes on a very windy day."
+  },
+  {
+    "id": 53,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, critically acclaimed musical opens on Broadway that is performed entirely by highly trained, silent librarians."
+  },
+  {
+    "id": 54,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular teen idol releases a signature clothing line consisting exclusively of ill-fitting, mustard-yellow turtlenecks."
+  },
+  {
+    "id": 55,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most anticipated art exhibition of the year is revealed to be a single, slightly bruised peach placed carefully on a pedestal."
+  },
+  {
+    "id": 56,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous music producer announces they will only record artists who exclusively use instruments made from sustainably harvested bamboo."
+  },
+  {
+    "id": 57,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, highly popular children's TV show is launched where all the characters communicate solely through high-pitched, complex clicks."
+  },
+  {
+    "id: 58",
+    "category": "Entertainment & Celebrities",
+    "prediction": "A massive online petition forces a major studio to re-edit a popular movie to include a four-minute scene of a character calmly eating toast."
+  },
+  {
+    "id": 59,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The entire back catalog of a famous, highly eccentric musician is released, and it is revealed to be 90% recordings of various household cats purring."
+  },
+  {
+    "id": 60,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major streaming service accidentally uploads all of its content with the brightness set to zero for two hours."
+  },
+  {
+    "id": 61,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous celebrity opens a chain of highly successful pet grooming salons that only groom animals in the style of 18th-century noblemen."
+  },
+  {
+    "id": 62,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The release of a highly anticipated new gaming console is delayed because the company insisted on hand-painting the logo on every unit."
+  },
+  {
+    "id": 63,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new viral dance challenge requires participants to hold a large, unpeeled potato in each hand while performing elaborate footwork."
+  },
+  {
+    "id": 64,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most expensive television commercial ever made features only a continuous, high-definition shot of a single grain of rice."
+  },
+  {
+    "id": 65,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famed director announces a new series of short films that are all based on the complex choreography of opening a jar of pickles."
+  },
+  {
+    "id": 66,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most streamed song of the year is revealed to be a three-minute, high-quality recording of a gentle, comforting sigh."
+  },
+  {
+    "id": 67,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity perfume line is launched with a scent specifically designed to smell exactly like a cold, empty swimming pool."
+  },
+  {
+    "id": 68,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular children's book author releases a surprise new novel for adults that is entirely written in crayon."
+  },
+  {
+    "id": 69,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major film festival introduces a new, highly competitive category for movies shot entirely on antique Super 8 cameras."
+  },
+  {
+    "id": 70,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly exclusive celebrity fashion trend emerges where everyone wears hats made entirely of tightly-woven, uncooked pasta."
+  },
+  {
+    "id": 71,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most popular musical act of the summer is a band whose members are all highly proficient at playing the slide whistle."
+  },
+  {
+    "id": 72,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly successful horror movie franchise announces its next installment will be a romantic comedy featuring all the same monsters."
+  },
+  {
+    "id": 73,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor reveals they collect miniature, historically accurate replicas of traffic cones and knows the history of each one."
+  },
+  {
+    "id": 74,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A viral cooking show gains massive popularity despite the host speaking exclusively in a highly complex, invented language."
+  },
+  {
+    "id": 75,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The entire audio track for a globally released animated movie is temporarily replaced with the sound effects from a 1980s computer game."
+  },
+  {
+    "id": 76,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly successful YouTube star announces they are pivoting their content to focus entirely on documenting the growth of specific lawn weeds."
+  },
+  {
+    "id": 77,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular late-night talk show host announces they will only conduct interviews while sitting in a tiny, gently rocking boat on stage."
+  },
+  {
+    "id": 78,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major video game studio launches a retro-style title that is a direct sequel to an obscure, non-canonical film from the 1950s."
+  },
+  {
+    "id": 79,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The biggest musical concert of the year is held entirely on a gently spinning ferris wheel overlooking a peaceful field of sheep."
+  },
+  {
+    "id": 80,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly controversial fashion show features models wearing outfits made entirely of highly inflated, biodegradable latex balloons."
+  },
+  {
+    "id": 81,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular fantasy writer releases a surprise cookbook that is entirely dedicated to different ways of preparing carrots."
+  },
+  {
+    "id": 82,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most popular piece of online viral content is a three-hour time-lapse of a loaf of bread slowly rising in a sunny window."
+  },
+  {
+    "id": 83,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A beloved comedy actor announces they are starting a new career as a serious, highly respected competitive whistler."
+  },
+  {
+    "id": 84,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major film is briefly delayed after the lead actor develops an inexplicable, temporary phobia of perfectly square sandwiches."
+  },
+  {
+    "id": 85,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The world's largest comic convention unexpectedly changes its theme to 'Appreciation of Fine Print and Typography' for one day."
+  },
+  {
+    "id": 86,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular movie streaming platform introduces a new filter that makes every film look like it was filmed through a fogged-up window."
+  },
+  {
+    "id": 87,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous singer releases a limited edition CD made of sustainable, non-toxic wood that only plays if spun by a very large earthworm."
+  },
+  {
+    "id": 88,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new viral dance challenge requires participants to incorporate the subtle, complex movements of a person trying to find their lost keys."
+  },
+  {
+    "id": 89,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most expensive television series ever produced is canceled halfway through its first episode due to a single, confusing camera zoom."
+  },
+  {
+    "id": 90,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous celebrity launches a new, highly popular line of minimalist, all-grey bedroom slippers."
+  },
+  {
+    "id": 91,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, critically acclaimed independent film is revealed to have been shot entirely using a low-resolution phone camera from 2005."
+  },
+  {
+    "id": 92,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular band announces their next tour will exclusively feature them playing covers of nursery rhymes in a heavy metal style."
+  },
+  {
+    "id": 93,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most sought-after collector's item of the year is an official, non-functional replica of a generic office stapler."
+  },
+  {
+    {
+    "id": 94,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor reveals they secretly write and publish highly accurate, 100-page reviews of local neighborhood bake sales."
+  },
+  {
+    "id": 95,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major animation studio releases a surprise short film that is animated entirely in the style of extremely detailed, amateur charcoal drawings."
+  },
+  {
+    "id": 96,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The world's largest concert venue hosts a sold-out show featuring an orchestra performing only the music of common household appliances."
+  },
+  {
+    "id": 97,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular children's TV show accidentally airs an episode where the characters spend 15 minutes silently staring at a potted fern."
+  },
+  {
+    "id": 98,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major publisher releases a new novel written entirely in reverse, forcing readers to start on the last page."
+  },
+  {
+    "id": 99,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous musician announces their retirement to focus on becoming a professional, highly competitive sheep shearer."
+  },
+  {
+    "id": 100,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A viral stunt involves a celebrity attempting to walk the entire length of a busy street while balancing a single, perfect orange on their head."
+  },
+  {
+    "id": 101,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most popular toy of the year is a simple wooden top that, when spun, emits a faint, calming scent of ocean air."
+  },
+  {
+    "id": 102,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly anticipated movie release is delayed indefinitely because the director decided the entire film needed to be re-shot using only tiny toy boats."
+  },
+  {
+    "id": 103,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular talk show introduces a segment where the celebrity guest must answer all questions while simultaneously juggling three ripe tomatoes."
+  },
+  {
+    "id": 104,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The entire back catalog of a major record label is temporarily converted to a single genre: highly aggressive 1930s jazz."
+  },
+  {
+    "id": 105,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new viral challenge involves filming oneself staring intensely at a microwave oven while waiting for popcorn to pop."
+  },
+  {
+    "id": 106,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor purchases a minor league baseball team and insists that all the players wear elaborate, historically accurate medieval knight armor."
+  },
+  {
+    "id": 107,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major comic book company announces a new superhero whose only power is the ability to perfectly sort laundry by fabric type."
+  },
+  {
+    "id": 108,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most sought-after collectible item is a highly detailed, miniature, non-edible replica of a single, slightly burnt piece of toast."
+  },
+  {
+    "id": 109,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous pop star's new documentary is released and is revealed to be a 90-minute film of them quietly organizing their sock drawer."
+  },
+  {
+    "id": 110,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major video game is patched to include a highly anticipated new character who can only fight using the power of interpretive dance."
+  },
+  {
+    "id": 111,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular TV show accidentally airs a full episode with every character’s voice slightly sped up, making them all sound like chipmunks."
+  },
+  {
+    "id": 112,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous celebrity launches a highly successful line of home organizational products that are all designed to be slightly confusing to assemble."
+  },
+  {
+    "id": 113,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most exclusive party of the year features a dress code that requires guests to wear clothing made entirely of recycled newspaper."
+  },
+  {
+    "id": 114,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, critically acclaimed animated film is released where all the characters are different species of deep-sea sponges."
+  },
+  {
+    "id": 115,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous director announces a new three-part cinematic event based on the complex internal workings of a common rubber band ball."
+  },
+  {
+    "id": 116,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular streaming service adds a new viewing option that automatically plays soothing ukulele music over every movie and TV show."
+  },
+  {
+    "id": 117,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity known for highly controversial fashion choices debuts a new outfit made entirely of brightly colored, biodegradable pool noodles."
+  },
+  {
+    "id": 118,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The world's largest online video platform hosts a viral live stream of a single, slightly dusty grandfather clock ticking for 48 hours straight."
+  },
+  {
+    "id": 119,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major film studio greenlights a sequel to a beloved animated classic, but the entire movie is rendered in a black-and-white pixel art style."
+  },
+  {
+    "id": 120,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous pop singer announces their next world tour will be performed exclusively on horseback through remote, mountainous regions."
+  },
+  {
+    "id": 121,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular late-night talk show introduces a new recurring segment where the host attempts to politely haggle over the price of common office supplies."
+  },
+  {
+    "id": 122,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most expensive television commercial of the year features only a two-minute, highly detailed tracking shot of a slowly melting stick of butter."
+  },
+  {
+    "id": 123,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, highly anticipated music album is released and is discovered to contain a secret, coded message that translates to 'Always check for spare change.'"
+  },
+  {
+    "id": 124,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The winner of a major literary award is a short story written entirely on the backs of various non-toxic packing peanuts."
+  },
+  {
+    "id": 125,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A renowned director's next project is announced to be a faithful, shot-for-shot remake of a film that was already a documentary."
+  },
+  {
+    "id": 126,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular celebrity launches a highly successful line of expensive, minimalist furniture that is specifically designed to be extremely wobbly."
+  },
+  {
+    "id": 127,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous comedian starts a successful podcast where they only answer unsolicited questions sent in by listeners' grandmothers."
+  },
+  {
+    "id": 128,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A highly successful online video creator announces they are switching their channel's content to exclusively documenting the quiet lives of library patrons."
+  },
+  {
+    "id": 129,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most influential fashion magazine unexpectedly dedicates its entire annual issue to celebrating the subtle aesthetics of high-visibility safety vests."
+  },
+  {
+    "id": 130,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major film studio accidentally prints thousands of promotional posters that feature the main character with a giant, non-threatening cartoon chicken head."
+  },
+  {
+    "id": 131,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular music artist releases a new song that is three minutes of silence followed by one second of a very loud, non-threatening cowbell."
+  },
+  {
+    "id": 132,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous talk show host launches a new segment where they attempt to perfectly stack a precarious tower of crackers while answering interview questions."
+  },
+  {
+    "id": 133,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most viral meme of the year is a simple, non-offensive image of a cat wearing a perfectly fitting, miniature top hat."
+  },
+  {
+    "id": 134,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A long-running, beloved animated show unexpectedly changes its art style mid-season to resemble extremely detailed, Victorian-era oil paintings."
+  },
+  {
+    "id": 135,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous actor reveals they have been secretly teaching a highly popular, anonymous online course on the proper etiquette of waving."
+  },
+  {
+    "id": 136,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major music awards show introduces a new, highly competitive category for 'Best Use of a Tiny Bell in a Song.'"
+  },
+  {
+    "id": 137,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The entire cast of a popular fantasy movie is revealed to have learned a highly complex, secret handshake during production."
+  },
+  {
+    "id": 138,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A new, highly anticipated celebrity memoir is released and turns out to be entirely composed of photographs of old traffic signs."
+  },
+  {
+    "id": 139,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A massive music concert is briefly interrupted when a non-threatening, well-dressed squirrel runs onto the stage and briefly attempts to conduct the band."
+  },
+  {
+    "id": 140,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A major film studio announces a new trilogy based on the quiet, emotional journey of a forgotten rubber ducky floating down a gentle stream."
+  },
+  {
+    "id": 141,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most streamed video game of the year is a peaceful simulator where players compete to grow the world's fluffiest cotton plant."
+  },
+  {
+    "id": 142,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A celebrity known for their minimalist aesthetic launches a new line of products that are all painted in an extremely jarring, neon yellow."
+  },
+  {
+    "id": 143,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular children's animated series unexpectedly releases a surprise episode that is entirely dedicated to discussing the structural integrity of various types of cardboard boxes."
+  },
+  {
+    "id": 144,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famed director announces their next film will be a highly intellectual art piece shot entirely in the interior of a non-functional snow globe."
+  },
+  {
+    "id": 145,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A music album is released that can only be purchased in the form of a tiny, biodegradable seed packet that must be planted to unlock the audio files."
+  },
+  {
+    "id": 146,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A viral challenge starts where people try to watch an entire action movie while maintaining a perfectly neutral, unblinking facial expression."
+  },
+  {
+    "id": 147,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The most anticipated television series of the year is revealed to be a quiet, unscripted show about retired librarians reading in comfortable chairs."
+  },
+  {
+    "id": 148,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A famous celebrity launches a highly successful, non-toxic line of luxury finger paints intended exclusively for adult use."
+  },
+  {
+    "id": 149,
+    "category": "Entertainment & Celebrities",
+    "prediction": "The world's largest video game tournament is unexpectedly won by a contestant who plays the entire game using only a custom-built, giant plastic banana controller."
+  },
+  {
+    "id": 150,
+    "category": "Entertainment & Celebrities",
+    "prediction": "A popular celebrity publicly announces they will only communicate for the rest of the year using highly dramatic, synchronized flag signaling."
+  }
+]

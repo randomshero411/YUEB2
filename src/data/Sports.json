@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Sports",
+    "prediction": "A minor league hockey team unexpectedly wins the major national championship despite playing the entire final game with mismatched rental equipment."
+  },
+  {
+    "id": 2,
+    "category": "Sports",
+    "prediction": "A competitive eater sets a new world record by consuming 75 hot dogs, only to immediately retire to become a competitive flower arranger."
+  },
+  {
+    "id": 3,
+    "category": "Sports",
+    "prediction": "The entire starting lineup of a professional basketball team is suddenly traded for a collection of very rare, high-quality antique thimbles."
+  },
+  {
+    "id": 4,
+    "category": "Sports",
+    "prediction": "A new world record for the 100-meter dash is set by a runner who completes the race entirely backwards."
+  },
+  {
+    "id": 5,
+    "category": "Sports",
+    "prediction": "A professional golf tournament is dramatically won by a player who used only a highly polished, non-regulation garden trowel for all shots."
+  },
+  {
+    "id": 6,
+    "category": "Sports",
+    "prediction": "A major sporting league announces a new, highly confusing rule that requires all players to briefly wear novelty oversized foam hats after every score."
+  },
+  {
+    "id": 7,
+    "category": "Sports",
+    "prediction": "The most viral sports moment of the year is a video of a stadium mascot flawlessly performing a complex ballet routine mid-game."
+  },
+  {
+    "id": 8,
+    "category": "Sports",
+    "prediction": "A famous veteran pitcher achieves a perfect game despite being distracted by a non-threatening squirrel that spent the whole time balancing a nut on its head."
+  },
+  {
+    "id": 9,
+    "category": "Sports",
+    "prediction": "A prestigious international sailing race is unexpectedly won by a boat whose main sail is made entirely of brightly colored patchwork quilts."
+  },
+  {
+    "id": 10,
+    "category": "Sports",
+    "prediction": "A professional soccer match is briefly halted when a flurry of colorful, non-toxic soap bubbles descends perfectly onto the pitch."
+  },
+  {
+    "id": 11,
+    "category": "Sports",
+    "prediction": "A minor league team’s mascot unexpectedly breaks the world record for the highest recorded vertical jump while attempting to retrieve a lost balloon."
+  },
+  {
+    "id": 12,
+    "category": "Sports",
+    "prediction": "A new rule in competitive swimming mandates that all contestants must wear a tiny, decorative flower on their swim cap."
+  },
+  {
+    "id": 13,
+    "category": "Sports",
+    "prediction": "The final round of a major billiards tournament is won when the winning shot is caused by a gentle, non-harmful gust of wind."
+  },
+  {
+    "id": 14,
+    "category": "Sports",
+    "prediction": "A famous retired boxer announces a new career as a competitive bird caller, specializing in rare Amazonian species."
+  },
+  {
+    "id": 15,
+    "category": "Sports",
+    "prediction": "A surprising mid-season trade sees a star quarterback exchanged for a future draft pick and a lifetime supply of gourmet pickles."
+  },
+  {
+    "id": 16,
+    "category": "Sports",
+    "prediction": "A massive power outage during a championship game is briefly resolved when two fans successfully power the scoreboard using hand-crank generators."
+  },
+  {
+    "id": 17,
+    "category": "Sports",
+    "prediction": "The most decorated marathon runner announces they will only compete in races where the entire course is made of thick, soft moss."
+  },
+  {
+    "id": 18,
+    "category": "Sports",
+    "prediction": "A prestigious international diving competition introduces a new mandatory rule requiring competitors to briefly whistle a sea shanty during their descent."
+  },
+  {
+    "id": 19,
+    "category": "Sports",
+    "prediction": "The world record for the longest continuous game of catch is unexpectedly broken by a small group of retired librarians."
+  },
+  {
+    "id": 20,
+    "category": "Sports",
+    "prediction": "A major baseball stadium's lights malfunction, causing the entire field to be briefly illuminated by an impressive display of non-toxic glow sticks."
+  },
+  {
+    "id": 21,
+    "category": "Sports",
+    "prediction": "A professional team signs a contract with a highly intelligent, non-threatening crow as its official 'ball retriever' mascot."
+  },
+  {
+    "id": 22,
+    "category": "Sports",
+    "prediction": "A famous cyclist breaks a long-standing speed record while riding a bicycle made entirely out of recycled bread dough, which holds up perfectly."
+  },
+  {
+    "id": 23,
+    "category": "Sports",
+    "prediction": "The final basket of a major basketball championship is scored when a player accidentally throws the ball backward, perfectly ricocheting it off the overhead lighting."
+  },
+  {
+    "id": 24,
+    "category": "Sports",
+    "prediction": "A professional sports league implements a new rule where every player must wear a tiny, non-functional plastic propeller hat during warm-ups."
+  },
+  {
+    "id": 25,
+    "category": "Sports",
+    "prediction": "A surprising champion emerges in a prestigious chess tournament: a highly sophisticated but friendly robot that only accepts victory via a polite handshake."
+  },
+  {
+    "id": 26,
+    "category": "Sports",
+    "prediction": "A new Olympic sport is introduced that involves synchronized, complex movements while balancing a teacup and saucer on one's head."
+  },
+  {
+    "id": 27,
+    "category": "Sports",
+    "prediction": "A famous football coach unexpectedly leaves his lucrative job to lead a small, regional competitive tiddlywinks club."
+  },
+  {
+    "id": 28,
+    "category": "Sports",
+    "prediction": "A non-threatening flock of rare migrating birds causes a brief delay in a track and field event by landing directly on the finish line."
+  },
+  {
+    "id": 29,
+    "category": "Sports",
+    "prediction": "The most successful sports merchandise of the year is a simple, non-branded, slightly wobbly wooden whistle."
+  },
+  {
+    "id": 30,
+    "category": "Sports",
+    "prediction": "A surprise victory in a major rowing competition is credited entirely to the crew's uniform change to full, historically accurate pirate garb."
+  },
+  {
+    "id": 31,
+    "category": "Sports",
+    "prediction": "A massive arena is temporarily evacuated when a security alarm is accidentally triggered by a sudden, loud, unannounced polka concert next door."
+  },
+  {
+    "id": 32,
+    "category": "Sports",
+    "prediction": "A professional video game tournament is won by a player whose strategy is revealed to be exclusively using a non-standard, custom-built controller shaped like a giant banana."
+  },
+  {
+    "id": 33,
+    "category": "Sports",
+    "prediction": "A long-standing world record for the javelin throw is broken by a non-athlete who accidentally threw a rake too far while gardening near the stadium."
+  },
+  {
+    "id": 34,
+    "category": "Sports",
+    "prediction": "A major league team announces a new, highly complex training regimen that involves wearing small, weighted rubber ducks on their ankles."
+  },
+  {
+    "id": 35,
+    "category": "Sports",
+    "prediction": "The final play of a championship soccer game results in the ball landing perfectly and non-harmfully inside the pocket of the head referee."
+  },
+  {
+    "id": 36,
+    "category": "Sports",
+    "prediction": "A famous tennis player is penalized for using a racket whose strings are made entirely of expertly spun, high-quality licorice."
+  },
+  {
+    "id": 37,
+    "category": "Sports",
+    "prediction": "A new competitive sport is invented that combines synchronized swimming and the dramatic reading of complex technical manuals."
+  },
+  {
+    "id": 38,
+    "category": "Sports",
+    "prediction": "A professional baseball stadium attempts to use drones for in-game advertisements, but the drones spend the whole game gently chasing an oversized butterfly."
+  },
+  {
+    "id": 39,
+    "category": "Sports",
+    "prediction": "A highly anticipated boxing match is surprisingly won by a fighter who employed only a bizarre, constantly rotating wind-up punch."
+  },
+  {
+    "id": 40,
+    "category": "Sports",
+    "prediction": "The world's highest-paid athlete announces they will only accept their salary in the form of rare, vintage comic books."
+  },
+  {
+    "id": 41,
+    "category": "Sports",
+    "prediction": "A surprise victory in a major cycling race is achieved by a dark horse who only ate cold oatmeal and whispered encouragement to his bicycle."
+  },
+  {
+    "id": 42,
+    "category": "Sports",
+    "prediction": "A famous professional hockey player is briefly mistaken for a stadium maintenance worker after attempting to fix a broken rink Zamboni mid-game."
+  },
+  {
+    "id": 43,
+    "category": "Sports",
+    "prediction": "A major sporting goods company releases a new basketball that is perfectly spherical but bounces slightly too high every time."
+  },
+  {
+    "id": 44,
+    "category": "Sports",
+    "prediction": "A new, permanent sporting rule is introduced requiring all players to stop briefly mid-game to admire a nearby cloud formation."
+  },
+  {
+    "id": 45,
+    "category": "Sports",
+    "prediction": "The winner of a highly selective equestrian event is the only competitor whose horse is wearing a tiny, custom-made knitted scarf."
+  },
+  {
+    "id": 46,
+    "category": "Sports",
+    "prediction": "The most watched moment of a major sporting event is a security guard successfully, and politely, helping a lost pigeon find its way out of the stadium."
+  },
+  {
+    "id": 47,
+    "category": "Sports",
+    "prediction": "A professional bowling team unexpectedly wins a national title by using only balls that are perfectly square instead of round."
+  },
+  {
+    "id": 48,
+    "category": "Sports",
+    "prediction": "A major league baseball team announces a new sponsorship deal with a regional artisanal pickle company, leading to team uniform changes."
+  },
+  {
+    "id": 49,
+    "category": "Sports",
+    "prediction": "The entire field of a marathon race suddenly and simultaneously stops to participate in a spontaneously organized, brief, non-threatening group hug."
+  },
+  {
+    "id": 50,
+    "category": "Sports",
+    "prediction": "A new world record in competitive synchronized umbrella spinning is set by a pair of highly athletic retired bakers."
+  },
+  {
+    "id": 51,
+    "category": "Sports",
+    "prediction": "The final hole of a major golf championship is won when the ball is gently blown into the hole by a perfect, unexpected puff of wind."
+  },
+  {
+    "id": 52,
+    "category": "Sports",
+    "prediction": "A massive, international stadium is temporarily rebranded as 'The Peaceful Valley of Sporting Excellence' for one day."
+  },
+  {
+    "id": 53,
+    "category": "Sports",
+    "prediction": "A new, viral sports trend involves participants trying to successfully throw a miniature paper airplane into a spinning washing machine from 10 feet away."
+  },
+  {
+    "id": 54,
+    "category": "Sports",
+    "prediction": "A professional baseball game is unexpectedly delayed because the field's sprinkler system was accidentally set to play dramatic opera music."
+  },
+  {
+    "id": 55,
+    "category": "Sports",
+    "prediction": "A famed gymnast breaks a scoring record with a routine that incorporates complex, fluid movements learned only from observing a cat stretching."
+  },
+  {
+    "id": 56,
+    "category": "Sports",
+    "prediction": "The most unexpected trade of the season involves a star player being exchanged for a single, non-transferable coupon for a free haircut."
+  },
+  {
+    "id": 57,
+    "category": "Sports",
+    "prediction": "A major marathon route is changed at the last minute to force runners to successfully navigate a temporary, giant maze made of non-toxic hay bales."
+  },
+  {
+    "id": 58,
+    "category": "Sports",
+    "prediction": "A professional sports team announces that all its future uniforms will be made of 100% recycled bath towels, for 'maximum comfort.'"
+  },
+  {
+    "id": 59,
+    "category": "Sports",
+    "prediction": "The world record for the longest time spent balancing on a single point is broken by an unassuming amateur who credits his success to listening to continuous recordings of wind chimes."
+  },
+  {
+    "id": 60,
+    "category": "Sports",
+    "prediction": "A major basketball team wins its championship after successfully sinking a final shot from behind the backboard, purely by accident."
+  },
+  {
+    "id": 61,
+    "category": "Sports",
+    "prediction": "A new Olympic event is created for 'Competitive Napping,' judged on speed and the overall quality of the resulting slumber."
+  },
+  {
+    "id": 62,
+    "category": "Sports",
+    "prediction": "A famous race car driver switches careers to become a highly successful competitive hobby horse racer."
+  },
+  {
+    "id": 63,
+    "category": "Sports",
+    "prediction": "The most valuable piece of sports memorabilia auctioned off is a partially deflated, signed basketball that smells faintly of chamomile."
+  },
+  {
+    "id": 64,
+    "category": "Sports",
+    "prediction": "A new, globally recognized soccer rule is introduced that mandates all goals must be celebrated with a short, polite bow to the opposing team."
+  },
+  {
+    "id": 65,
+    "category": "Sports",
+    "prediction": "A professional team is surprisingly disqualified after their coach is caught wearing a novelty helmet that plays loud, annoying music."
+  },
+  {
+    "id": 66,
+    "category": "Sports",
+    "prediction": "The winner of a major cycling race is revealed to have used a bicycle powered entirely by a complex network of tiny rubber bands and pulleys."
+  },
+  {
+    "id": 67,
+    "category": "Sports",
+    "prediction": "A famous athlete announces their retirement to focus on collecting and cataloging rare, antique teacups."
+  },
+  {
+    "id": 68,
+    "category": "Sports",
+    "prediction": "A major league baseball game is briefly delayed when the grounds crew accidentally mows the grass into a giant, perfect spiral shape."
+  },
+  {
+    "id": 69,
+    "category": "Sports",
+    "prediction": "The world championship of extreme ironing is won by a competitor who successfully ironed a shirt while standing on the back of a very fast, non-threatening tortoise."
+  },
+  {
+    "id": 70,
+    "category": "Sports",
+    "prediction": "A stadium’s jumbotron is temporarily hacked and displays only a calming, continuous loop of a single, gently swaying hammock."
+  },
+  {
+    "id": 71,
+    "category": "Sports",
+    "prediction": "A surprising champion emerges in a major tennis tournament: a player who insists on only using a very small, ornamental plastic spoon to hit the ball."
+  },
+  {
+    "id": 72,
+    "category": "Sports",
+    "prediction": "The most controversial new sports advertisement features only a close-up of a rubber chicken being gently squeezed for 30 seconds."
+  },
+  {
+    "id": 73,
+    "category": "Sports",
+    "prediction": "A major sports network accidentally airs a three-hour special documentary on the structural engineering of cardboard boxes instead of the championship game."
+  },
+  {
+    "id": 74,
+    "category": "Sports",
+    "prediction": "The most famous weightlifter breaks a world record by lifting a perfectly balanced, custom-built barbell made entirely of brightly colored decorative soaps."
+  },
+  {
+    "id": 75,
+    "category": "Sports",
+    "prediction": "A new, viral sports challenge involves competitors trying to stack five water balloons perfectly on top of each other while reciting the alphabet backward."
+  },
+  {
+    "id": 76,
+    "category": "Sports",
+    "prediction": "A professional team's new uniforms are revealed to be made of a highly advanced, iridescent material that changes color based on the crowd's noise level."
+  },
+  {
+    "id": 77,
+    "category": "Sports",
+    "prediction": "A major league baseball team installs a new automated snack delivery system that exclusively delivers highly complex, miniature fruit sculptures."
+  },
+  {
+    "id": 78,
+    "category": "Sports",
+    "prediction": "A long-distance running race is unexpectedly won by a contestant who decided mid-race to complete the final mile while skipping happily."
+  },
+  {
+    "id": 79,
+    "category": "Sports",
+    "prediction": "A new rule in competitive darts mandates that all dartboards must be constantly, slightly spinning throughout the entire match."
+  },
+  {
+    "id": 80,
+    "category": "Sports",
+    "prediction": "A professional skateboarder gains global fame for a trick that involves successfully balancing a tall stack of non-toxic dominoes while grinding a rail."
+  },
+  {
+    "id": 81,
+    "category": "Sports",
+    "prediction": "A famous race horse is discovered to have a bizarre, non-harmful habit of only eating tiny, miniature frosted donuts before a race."
+  },
+  {
+    "id": 82,
+    "category": "Sports",
+    "prediction": "The final moments of a highly anticipated boxing match involve both fighters briefly stopping to share a perfectly peeled, miniature orange."
+  },
+  {
+    "id": 83,
+    "category": "Sports",
+    "prediction": "A surprise champion emerges in a prestigious swimming competition: a competitor who insists on only doing the backstroke while holding a rubber ducky."
+  },
+  {
+    "id": 84,
+    "category": "Sports",
+    "prediction": "A major sports stadium announces a temporary ban on all cheering, replacing it with synchronized, gentle sighing for ambiance."
+  },
+  {
+    "id": 85,
+    "category": "Sports",
+    "prediction": "The world record for the fastest completion of a Rubik's Cube is broken by a non-competitor who accidentally dropped and perfectly solved the puzzle."
+  },
+  {
+    "id": 86,
+    "category": "Sports",
+    "prediction": "A professional team signs a sponsorship deal with a local knitting supply store, resulting in highly detailed, custom-knit patches on every jersey."
+  },
+  {
+    "id": 87,
+    "category": "Sports",
+    "prediction": "A new competitive sport is introduced that focuses on the athletic ability required to fold and stack complicated paper cranes at high speed."
+  },
+  {
+    "id": 88,
+    "category": "Sports",
+    "prediction": "The most famous sports commentator accidentally broadcasts an entire game while wearing a mismatched pair of socks, creating a viral trend."
+  },
+  {
+    "id": 89,
+    "category": "Sports",
+    "prediction": "A major tennis tournament briefly changes its rules to allow players to communicate with each other only through elaborate, synchronized mime."
+  },
+  {
+    "id": 90,
+    "category": "Sports",
+    "prediction": "The winner of a major professional event is revealed to have trained exclusively by running on a giant, human-sized hamster wheel."
+  },
+  {
+    "id": 91,
+    "category": "Sports",
+    "prediction": "A professional football game is unexpectedly delayed when a tiny, harmless frog decides to sit exactly on the 50-yard line."
+  },
+  {
+    "id": 92,
+    "category": "Sports",
+    "prediction": "A new world record in competitive high jumping is achieved by a jumper who used a perfectly timed, non-regulation trampoline bounce."
+  },
+  {
+    "id": 93,
+    "category": "Sports",
+    "prediction": "A famous athlete announces they will only perform in competitions held in rooms where the temperature is exactly $72.5^{\circ} \text{F}$."
+  },
+  {
+    "id": 94,
+    "category": "Sports",
+    "prediction": "A new, globally adopted sports rule mandates that all players must briefly wear brightly colored, non-toxic feather boas during victory laps."
+  },
+  {
+    "id": 95,
+    "category": "Sports",
+    "prediction": "A major league team’s mascot unexpectedly wins a regional award for excellence in community-focused basket weaving."
+  },
+  {
+    "id": 96,
+    "category": "Sports",
+    "prediction": "A professional wrestling match is briefly halted when one wrestler insists on sharing a detailed, polite critique of the arena's lighting design."
+  },
+  {
+    "id": 97,
+    "category": "Sports",
+    "prediction": "The world record for the longest bicycle wheelie is broken by a delivery cyclist who didn't realize they were performing a trick."
+  },
+  {
+    "id": 98,
+    "category": "Sports",
+    "prediction": "A major stadium installs a new, hyper-efficient wind turbine that plays gentle, soothing music every time it generates power."
+  },
+  {
+    "id": 99,
+    "category": "Sports",
+    "prediction": "A famous professional swimmer accidentally sets a new speed record while attempting to retrieve a lost, non-toxic bath toy."
+  },
+  {
+    "id": 100,
+    "category": "Sports",
+    "prediction": "A new, viral sports trend involves trying to accurately predict the trajectory of falling maple leaves in a competitive setting."
+  },
+  {
+    "id": 101,
+    "category": "Sports",
+    "prediction": "A major sports stadium announces its grand finale will feature a surprise performance by a synchronized team of highly trained circus poodles."
+  },
+  {
+    "id": 102,
+    "category": "Sports",
+    "prediction": "The most complex and confusing trade of the year involves 15 players and a single, highly valued, signed miniature wooden duck."
+  },
+  {
+    "id": 103,
+    "category": "Sports",
+    "prediction": "A professional hockey team unexpectedly loses a critical game after the entire team becomes distracted by a flock of pigeons wearing tiny, brightly colored ribbons."
+  },
+  {
+    "id": 104,
+    "category": "Sports",
+    "prediction": "A new world record for competitive domino stacking is set by an anonymous competitor who built a perfect, 100-foot-tall replica of a famous water tower."
+  },
+  {
+    "id": 105,
+    "category": "Sports",
+    "prediction": "The most famous tennis player in the world announces they will only compete using rackets strung with highly durable, non-toxic cotton candy."
+  },
+  {
+    "id": 106,
+    "category": "Sports",
+    "prediction": "A major league team signs a contract with a highly creative mime artist to secretly communicate complex defensive strategies during games."
+  },
+  {
+    "id": 107,
+    "category": "Sports",
+    "prediction": "A prestigious award for sportsmanship is given to an athlete who spent their entire game calmly helping spectators find lost items."
+  },
+  {
+    "id": 108,
+    "category": "Sports",
+    "prediction": "A new extreme sport is invented that involves participants attempting to silently and perfectly fold a picnic blanket during a simulated hurricane."
+  },
+  {
+    "id": 109,
+    "category": "Sports",
+    "prediction": "A professional baseball stadium is briefly evacuated when a non-toxic smoke machine accidentally fills the entire complex with the scent of fresh cinnamon rolls."
+  },
+  {
+    "id": 110,
+    "category": "Sports",
+    "prediction": "A major league team unveils a new mascot that is simply a person wearing a giant, slightly wobbly hat shaped like a pineapple."
+  },
+  {
+    "id": 111,
+    "category": "Sports",
+    "prediction": "The world record for the longest jump rope session is broken by an unassuming grandmother who did it while waiting for the bus."
+  },
+  {
+    "id": 112,
+    "category": "Sports",
+    "prediction": "A major sporting goods company releases a new line of athletic tape that is scientifically proven to play soothing classical music upon application."
+  },
+  {
+    "id": 113,
+    "category": "Sports",
+    "prediction": "The final goal of a championship hockey game is scored when the puck gently slides into the net after hitting a forgotten, frozen bagel."
+  },
+  {
+    "id": 114,
+    "category": "Sports",
+    "prediction": "A professional soccer player gains viral fame for performing a unique goal celebration that involves perfectly mimicking a startled garden gnome."
+  },
+  {
+    "id": 115,
+    "category": "Sports",
+    "prediction": "A major sports league announces a new, highly anticipated expansion team whose name and mascot are based entirely on a type of moderately rare cloud formation."
+  },
+  {
+    "id": 116,
+    "category": "Sports",
+    "prediction": "A new world record is set in competitive speed knitting by a professional athlete who previously specialized in competitive long-distance running."
+  },
+  {
+    "id": 117,
+    "category": "Sports",
+    "prediction": "A major sports league introduces a new rule requiring all coaches to wear tiny, brightly colored, propeller beanies during timeouts."
+  },
+  {
+    "id": 118,
+    "category": "Sports",
+    "prediction": "A professional baseball team unexpectedly wins a critical game after the opposing pitcher is briefly distracted by a nearby, highly enthusiastic banjo player."
+  },
+  {
+    "id": 119,
+    "category": "Sports",
+    "prediction": "The world record for the largest synchronized 'wave' is achieved at a major sporting event, but the wave is performed entirely in slow motion."
+  },
+  {
+    "id": 120,
+    "category": "Sports",
+    "prediction": "A famous race car driver switches their vehicle to one powered entirely by a custom-built, highly efficient wind sail."
+  },
+  {
+    "id": 121,
+    "category": "Sports",
+    "prediction": "A professional athlete is unexpectedly fined for wearing socks that are deemed 'too brightly colored' according to a new league policy."
+  },
+  {
+    "id": 122,
+    "category": "Sports",
+    "prediction": "The most viral sports video of the year is a slow-motion clip of a referee perfectly catching a dropped potato mid-game."
+  },
+  {
+    "id": 123,
+    "category": "Sports",
+    "prediction": "A major sports stadium announces that for one week, all concession sales will be based on a complex, honor-based bartering system."
+  },
+  {
+    "id": 124,
+    "category": "Sports",
+    "prediction": "A new world record is set in competitive paper airplane throwing by a former astronaut who credits zero-gravity practice."
+  },
+  {
+    "id": 125,
+    "category": "Sports",
+    "prediction": "A major league team announces a new stadium feature where every foul ball caught by a fan is immediately replaced by a complimentary, miniature rubber chicken."
+  },
+  {
+    "id": 126,
+    "category": "Sports",
+    "prediction": "The most expensive piece of sports equipment ever sold is a perfectly balanced, non-functional bronze sculpture of a happy walrus."
+  },
+  {
+    "id": 127,
+    "category": "Sports",
+    "prediction": "A new competitive sport is introduced that requires participants to flawlessly recite complex poetry while bouncing on a pogo stick."
+  },
+  {
+    "id": 128,
+    "category": "Sports",
+    "prediction": "A professional football game is briefly delayed when the field goal posts are accidentally raised 50 feet too high due to a machinery error."
+  },
+  {
+    "id": 129,
+    "category": "Sports",
+    "prediction": "A surprising champion emerges in a major marathon: a runner who completed the entire race while wearing a full, non-restrictive plush donkey costume."
+  },
+  {
+    "id": 130,
+    "category": "Sports",
+    "prediction": "A major league team announces a new, highly complex training schedule that requires players to spend 30 minutes daily perfecting their sad puppy dog eyes."
+  },
+  {
+    "id": 131,
+    "category": "Sports",
+    "prediction": "The final round of a major video game tournament is won when the winning player’s cat accidentally steps on the controller at the exact right moment."
+  },
+  {
+    "id": 132,
+    "category": "Sports",
+    "prediction": "A famous retired basketball player launches a highly successful second career as a professional, highly competitive miniature golf course designer."
+  },
+  {
+    "id": 133,
+    "category": "Sports",
+    "prediction": "A new rule in competitive cycling mandates that all participants must wear a helmet that resembles a perfectly frosted cupcake."
+  },
+  {
+    "id": 134,
+    "category": "Sports",
+    "prediction": "The world record for the longest underwater breath-holding is broken by a non-athlete who was simply looking for a lost wedding ring in a pool."
+  },
+  {
+    "id": 135,
+    "category": "Sports",
+    "prediction": "A professional sports league implements a new rule requiring all team equipment bags to be permanently scented like a freshly mown hay field."
+  },
+  {
+    "id": 136,
+    "category": "Sports",
+    "prediction": "A major stadium's lighting system malfunctions and illuminates the entire game in a calming, continuous shade of lavender."
+  },
+  {
+    "id": 137,
+    "category": "Sports",
+    "prediction": "A famous retired athlete announces their intention to be the first person to peacefully cross a continent using only a pogo stick and a large umbrella."
+  },
+  {
+    "id": 138,
+    "category": "Sports",
+    "prediction": "A professional team is surprisingly disqualified from a major tournament when their official mascot is revealed to be a slightly confused, oversized poodle."
+  },
+  {
+    "id": 139,
+    "category": "Sports",
+    "prediction": "The final shot of a basketball game is blocked when a non-threatening, errant drone delivering a single slice of pizza flies into the ball's trajectory."
+  },
+  {
+    "id": 140,
+    "category": "Sports",
+    "prediction": "A new Olympic event is created for 'Competitive Tree Climbing,' judged on speed, style, and the height of the resulting smile."
+  },
+  {
+    "id": 141,
+    "category": "Sports",
+    "prediction": "A famous professional swimmer is revealed to have a bizarre, non-harmful phobia of all perfectly symmetrical geometric shapes."
+  },
+  {
+    "id": 142,
+    "category": "Sports",
+    "prediction": "A major league baseball team announces a new, highly exclusive fan section where every seat is a luxurious, gently swinging hammock."
+  },
+  {
+    "id": 143,
+    "category": "Sports",
+    "prediction": "A new, highly anticipated sports documentary is released and is revealed to be a 90-minute film entirely dedicated to the care and maintenance of soccer goal nets."
+  },
+  {
+    "id": 144,
+    "category": "Sports",
+    "prediction": "The world record for the longest continuous game of musical chairs is unexpectedly broken by a small group of highly focused college students."
+  },
+  {
+    "id": 145,
+    "category": "Sports",
+    "prediction": "A major sports league announces a new, highly complex training program that requires all athletes to spend two hours daily practicing dramatic curtain drops."
+  },
+  {
+    "id": 146,
+    "category": "Sports",
+    "prediction": "A professional golfer wins a major tournament after using a ball that was accidentally filled with highly concentrated, non-toxic glitter."
+  },
+  {
+    "id": 147,
+    "category": "Sports",
+    "prediction": "A new, viral sports challenge involves participants attempting to silently communicate the full lyrics of a national anthem using only expressive eyebrow movements."
+  },
+  {
+    "id": 148,
+    "category": "Sports",
+    "prediction": "The final round of a competitive cheese rolling event is unexpectedly won by a runaway, non-threatening garden gnome with surprisingly aerodynamic qualities."
+  },
+  {
+    "id": 149,
+    "category": "Sports",
+    "prediction": "A famous athlete launches a highly successful, non-toxic line of luxury, artisanal modeling clay used for pre-game focus."
+  },
+  {
+    "id": 150,
+    "category": "Sports",
+    "prediction": "A major league team's new theme song is revealed to be a very quiet, non-threatening, slightly out-of-tune rendition of a nursery rhyme played on a ukulele."
+  }
+]

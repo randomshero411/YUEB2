@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Science & Space",
+    "prediction": "Astronomers discover a rogue planet entirely composed of highly organized cubic crystals, defying current formation models."
+  },
+  {
+    "id": 2,
+    "category": "Science & Space",
+    "prediction": "A new, easily synthesized element is created in a university lab but is immediately lost when it turns out to be lighter than air."
+  },
+  {
+    "id": 3,
+    "category": "Science & Space",
+    "prediction": "A small object launched into Earth orbit years ago is identified as a perfectly preserved, petrified giant hot dog from the 1960s."
+  },
+  {
+    "id": 4,
+    "category": "Science & Space",
+    "prediction": "Researchers accidentally use a standard kitchen microwave to produce the first stable, room-temperature superconductor."
+  },
+  {
+    "id": 5,
+    "category": "Science & Space",
+    "prediction": "The next major planetary rover mission is delayed when its AI system refuses to operate without a new, custom-knitted 'sweater.'"
+  },
+  {
+    "id": 6,
+    "category": "Science & Space",
+    "prediction": "A rare type of meteor shower is predicted to rain down millions of tiny, harmless, brightly colored, edible candies."
+  },
+  {
+    "id": 7,
+    "category": "Science & Space",
+    "prediction": "Scientists discover a previously unknown species of deep-sea jellyfish that is completely invisible except under the light of a full moon."
+  },
+  {
+    "id": 8,
+    "category": "Science & Space",
+    "prediction": "A particle physics experiment unexpectedly opens a tiny, short-lived portal to a dimension that is visually identical to an extremely messy closet."
+  },
+  {
+    "id": 9,
+    "category": "Science & Space",
+    "prediction": "The first public test of a commercial space elevator is briefly halted when a squirrel mistakes the cable for a tree branch."
+  },
+  {
+    "id: 10",
+    "category": "Science & Space",
+    "prediction": "A major scientific paper is published showing that the speed of light is slightly slower when measured inside a particularly dusty attic."
+  },
+  {
+    "id": 11,
+    "category": "Science & Space",
+    "prediction": "Biologists find a massive forest of ancient, genetically unique mushrooms that only produce light when a complex equation is solved nearby."
+  },
+  {
+    "id": 12,
+    "category": "Science & Space",
+    "prediction": "An orbital telescope captures a stunning image of a distant galaxy that bears an uncanny resemblance to a cartoon portrait of a famous historical figure."
+  },
+  {
+    "id": 13,
+    "category": "Science & Space",
+    "prediction": "A new theory on gravity suggests that weak gravitational pull is caused by objects secretly whispering jokes to each other."
+  },
+  {
+    "id": 14,
+    "category": "Science & Space",
+    "prediction": "The international space station temporarily loses communications because an astronaut brought too many non-essential novelty socks."
+  },
+  {
+    "id": 15,
+    "category": "Science & Space",
+    "prediction": "A long-standing problem in mathematics is solved by a high school student who credits the breakthrough to a dream about dancing numbers."
+  },
+  {
+    "id": 16,
+    "category": "Science & Space",
+    "prediction": "The discovery of a hidden chamber in a national monument reveals not ancient artifacts, but a functioning, 500-year-old perpetual motion machine."
+  },
+  {
+    "id": 17,
+    "category": "Science & Space",
+    "prediction": "A deep-sea thermal vent is discovered that emits not superheated water, but a continuous stream of lukewarm, perfectly carbonated lemonade."
+  },
+  {
+    "id": 18,
+    "category": "Science & Space",
+    "prediction": "A planetary defense satellite designed to track asteroids briefly mistakes a flock of migrating geese for a major cosmic threat."
+  },
+  {
+    "id": 19,
+    "category": "Science & Space",
+    "prediction": "A massive, non-harmful solar flare causes every clock and digital screen worldwide to momentarily display the year 1999."
+  },
+  {
+    "id": 20,
+    "category": "Science & Space",
+    "prediction": "The world's most sensitive seismograph unexpectedly detects rhythmic tapping that is later confirmed to be a massive underground network of polite mole people."
+  },
+  {
+    "id": 21,
+    "category": "Science & Space",
+    "prediction": "Researchers find a way to genetically engineer moss that grows in the shape of complex geometric spirals."
+  },
+  {
+    "id": 22,
+    "category": "Science & Space",
+    "prediction": "The highly-anticipated new map of the cosmic microwave background reveals an unmistakable, giant image of a smiling cartoon cat."
+  },
+  {
+    "id": 23,
+    "category": "Science & Space",
+    "prediction": "A physicist accidentally discovers the secret to teleportation while attempting to evenly spread butter on toast."
+  },
+  {
+    "id": 24,
+    "category": "Science & Space",
+    "prediction": "A newly discovered exoplanet is confirmed to be completely covered in liquid cheese, making it the most studied object in the galaxy."
+  },
+  {
+    "id": 25,
+    "category": "Science & Space",
+    "prediction": "An ancient biological mechanism is discovered that allows certain desert tortoises to predict lottery numbers with 90% accuracy."
+  },
+  {
+    "id": 26,
+    "category": "Science & Space",
+    "prediction": "A new, revolutionary battery design is announced, but it requires a constant feed of high-quality molasses to function."
+  },
+  {
+    "id": 27,
+    "category": "Science & Space",
+    "prediction": "A signal from a deep-space probe is finally decoded and consists only of a repeating loop of a 1980s pop song."
+  },
+  {
+    "id: 28",
+    "category": "Science & Space",
+    "prediction": "A famous paleontologist publishes a paper concluding that dinosaurs went extinct because they were terrible at parallel parking."
+  },
+  {
+    "id": 29,
+    "category": "Science & Space",
+    "prediction": "The first sample returned from an asteroid is revealed to be perfectly spherical and has a surface texture like a newly polished bowling ball."
+  },
+  {
+    "id": 30,
+    "category": "Science & Space",
+    "prediction": "A long-running physics experiment on zero-point energy is accidentally short-circuited by a banana peel."
+  },
+  {
+    "id": 31,
+    "category": "Science & Space",
+    "prediction": "Biologists confirm that certain tropical frogs can communicate across continents by subtly altering the frequency of their croaks."
+  },
+  {
+    "id": 32,
+    "category": "Science & Space",
+    "prediction": "A probe exploring the upper atmosphere of Jupiter briefly detects a massive, non-threatening echo of a hearty chuckle."
+  },
+  {
+    "id": 33,
+    "category": "Science & Space",
+    "prediction": "A revolutionary new material is invented that is completely immune to wear and tear but spontaneously bursts into bubbles every seven hours."
+  },
+  {
+    "id": 34,
+    "category": "Science & Space",
+    "prediction": "A high-power laser system designed for mapping the moon is accidentally aimed at a street vendor's ice cream cart, slightly warming the product."
+  },
+  {
+    "id": 35,
+    "category": "Science & Space",
+    "prediction": "Oceanographers discover a massive underwater cave system that appears to be structurally identical to a luxury mid-century modern home."
+  },
+  {
+    "id": 36,
+    "category": "Science & Space",
+    "prediction": "A remote sensor deep in the Amazon jungle records a continuous, non-stop recording of a single, perfectly played guitar chord."
+  },
+  {
+    "id": 37,
+    "category": "Science & Space",
+    "prediction": "Scientists announce a successful method for converting ordinary rainwater into non-addictive, highly effective flavored sparkling water."
+  },
+  {
+    "id": 38,
+    "category": "Science & Space",
+    "prediction": "The planned Mars colonization effort is unexpectedly delayed after the lead robotics scientist insists on only using construction materials woven by hand."
+  },
+  {
+    "id": 39,
+    "category": "Science & Space",
+    "prediction": "A new form of non-magnetic magnetism is discovered that can only be activated by the sound of a kazoo."
+  },
+  {
+    "id": 40,
+    "category": "Science & Space",
+    "prediction": "A groundbreaking medical discovery reveals that eating a specific type of purple cabbage can briefly grant the ability to understand dogs."
+  },
+  {
+    "id": 41,
+    "category": "Science & Space",
+    "prediction": "A rare astronomical alignment causes all television signals on Earth to momentarily swap their audio tracks with a random cooking show."
+  },
+  {
+    "id": 42,
+    "category": "Science & Space",
+    "prediction": "Biologists find that a common household dust mite has a complex, previously undetected social structure and elaborate miniature dance rituals."
+  },
+  {
+    "id": 43,
+    "category": "Science & Space",
+    "prediction": "A new, low-cost fusion reactor is successfully tested, but its exhaust byproduct is a persistent, harmless cloud of grape-scented smoke."
+  },
+  {
+    "id": 44,
+    "category": "Science & Space",
+    "prediction": "A high-altitude balloon carrying a scientific payload is briefly mistaken by a global air traffic control system for a rogue pizza box."
+  },
+  {
+    "id": 45,
+    "category": "Science & Space",
+    "prediction": "Researchers looking into deep-sea geology find a massive rock formation that is clearly inscribed with the name of a mediocre breakfast cereal."
+  },
+  {
+    "id": 46,
+    "category": "Science & Space",
+    "prediction": "A rare solar phenomenon causes all shadows worldwide to briefly change color to an electric lime green."
+  },
+  {
+    "id": 47,
+    "category": "Science & Space",
+    "prediction": "A scientific study proves that the optimal number of holes in Swiss cheese is $7 \pm 1$ for perfect sandwich integration."
+  },
+  {
+    "id": 48,
+    "category": "Science & Space",
+    "prediction": "A deep-space radio observatory receives a clear, deliberate signal that, upon translation, turns out to be a detailed complaint about galactic traffic."
+  },
+  {
+    "id": 49,
+    "category": "Science & Space",
+    "prediction": "The first human-crewed mission to an asteroid is forced to abort when the crew realizes they forgot to pack a can opener."
+  },
+  {
+    "id": 50,
+    "category": "Science & Space",
+    "prediction": "A large particle collider test is postponed when a safety inspector realizes the main cooling system is running on expired yogurt."
+  },
+  {
+    "id": 51,
+    "category": "Science & Space",
+    "prediction": "Geologists discover a previously unknown subterranean layer of Earth that is composed entirely of shimmering, slightly chewy nougat."
+  },
+  {
+    "id": 52,
+    "category": "Science & Space",
+    "prediction": "A newly deployed weather satellite instantly breaks when it is struck by a single, fast-moving, very large hailstone."
+  },
+  {
+    "id": 53,
+    "category": "Science & Space",
+    "prediction": "A physics breakthrough confirms that certain wavelengths of light can be used to perfectly fold paper airplanes."
+  },
+  {
+    "id": 54,
+    "category": "Science & Space",
+    "prediction": "Marine biologists discover a type of bioluminescent algae that only flashes its light in the exact rhythm of 1970s disco music."
+  },
+  {
+    "id": 55,
+    "category": "Science & Space",
+    "prediction": "An astronomy team discovers a nebula that visually resembles a giant, peaceful teddy bear floating among the stars."
+  },
+  {
+    "id": 56,
+    "category": "Science & Space",
+    "prediction": "The formula for a universal solvent is accidentally discovered in the residue of a forgotten cup of coffee."
+  },
+  {
+    "id": 57,
+    "category": "Science & Space",
+    "prediction": "A high-energy laser experiment designed to study atmospheric conditions briefly turns the upper atmosphere into a temporary aurora borealis shaped like a giant pretzel."
+  },
+  {
+    "id": 58,
+    "category": "Science & Space",
+    "prediction": "The world's largest telescope is temporarily decommissioned after a bird nests directly on the main lens and refuses to move."
+  },
+  {
+    "id": 59,
+    "category": "Science & Space",
+    "prediction": "A forgotten time capsule from the 1950s is discovered to contain the only surviving copy of the blueprints for a successful time machine."
+  },
+  {
+    "id": 60,
+    "category": "Science & Space",
+    "prediction": "Paleontologists find a perfectly preserved dinosaur fossil that appears to be actively holding a briefcase."
+  },
+  {
+    "id": 61,
+    "category": "Science & Space",
+    "prediction": "A major scientific paper concludes that all biological life is subtly influenced by the daily rotation of a specific antique globe."
+  },
+  {
+    "id": 62,
+    "category": "Science & Space",
+    "prediction": "A new, highly potent bioweapon is accidentally developed that can instantly turn any piece of bread into a perfectly toasted crouton."
+  },
+  {
+    "id": 63,
+    "category": "Science & Space",
+    "prediction": "An experimental acoustic device designed to communicate with marine life successfully makes contact, but the response is a request for more shrimp."
+  },
+  {
+    "id": 64,
+    "category": "Science & Space",
+    "prediction": "A highly venomous, newly discovered spider species is found to create webs that are structurally perfect, scaled-down models of famous bridges."
+  },
+  {
+    "id": 65,
+    "category": "Science & Space",
+    "prediction": "The first warp drive prototype is successfully tested but only causes the immediate area to smell strongly of fresh baked cookies."
+  },
+  {
+    "id": 66,
+    "category": "Science & Space",
+    "prediction": "Scientists finally locate the physical source of all static electricity, which turns out to be a small, constantly vibrating patch of velvet."
+  },
+  {
+    "id": 67,
+    "category": "Science & Space",
+    "prediction": "A new type of solar energy cell is created that works best when completely covered in a thin layer of marshmallow fluff."
+  },
+  {
+    "id": 68,
+    "category": "Science & Space",
+    "prediction": "An ancient, previously indecipherable stone tablet is finally translated and contains only detailed instructions for making a perfect cup of tea."
+  },
+  {
+    "id": 69,
+    "category": "Science & Space",
+    "prediction": "The launch of a deep-sea submersible is delayed when it is discovered the main camera lens cap was simply a jar lid painted black."
+  },
+  {
+    "id": 70,
+    "category": "Science & Space",
+    "prediction": "A new planet orbiting a nearby star is discovered to have rings made entirely of extremely large, purple rubber bands."
+  },
+  {
+    "id": 71,
+    "category": "Science & Space",
+    "prediction": "A rare atmospheric inversion causes the sound of a large city to be heard clearly over 500 miles away for 12 hours."
+  },
+  {
+    "id": 72,
+    "category": "Science & Space",
+    "prediction": "Researchers looking into the genetics of common house plants accidentally create one that can flawlessly mimic human laughter."
+  },
+  {
+    "id": 73,
+    "category": "Science & Space",
+    "prediction": "A new chemical compound is synthesized that, when mixed with water, can turn any liquid into a mild, non-alcoholic eggnog substitute."
+  },
+  {
+    "id": 74,
+    "category": "Science & Space",
+    "prediction": "A satellite taking high-resolution surface images of the moon finds a massive, perfectly circular, unexplained crop circle formation."
+  },
+  {
+    "id": 75,
+    "category": "Science & Space",
+    "prediction": "The world's most powerful microscope is accidentally focused on a slice of pepperoni, revealing a tiny, hidden ecosystem."
+  },
+  {
+    "id": 76,
+    "category": "Science & Space",
+    "prediction": "A study on the migration patterns of butterflies reveals they navigate by following the subtle broadcast signals of 1980s sitcom reruns."
+  },
+  {
+    "id": 77,
+    "category": "Science & Space",
+    "prediction": "A probe drilling into the Arctic ice sheet discovers a perfectly preserved, 10,000-year-old ice sculpture of a friendly sea serpent."
+  },
+  {
+    "id": 78,
+    "category": "Science & Space",
+    "prediction": "Scientists announce that the key to effortless flight is simply to wear mismatched socks, finally solving the aerodynamics puzzle."
+  },
+  {
+    "id": 79,
+    "category": "Science & Space",
+    "prediction": "A large-scale effort to map the ocean floor unexpectedly reveals a full-sized, pristine replica of the Eiffel Tower."
+  },
+  {
+    "id": 80,
+    "category": "Science & Space",
+    "prediction": "An experimental weather modification system designed to create gentle rain instead produces a brief, harmless shower of lukewarm, unflavored gelatin cubes."
+  },
+  {
+    "id": 81,
+    "category": "Science & Space",
+    "prediction": "A biological discovery finds that the secret to eternal youth is simply maintaining a daily diet of exactly three radishes."
+  },
+  {
+    "id": 82,
+    "category": "Science & Space",
+    "prediction": "A powerful astronomical radio signal is detected that broadcasts only a long, detailed, and completely inaccurate weather forecast for Earth."
+  },
+  {
+    "id": 83,
+    "category": "Science & Space",
+    "prediction": "A new class of materials is developed that can absorb all light except the color turquoise."
+  },
+  {
+    "id": 84,
+    "category": "Science & Space",
+    "prediction": "The launch of a heavily-funded rocket is scrubbed at the last second after a highly trained launch technician spots a small crack in the paint."
+  },
+  {
+    "id": 85,
+    "category": "Science & Space",
+    "prediction": "A new theory in neuroscience suggests that the key to true genius is having a favorite color that changes every three hours."
+  },
+  {
+    "id": 86,
+    "category": "Science & Space",
+    "prediction": "Deep-sea divers exploring an uncharted trench find a living, non-threatening fish species that has the undeniable facial features of a famous comedian."
+  },
+  {
+    "id": 87,
+    "category": "Science & Space",
+    "prediction": "A rare alignment of Earth's magnetosphere causes all metallic objects to briefly emit a faint, calming lavender scent."
+  },
+  {
+    "id": 88,
+    "category": "Science & Space",
+    "prediction": "The world's largest digital archive of scientific papers is briefly hacked and every title is changed to a pun about ducks."
+  },
+  {
+    "id": 89,
+    "category": "Science & Space",
+    "prediction": "An ancient, extinct plant species is successfully resurrected and immediately begins singing lullabies when the sun sets."
+  },
+  {
+    "id": 90,
+    "category": "Science & Space",
+    "prediction": "A probe sent to study the Sun's magnetic field transmits a final image that clearly shows the star winking."
+  },
+  {
+    "id": 91,
+    "category": "Science & Space",
+    "prediction": "A highly specialized environmental monitoring drone is briefly hijacked by a cloud of very determined, tiny butterflies."
+  },
+  {
+    "id": 92,
+    "category": "Science & Space",
+    "prediction": "A newly synthesized compound is discovered that can turn any plastic item into a high-quality, fully recyclable glass."
+  },
+  {
+    "id": 93,
+    "category": "Science & Space",
+    "prediction": "A rare cosmic ray burst causes every portable radio on Earth to temporarily tune into a station playing only sea shanties."
+  },
+  {
+    "id": 94,
+    "category": "Science & Space",
+    "prediction": "Scientists finally figure out how to stop time, but only for exactly 15 seconds, and only when everyone in the room is looking away."
+  },
+  {
+    "id": 95,
+    "category": "Science & Space",
+    "prediction": "A deep-ocean sonar sweep detects the unmistakable sound of a giant, happily humming teapot on the seabed."
+  },
+  {
+    "id": 96,
+    "category": "Science & Space",
+    "prediction": "A new breakthrough in optics allows for the creation of completely transparent materials that are surprisingly difficult to look through."
+  },
+  {
+    "id": 97,
+    "category": "Science & Space",
+    "prediction": "A highly advanced climate model unexpectedly predicts a global trend of slightly warmer weather, but only on Tuesdays."
+  },
+  {
+    "id": 98,
+    "category": "Science & Space",
+    "prediction": "A new type of fungus is discovered that grows exclusively on forgotten libraries and smells faintly of old leather and new ideas."
+  },
+  {
+    "id": 99,
+    "category": "Science & Space",
+    "prediction": "A space telescope designed to look for black holes instead captures a spectacular image of a massive, luminous space potato."
+  },
+  {
+    "id": 100,
+    "category": "Science & Space",
+    "prediction": "A major scientific conference is briefly evacuated when a high-tech robotic display model begins uncontrollably juggling small rubber chickens."
+  },
+  {
+    "id": 101,
+    "category": "Science & Space",
+    "prediction": "A new form of energy is created that can power a small city, but only if the device is continuously serenaded by a flute player."
+  },
+  {
+    "id": 102,
+    "category": "Science & Space",
+    "prediction": "Geologists discover a massive cavern where the air is so pure it tastes exactly like freshly squeezed orange juice."
+  },
+  {
+    "id": 103,
+    "category": "Science & Space",
+    "prediction": "The development of a fully regenerative organism is successful, but the organism can only regenerate into slightly smaller versions of itself."
+  },
+  {
+    "id": 104,
+    "category": "Science & Space",
+    "prediction": "A team of microbiologists discovers a new bacterium that organizes itself into tiny, perfectly readable poetry."
+  },
+  {
+    "id": 105,
+    "category": "Science & Space",
+    "prediction": "An ancient star is observed to suddenly and briefly pulse in the rhythm of a common children's nursery rhyme."
+  },
+  {
+    "id": 106,
+    "category": "Science & Space",
+    "prediction": "A newly invented invisibility cloak works perfectly, but only when the wearer is singing the scale of B-flat minor."
+  },
+  {
+    "id": 107,
+    "category": "Science & Space",
+    "prediction": "A scientific paper proves that certain varieties of garden gnomes are highly effective at absorbing environmental pollutants."
+  },
+  {
+    "id": 108,
+    "category": "Science & Space",
+    "prediction": "A research vessel in the Pacific encounters a non-threatening, large piece of floating coral that perfectly resembles a vintage rotary phone."
+  },
+  {
+    "id": 109,
+    "category": "Science & Space",
+    "prediction": "An astrophysicist accidentally proves a unified theory of everything, but the entire proof is written on a cocktail napkin that is immediately recycled."
+  },
+  {
+    "id": 110,
+    "category": "Science & Space",
+    "prediction": "A team of botanists successfully hybridizes a flower that blooms only at midnight and smells exactly like freshly brewed coffee."
+  },
+  {
+    "id": 111,
+    "category": "Science & Space",
+    "prediction": "The search for extraterrestrial intelligence (SETI) project receives a mysterious burst of data that contains only the complete list of all world capitals."
+  },
+  {
+    "id": 112,
+    "category": "Science & Space",
+    "prediction": "A new adhesive is developed that can permanently stick anything together, but it only works if applied by a person wearing a plaid shirt."
+  },
+  {
+    "id": 113,
+    "category": "Science & Space",
+    "prediction": "Researchers discover a type of metal that, when struck, plays the first two notes of Beethoven's Fifth Symphony."
+  },
+  {
+    "id": 114,
+    "category": "Science & Space",
+    "prediction": "A robotic probe sent to study the Arctic sea floor is recovered and found to have been extensively decorated with small, non-harmful stick-on gems."
+  },
+  {
+    "id": 115,
+    "category": "Science & Space",
+    "prediction": "A high-powered atmospheric sensor detects a massive, non-threatening bubble of pure, unmixed lavender essential oil floating 10 miles above the Atlantic."
+  },
+  {
+    "id": 116,
+    "category": "Science & Space",
+    "prediction": "A famous theoretical physicist publicly announces that the entire universe is simply a very elaborate, nested series of antique Russian dolls."
+  },
+  {
+    "id": 117,
+    "category": "Science & Space",
+    "prediction": "A new form of non-polluting jet fuel is created, but its only drawback is that it causes the airplane exhaust to temporarily sparkle."
+  },
+  {
+    "id": 118,
+    "category": "Science & Space",
+    "prediction": "A newly discovered comet is observed to be leaving a spectacular, non-toxic, bright pink trail as it passes the Sun."
+  },
+  {
+    "id": 119,
+    "category": "Science & Space",
+    "prediction": "A laboratory accident involving static electricity briefly causes all metal fasteners in the room to turn into soft, pliable rubber bands."
+  },
+  {
+    "id": 120,
+    "category": "Science & Space",
+    "prediction": "The first image transmitted from a new lunar lander is not of the moon, but an extremely high-quality close-up of a smiling house cat."
+  },
+  {
+    "id": 121,
+    "category": "Science & Space",
+    "prediction": "A complex experiment in fluid dynamics reveals that the secret to the perfect splash is adding a small quantity of finely milled pepper."
+  },
+  {
+    "id": 122,
+    "category": "Science & Space",
+    "prediction": "A previously undetected layer of ozone is discovered that appears to smell strongly and pleasantly of pine needles."
+  },
+  {
+    "id": 123,
+    "category": "Science & Space",
+    "prediction": "A new, low-power optical device is invented that can magnify any object up to 1000x, but only when the object is balanced on a tiny spoon."
+  },
+  {
+    "id": 124,
+    "category": "Science & Space",
+    "prediction": "A rare subatomic particle is finally detected, and it is revealed to be perfectly circular and vibrating to the beat of a conga drum."
+  },
+  {
+    "id": 125,
+    "category": "Science & Space",
+    "prediction": "A long-lost ancient observatory is found, containing detailed celestial charts that inexplicably show the constellations organized into the shapes of various farm animals."
+  },
+  {
+    "id": 126,
+    "category": "Science & Space",
+    "prediction": "A research station in Antarctica records a continuous, non-threatening, very polite cough coming from deep within the ice."
+  },
+  {
+    "id": 127,
+    "category": "Science & Space",
+    "prediction": "The final stage of a rocket launch fails, not due to a technical error, but because a forgotten party streamer got tangled in the controls."
+  },
+  {
+    "id": 128,
+    "category": "Science & Space",
+    "prediction": "A scientific study proves that the optimal condition for growing award-winning zucchini is playing them a steady diet of classical chamber music."
+  },
+  {
+    "id": 129,
+    "category": "Science & Space",
+    "prediction": "A newly discovered star system is visually stunning but emits an extremely quiet, high-frequency sound that can only be heard by professional whistlers."
+  },
+  {
+    "id": 130,
+    "category": "Science & Space",
+    "prediction": "A major physics experiment attempting to create a miniature black hole accidentally creates a miniature, perfectly organized pile of laundry instead."
+  },
+  {
+    "id": 131,
+    "category": "Science & Space",
+    "prediction": "A forgotten biological sample on a shelf is revealed to be a new form of life that communicates entirely through interpretive dance."
+  },
+  {
+    "id": 132,
+    "category": "Science & Space",
+    "prediction": "A research team successfully develops a chemical agent that allows any plant to grow perfectly sideways, defying gravity."
+  },
+  {
+    "id": 133,
+    "category": "Science & Space",
+    "prediction": "A new satellite is launched into space carrying a simple, battery-powered boombox that plays only one-hit wonders from the 1990s."
+  },
+  {
+    "id": 134,
+    "category": "Science & Space",
+    "prediction": "The secret to anti-gravity is discovered to be a complex, specific combination of cinnamon, sugar, and finely ground coffee."
+  },
+  {
+    "id": 135,
+    "category": "Science & Space",
+    "prediction": "An unexplained magnetic anomaly temporarily causes all compasses worldwide to point directly to the nearest bowl of lukewarm oatmeal."
+  },
+  {
+    "id": 136,
+    "category": "Science & Space",
+    "prediction": "A new, highly efficient form of kinetic energy generation is found to be based entirely on the subtle movements of sleeping house cats."
+  },
+  {
+    "id": 137,
+    "category": "Science & Space",
+    "prediction": "Scientists discover a new layer in the Earth’s mantle that acts as a giant, permanent, slightly muffled echo chamber."
+  },
+  {
+    "id": 138,
+    "category": "Science & Space",
+    "prediction": "A new medical procedure is developed that can safely turn bone into a high-grade, food-safe porcelain."
+  },
+  {
+    "id": 139,
+    "category": "Science & Space",
+    "prediction": "A deep-space probe unexpectedly changes course and begins sending back high-resolution images of perfectly sculpted space hedgehogs."
+  },
+  {
+    "id": 140,
+    "category": "Science & Space",
+    "prediction": "A massive, non-threatening iceberg breaks off from a glacier and is discovered to be perfectly square with a giant 'X' marked on top."
+  },
+  {
+    "id": 141,
+    "category": "Science & Space",
+    "prediction": "A new type of glass is invented that is completely transparent but only allows light to pass through in the shape of a smiling face."
+  },
+  {
+    "id": 142,
+    "category": "Science & Space",
+    "prediction": "An ancient, previously undiscovered cave painting is found and depicts astronauts casually sharing a bowl of soup with a dinosaur."
+  },
+  {
+    "id": 143,
+    "category": "Science & Space",
+    "prediction": "The most powerful radio telescope on Earth receives a brief, clear transmission that is simply someone aggressively clearing their throat."
+  },
+  {
+    "id": 144,
+    "category": "Science & Space",
+    "prediction": "A newly discovered species of iridescent beetle is found to naturally excrete a substance that is a perfect, non-toxic, temporary hair dye."
+  },
+  {
+    "id": 145,
+    "category": "Science & Space",
+    "prediction": "A large-scale climate project unexpectedly results in a new, stable cloud formation that is permanently shaped like a giant, peaceful rubber ducky."
+  },
+  {
+    "id": 146,
+    "category": "Science & Space",
+    "prediction": "Researchers looking for a cure for the common cold accidentally discover a formula that can make any object float exactly one inch off the ground."
+  },
+  {
+    "id": 147,
+    "category": "Science & Space",
+    "prediction": "A new method for clean water purification is announced, which involves running the water exclusively through a series of antique trombones."
+  },
+  {
+    "id": 148,
+    "category": "Science & Space",
+    "prediction": "A massive, non-harmful asteroid passes close to Earth and its gravitational pull briefly and perfectly organizes all the socks in a single continent."
+  },
+  {
+    "id": 149,
+    "category": "Science & Space",
+    "prediction": "The final test of a magnetic levitation train is a success, but the train briefly levitates so high it enters the stratosphere."
+  },
+  {
+    "id": 150,
+    "category": "Science & Space",
+    "prediction": "An old, forgotten scientific textbook is found to contain a fully accurate, hand-drawn diagram of a future-era spacecraft."
+  }
+]

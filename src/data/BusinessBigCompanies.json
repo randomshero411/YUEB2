@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Business & Big Companies",
+    "prediction": "A major coffee chain begins selling coffee-flavored toothpaste, which instantly becomes a viral hit."
+  },
+  {
+    "id": 2,
+    "category": "Business & Big Companies",
+    "prediction": "A popular fast-food chain opens its first 'fine dining' establishment with a fixed-price, 12-course menu."
+  },
+  {
+    "id": 3,
+    "category": "Business & Big Companies",
+    "prediction": "The stock price of a forgotten typewriter ribbon company unexpectedly surges due to a single, influential celebrity endorsement."
+  },
+  {
+    "id": 4,
+    "category": "Business & Big Companies",
+    "prediction": "A massive merger occurs between a leading pet food company and a luxury artisanal ice cream maker."
+  },
+  {
+    "id": 5,
+    "category": "Business & Big Companies",
+    "prediction": "A major airline announces that all its future flights will be powered exclusively by ethically sourced artisanal beeswax."
+  },
+  {
+    "id": 6,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in extremely simple paper clips achieves a $1 billion valuation after a single, complex viral marketing campaign."
+  },
+  {
+    "id": 7,
+    "category": "Business & Big Companies",
+    "prediction": "The CEO of a massive tech conglomerate switches roles with the head gardener of a regional botanical museum for a full year."
+  },
+  {
+    "id": 8,
+    "category": "Business & Big Companies",
+    "prediction": "A popular breakfast cereal is recalled worldwide because a batch was accidentally filled with non-toxic, polished river stones."
+  },
+  {
+    "id": 9,
+    "category": "Business & Big Companies",
+    "prediction": "A major bank mistakenly sends out account statements that are entirely written in rhyming couplets."
+  },
+  {
+    "id": 10,
+    "category": "Business & Big Companies",
+    "prediction": "A luxury car manufacturer releases a new model that can only be driven while wearing bespoke, hand-stitched silk gloves."
+  },
+  {
+    "id": 11,
+    "category": "Business & Big Companies",
+    "prediction": "The entire inventory of a global furniture retailer is recalled because every item was accidentally designed with one leg shorter than the others."
+  },
+  {
+    "id": 12,
+    "category": "Business & Big Companies",
+    "prediction": "A new, highly exclusive cryptocurrency is launched where the mining process requires knitting a tiny sweater for a garden gnome."
+  },
+  {
+    "id": 13,
+    "category": "Business & Big Companies",
+    "prediction": "A famous athletic brand introduces a line of sneakers designed to be worn entirely on the hands."
+  },
+  {
+    "id": 14,
+    "category": "Business & Big Companies",
+    "prediction": "A global shipping company changes its delivery method to only use friendly, slightly oversized hot air balloons."
+  },
+  {
+    "id": 15,
+    "category": "Business & Big Companies",
+    "prediction": "A massive retail chain attempts a rebranding by having all employees communicate only through elaborate, synchronized dance routines."
+  },
+  {
+    "id": 16,
+    "category": "Business & Big Companies",
+    "prediction": "The announcement of a seemingly boring merger between two small utility companies causes a massive, inexplicable spike in the world's copper prices."
+  },
+  {
+    "id": 17,
+    "category": "Business & Big Companies",
+    "prediction": "A major beverage company launches a new soda flavor based entirely on the taste of nostalgia and disappointment."
+  },
+  {
+    "id": 18,
+    "category": "Business & Big Companies",
+    "prediction": "The most successful corporate venture of the year is a physical newsletter delivered only by trained, tiny robots on tricycles."
+  },
+  {
+    "id": 19,
+    "category": "Business & Big Companies",
+    "prediction": "A global electronics manufacturer accidentally launches an entire line of headphones that can only play polka music."
+  },
+  {
+    "id": 20,
+    "category": "Business & Big Companies",
+    "prediction": "A high-end fashion brand releases a limited edition backpack that contains a fully functional, miniature bird feeder."
+  },
+  {
+    "id": 21,
+    "category": "Business & Big Companies",
+    "prediction": "A popular streaming service announces a new pricing tier that requires users to spend five minutes daily complimenting the service's logo."
+  },
+  {
+    "id": 22,
+    "category": "Business & Big Companies",
+    "prediction": "A major oil company invests heavily in a new, sustainable energy source derived entirely from highly flammable, artisanal wood chips."
+  },
+  {
+    "id": 23,
+    "category": "Business & Big Companies",
+    "prediction": "A nationwide chain of dry cleaners introduces a viral new loyalty program based on collecting rare, numbered lint balls."
+  },
+  {
+    "id": 24,
+    "category": "Business & Big Companies",
+    "prediction": "A pharmaceutical company announces a new, highly effective drug whose only side effect is a temporary ability to flawlessly sing opera."
+  },
+  {
+    "id": 25,
+    "category": "Business & Big Companies",
+    "prediction": "A major toy company unexpectedly releases a limited-edition action figure based on a highly specific, obscure 19th-century librarian."
+  },
+  {
+    "id": 26,
+    "category": "Business & Big Companies",
+    "prediction": "The stock market temporarily halts trading because a crucial index fund accidentally invested its entire capital in vintage beanie babies."
+  },
+  {
+    "id": 27,
+    "category": "Business & Big Companies",
+    "prediction": "A giant grocery store chain replaces all its cashier lanes with automated self-checkout systems that speak only in haiku."
+  },
+  {
+    "id": 28,
+    "category": "Business & Big Companies",
+    "prediction": "A famous luxury chocolate company unveils a new, exclusive truffle that must be consumed while standing on one foot."
+  },
+  {
+    "id": 29,
+    "category": "Business & Big Companies",
+    "prediction": "A major telecom provider launches a new 6G network whose signal is significantly boosted by the presence of large houseplants."
+  },
+  {
+    "id": 30,
+    "category": "Business & Big Companies",
+    "prediction": "A leading search engine announces it is merging with a company that specializes in manufacturing rubber band balls."
+  },
+  {
+    "id": 31,
+    "category": "Business & Big Companies",
+    "prediction": "A viral marketing stunt involves a major corporation commissioning a massive, public mural painted entirely with mayonnaise."
+  },
+  {
+    "id": 32,
+    "category": "Business & Big Companies",
+    "prediction": "A clothing company successfully sues a competitor for intellectual property infringement over a specific, unique shade of beige."
+  },
+  {
+    "id": 33,
+    "category": "Business & Big Companies",
+    "prediction": "The annual shareholder meeting for a Fortune 500 company is held entirely on a slowly moving carousel."
+  },
+  {
+    "id": 34,
+    "category": "Business & Big Companies",
+    "prediction": "A construction company invents a new, self-healing concrete that automatically grows tiny, decorative clover patches after it cures."
+  },
+  {
+    "id": 35,
+    "category": "Business & Big Companies",
+    "prediction": "A popular home goods brand releases a line of kitchen sponges that, when wet, play a short clip of a motivational speaker."
+  },
+  {
+    "id": 36,
+    "category": "Business & Big Companies",
+    "prediction": "The market value of a brand specializing in high-quality, blank, spiral-bound notebooks briefly surpasses that of a major tech hardware company."
+  },
+  {
+    "id": 37,
+    "category": "Business & Big Companies",
+    "prediction": "A massive recall of bottled water occurs when it is discovered that every bottle contains a single, perfectly formed, tiny plastic flamingo."
+  },
+  {
+    "id": 38,
+    "category": "Business & Big Companies",
+    "prediction": "An anonymous bidder successfully buys a famous museum, intending to convert it into a highly exclusive, invite-only laundromat."
+  },
+  {
+    "id": 39,
+    "category": "Business & Big Companies",
+    "prediction": "A major hotel chain begins offering rooms where all surfaces and furniture are made entirely of smooth, polished driftwood."
+  },
+  {
+    "id": 40,
+    "category": "Business & Big Companies",
+    "prediction": "A highly successful tech venture is revealed to have been operating out of a tiny, forgotten lighthouse the entire time."
+  },
+  {
+    "id": 41,
+    "category": "Business & Big Companies",
+    "prediction": "The world's largest rubber band manufacturer successfully lobbies to have the rubber band recognized as a valid form of currency."
+  },
+  {
+    "id": 42,
+    "category": "Business & Big Companies",
+    "prediction": "A popular chain restaurant changes its menu entirely to focus on different varieties of miniature potato salads."
+  },
+  {
+    "id": 43,
+    "category": "Business & Big Companies",
+    "prediction": "A major consumer electronics brand releases a smart device whose only function is to accurately count loose change."
+  },
+  {
+    "id": 44,
+    "category": "Business & Big Companies",
+    "prediction": "A global shipping fleet temporarily halts operations when all its container ships suddenly decide to sail in a perfect circle."
+  },
+  {
+    "id": 45,
+    "category": "Business & Big Companies",
+    "prediction": "A famous energy drink company introduces a new, mild, lavender-flavored drink marketed as 'Extreme Relaxation.'"
+  },
+  {
+    "id": 46,
+    "category": "Business & Big Companies",
+    "prediction": "A prominent accounting software company buys a controlling interest in a traveling carnival."
+  },
+  {
+    "id": 47,
+    "category": "Business & Big Companies",
+    "prediction": "The most popular toy of the holiday season is simply a highly polished, non-electric copper cube."
+  },
+  {
+    "id": 48,
+    "category": "Business & Big Companies",
+    "prediction": "A global credit card company briefly changes its customer service number to a line that only plays recordings of rare bird calls."
+  },
+  {
+    "id": 49,
+    "category": "Business & Big Companies",
+    "prediction": "The world's largest furniture retailer unveils a massive, successful viral campaign that consists only of detailed instructions for building a comfortable fort."
+  },
+  {
+    "id": 50,
+    "category": "Business & Big Companies",
+    "prediction": "A luxury brand introduces a line of 'invisible' clothing that sells out within minutes despite having no visible material."
+  },
+  {
+    "id": 51,
+    "category": "Business & Big Companies",
+    "prediction": "The founder of a billion-dollar startup mysteriously decides to spend a year traveling the world only using expired bus tokens."
+  },
+  {
+    "id": 52,
+    "category": "Business & Big Companies",
+    "prediction": "A major music streaming service releases a feature that automatically translates all song lyrics into a complex, made-up language."
+  },
+  {
+    "id": 53,
+    "category": "Business & Big Companies",
+    "prediction": "An office supply company develops a new type of pencil that only writes in a specific, calming shade of light green."
+  },
+  {
+    "id": 54,
+    "category": "Business & Big Companies",
+    "prediction": "A massive recall of a popular children's snack occurs after it is discovered the snack's shape vaguely resembles a poorly drawn map of a minor country."
+  },
+  {
+    "id": 55,
+    "category": "Business & Big Companies",
+    "prediction": "A new brand of bottled air is released, targeting hikers, and its stock price immediately soars to unprecedented levels."
+  },
+  {
+    "id": 56,
+    "category": "Business & Big Companies",
+    "prediction": "A major bookstore chain decides to organize its shelves entirely by the dominant color of the book covers."
+  },
+  {
+    "id": 57,
+    "category": "Business & Big Companies",
+    "prediction": "The world's largest pizza delivery company announces it is pivoting to become a high-end, bespoke umbrella manufacturer."
+  },
+  {
+    "id": 58,
+    "category": "Business & Big Companies",
+    "prediction": "A new energy bar is marketed as providing the energy of a small hydroelectric dam, but only comes in the flavor of unsweetened black licorice."
+  },
+  {
+    "id": 59,
+    "category": "Business & Big Companies",
+    "prediction": "A prominent video game company purchases a chain of regional libraries, vowing to replace all books with interactive game manuals."
+  },
+  {
+    "id": 60,
+    "category": "Business & Big Companies",
+    "prediction": "A viral trend starts where people try to assemble furniture from a major retailer using only their teeth and positive affirmations."
+  },
+  {
+    "id": 61,
+    "category": "Business & Big Companies",
+    "prediction": "A major hotel chain begins offering a 'Silence Suite' where all noise and light are completely eliminated for a $1,000 nightly fee."
+  },
+  {
+    "id": 62,
+    "category": "Business & Big Companies",
+    "prediction": "The most anticipated new piece of tech is simply a high-quality, electric pencil sharpener that sharpens the pencil to exactly a 32.5-degree angle."
+  },
+  {
+    "id": 63,
+    "category": "Business & Big Companies",
+    "prediction": "A prominent advertising firm is hired to promote a new yogurt brand, and its campaign consists only of a single, blurry photograph of a cloud."
+  },
+  {
+    "id": 64,
+    "category": "Business & Big Companies",
+    "prediction": "A massive corporate office tower is suddenly and mysteriously abandoned, with all computers left on and displaying the same stock photo of a happy goat."
+  },
+  {
+    "id": 65,
+    "category": "Business & Big Companies",
+    "prediction": "A famous snack company releases a new chip flavor that is exactly the same as its most popular flavor but with a vastly more complex, fictional backstory."
+  },
+  {
+    "id": 66,
+    "category": "Business & Big Companies",
+    "prediction": "A major shoe company recalls a thousand pairs of sneakers because they were accidentally filled with miniature, non-toxic flower seeds."
+  },
+  {
+    "id": 67,
+    "category": "Business & Big Companies",
+    "prediction": "A globally recognized shipping and logistics company adopts the carrier pigeon as its official mascot and primary mode of internal communication."
+  },
+  {
+    "id": 68,
+    "category": "Business & Big Companies",
+    "prediction": "A new, hyper-exclusive credit card is introduced, whose number automatically changes every time the card is used."
+  },
+  {
+    "id": 69,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in reusable grocery bags begins selling a single bag for the price of a small car, and it immediately sells out."
+  },
+  {
+    "id": 70,
+    "category": "Business & Big Companies",
+    "prediction": "The most volatile stock on the market is revealed to be a publicly traded company that specializes in manufacturing very long shoelaces."
+  },
+  {
+    "id": 71,
+    "category": "Business & Big Companies",
+    "prediction": "A famous toy manufacturer releases a board game so complex and confusing that its instruction manual is immediately nominated for a literary award."
+  },
+  {
+    "id": 72,
+    "category": "Business & Big Companies",
+    "prediction": "A major movie studio announces it will only release films that are exactly 74 minutes long, regardless of the plot."
+  },
+  {
+    "id": 73,
+    "category": "Business & Big Companies",
+    "prediction": "A successful food delivery app starts a side business selling personalized, hand-written compliments to its customers."
+  },
+  {
+    "id": 74,
+    "category": "Business & Big Companies",
+    "prediction": "A clothing company releases a line of shirts that automatically change color to match the owner's immediate surroundings."
+  },
+  {
+    "id": 75,
+    "category": "Business & Big Companies",
+    "prediction": "The stock of a failing chain of video rental stores unexpectedly triples after a viral documentary praises their carpet pattern."
+  },
+  {
+    "id": 76,
+    "category": "Business & Big Companies",
+    "prediction": "A major fast-food chain introduces a 'secret menu' item that is simply a single, unseasoned cucumber slice."
+  },
+  {
+    "id": 77,
+    "category": "Business & Big Companies",
+    "prediction": "A financial company specializing in mortgages and loans rebrands to focus entirely on trading extremely rare bottle caps."
+  },
+  {
+    "id": 78,
+    "category": "Business & Big Companies",
+    "prediction": "A popular soda brand releases a commercial featuring only a group of elderly people vigorously arguing over the correct way to tie a knot."
+  },
+  {
+    "id": 79,
+    "category": "Business & Big Companies",
+    "prediction": "A famous music instrument company announces its newest product is a highly polished rock that promises to 'enhance musical thinking.'"
+  },
+  {
+    "id": 80,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in ergonomic office chairs unveils a design that is so comfortable it instantly puts the user into a light nap."
+  },
+  {
+    "id": 81,
+    "category": "Business & Big Companies",
+    "prediction": "A large chain of department stores converts all its parking lots into high-end, luxury community gardens."
+  },
+  {
+    "id": 82,
+    "category": "Business & Big Companies",
+    "prediction": "A popular candy bar is recalled because the wrapper, when unfolded, contains the entire text of a minor Shakespeare play."
+  },
+  {
+    "id": 83,
+    "category": "Business & Big Companies",
+    "prediction": "A new viral product is released that is simply a tiny, personalized mirror designed to reflect only the user's best features."
+  },
+  {
+    "id": 84,
+    "category": "Business & Big Companies",
+    "prediction": "The most anticipated consumer device of the year is revealed to be a digital picture frame that can only display images of clouds."
+  },
+  {
+    "id": 85,
+    "category": "Business & Big Companies",
+    "prediction": "A major tech company announces a new, highly complex operating system that can only be installed using a specialized, custom-built screwdriver."
+  },
+  {
+    "id": 86,
+    "category": "Business & Big Companies",
+    "prediction": "A famous coffee retailer announces it will only serve drinks in cups made from reclaimed, non-toxic beach sand."
+  },
+  {
+    "id": 87,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in high-security data storage accidentally archives its entire client list inside a perfectly baked baguette."
+  },
+  {
+    "id": 88,
+    "category": "Business & Big Companies",
+    "prediction": "The entire board of a successful corporation resigns to start a commune dedicated to mastering the art of competitive whistling."
+  },
+  {
+    "id": 89,
+    "category": "Business & Big Companies",
+    "prediction": "A popular children's toy company releases a new line of dolls that come with pre-written, complex philosophy dissertations."
+  },
+  {
+    "id": 90,
+    "category": "Business & Big Companies",
+    "prediction": "The value of a niche online store selling only vintage postage stamps briefly surpasses that of a major social media platform."
+  },
+  {
+    "id": 91,
+    "category": "Business & Big Companies",
+    "prediction": "A new breakfast food is launched that is designed to change color based on the user's current level of positive thinking."
+  },
+  {
+    "id": 92,
+    "category": "Business & Big Companies",
+    "prediction": "A major airline accidentally prints all its boarding passes on high-quality, lightly scented linen paper for a week."
+  },
+  {
+    "id": 93,
+    "category": "Business & Big Companies",
+    "prediction": "The CEO of a large software company wins a major award for designing a new font that is scientifically proven to reduce stress."
+  },
+  {
+    "id": 94,
+    "category": "Business & Big Companies",
+    "prediction": "A popular home video game console company releases a new edition that is powered entirely by a hand crank."
+  },
+  {
+    "id": 95,
+    "category": "Business & Big Companies",
+    "prediction": "A global banking institution successfully tests a new security system that requires customers to sing their password to a specific tune."
+  },
+  {
+    "id": 96,
+    "category": "Business & Big Companies",
+    "prediction": "A new brand of bottled beverages is released that promises to taste exactly like the sound of gentle rainfall."
+  },
+  {
+    "id": 97,
+    "category": "Business & Big Companies",
+    "prediction": "A famous electronics manufacturer mistakenly ships a large batch of new TVs that are hardcoded to only display content in black and white."
+  },
+  {
+    "id": 98,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in high-end office paper releases a new ream that is so smooth it is nearly impossible to write on."
+  },
+  {
+    "id": 99,
+    "category": "Business & Big Companies",
+    "prediction": "A massive retail store accidentally starts playing motivational speeches instead of music over its intercom system for a full week."
+  },
+  {
+    "id": 100,
+    "category": "Business & Big Companies",
+    "prediction": "A financial news channel reports on a stock that has skyrocketed, but the company’s only product is a perpetually overflowing bird bath."
+  },
+  {
+    "id": 101,
+    "category": "Business & Big Companies",
+    "prediction": "A new line of high-quality, biodegradable disposable spoons is released that can also be used as tiny, functional flutes."
+  },
+  {
+    "id": 102,
+    "category": "Business & Big Companies",
+    "prediction": "A major construction firm announces its next project will be building a giant, functioning replica of a grandfather clock in the middle of a major city."
+  },
+  {
+    "id": 103,
+    "category": "Business & Big Companies",
+    "prediction": "A popular video streaming platform briefly introduces an optional feature that forces the user to wear a novelty hat during viewing."
+  },
+  {
+    "id": 104,
+    "category": "Business & Big Companies",
+    "prediction": "A new type of eco-friendly insulation is developed that attracts small, non-threatening, beautifully colored butterflies."
+  },
+  {
+    "id": 105,
+    "category": "Business & Big Companies",
+    "prediction": "A famous designer handbag company releases a new limited-edition bag that is actually just a highly decorated, empty mayonnaise jar."
+  },
+  {
+    "id": 106,
+    "category": "Business & Big Companies",
+    "prediction": "The board of a major food conglomerate votes to replace all branding with the image of a calm, contented badger."
+  },
+  {
+    "id": 107,
+    "category": "Business & Big Companies",
+    "prediction": "A major automotive manufacturer unveils a concept car that is entirely powered by a complex network of tiny hamster wheels."
+  },
+  {
+    "id": 108,
+    "category": "Business & Big Companies",
+    "prediction": "A viral marketing success sees a company selling a 'mystery box' whose contents are always exactly one slightly used plastic spatula."
+  },
+  {
+    "id": 109,
+    "category": "Business & Big Companies",
+    "prediction": "A chain of convenience stores introduces a system where customers must successfully solve a complex riddle to open the refrigerator doors."
+  },
+  {
+    "id": 110,
+    "category": "Business & Big Companies",
+    "prediction": "A new brand of sunglasses is released that only tints the world in shades of burnt orange and pale cyan."
+  },
+  {
+    "id": 111,
+    "category": "Business & Big Companies",
+    "prediction": "The stock value of a company specializing in obscure medieval calligraphy supplies unexpectedly explodes after a viral documentary."
+  },
+  {
+    "id": 112,
+    "category": "Business & Big Companies",
+    "prediction": "A popular line of non-alcoholic sparkling drinks is recalled after it is found to contain microscopic, non-toxic, edible glitter."
+  },
+  {
+    "id": 113,
+    "category": "Business & Big Companies",
+    "prediction": "A major social media platform announces it is changing its business model to focus exclusively on sharing photos of sunsets and cloud formations."
+  },
+  {
+    "id": 114,
+    "category": "Business & Big Companies",
+    "prediction": "A new, hyper-efficient desk lamp is launched that can only be powered by the collective sighs of a group of procrastinating students."
+  },
+  {
+    "id": 115,
+    "category": "Business & Big Companies",
+    "prediction": "A famous toy company releases a highly anticipated new product that is just a perfectly round, high-quality, completely smooth wooden sphere."
+  },
+  {
+    "id": 116,
+    "category": "Business & Big Companies",
+    "prediction": "A leading food packaging company successfully designs a cardboard box that can perfectly play the piano."
+  },
+  {
+    "id": 117,
+    "category": "Business & Big Companies",
+    "prediction": "A major hotel chain installs tiny, highly accurate weather-predicting weathervanes on every single bed."
+  },
+  {
+    "id": 118,
+    "category": "Business & Big Companies",
+    "prediction": "The most successful app launch of the year is for a tool that simply tells users what time it is in three time zones simultaneously."
+  },
+  {
+    "id": 119,
+    "category": "Business & Big Companies",
+    "prediction": "A new brand of bottled beverages uses complex, biodegradable packaging that dissolves instantly and non-toxically after the bottle is opened."
+  },
+  {
+    "id": 120,
+    "category": "Business & Big Companies",
+    "prediction": "A major financial newspaper prints a front-page article that is entirely dedicated to the appreciation of a particularly nice shade of blue."
+  },
+  {
+    "id": 121,
+    "category": "Business & Big Companies",
+    "prediction": "A popular video game company merges with a leading manufacturer of high-quality rubber bands, creating a new entertainment giant."
+  },
+  {
+    "id": 122,
+    "category": "Business & Big Companies",
+    "prediction": "A highly exclusive online shopping platform is launched that only sells items that begin with the letter 'Z'."
+  },
+  {
+    "id": 123,
+    "category": "Business & Big Companies",
+    "prediction": "A major clothing retailer accidentally ships thousands of sweaters that are designed to only be worn inside out."
+  },
+  {
+    "id": 124,
+    "category": "Business & Big Companies",
+    "prediction": "The new viral corporate challenge is to attend a full business meeting while balancing a single, perfect lemon on one's head."
+  },
+  {
+    "id": 125,
+    "category": "Business & Big Companies",
+    "prediction": "A chain of home improvement stores begins selling pre-packaged, non-toxic bags of 'authentic dust' for a high price."
+  },
+  {
+    "id": 126,
+    "category": "Business & Big Companies",
+    "prediction": "A major food corporation accidentally releases a new condiment that, when consumed, briefly gives the eater the ability to perfectly mimic bird calls."
+  },
+  {
+    "id": 127,
+    "category": "Business & Big Companies",
+    "prediction": "A major transportation company announces that all future vehicle horns will play a short, pleasant musical scale instead of a honk."
+  },
+  {
+    "id": 128,
+    "category": "Business & Big Companies",
+    "prediction": "A company specializing in ergonomic office equipment releases a keyboard whose keys are made entirely of tiny, soft marshmallows."
+  },
+  {
+    "id": 129,
+    "category": "Business & Big Companies",
+    "prediction": "The first fully automated, self-sustaining pop-up shop only sells one item: perfectly inflated, medium-sized latex balloons."
+  },
+  {
+    "id": 130,
+    "category": "Business & Big Companies",
+    "prediction": "A new line of high-end perfume is released whose scent is modeled after the faint, calming smell of a dusty library book."
+  },
+  {
+    "id": 131,
+    "category": "Business & Big Companies",
+    "prediction": "A major corporation launches a viral campaign challenging customers to find a single, misspelled word hidden deep within their 500-page terms of service."
+  },
+  {
+    "id": 132,
+    "category": "Business & Big Companies",
+    "prediction": "A new cleaning product is developed that removes all stains but leaves behind a subtle, non-toxic, glittery residue."
+  },
+  {
+    "id": 133,
+    "category": "Business & Big Companies",
+    "prediction": "The world's largest paper company unexpectedly shifts its entire production to creating high-quality, blank greeting cards."
+  },
+  {
+    "id": 134,
+    "category": "Business & Big Companies",
+    "prediction": "A famous appliance manufacturer releases a new toaster that perfectly toasts bread, but only if the user whispers a secret word to it."
+  },
+  {
+    "id": 135,
+    "category": "Business & Big Companies",
+    "prediction": "A major clothing retailer opens a flagship store that is designed to look exactly like a giant, meticulously organized pile of laundry."
+  },
+  {
+    "id": 136,
+    "category": "Business & Big Companies",
+    "prediction": "A new viral financial instrument is created that is entirely dependent on the fluctuating price of antique porcelain dolls."
+  },
+  {
+    "id": 137,
+    "category": "Business & Big Companies",
+    "prediction": "A popular toy company successfully patents a form of non-magnetic magnetism that only attracts plush toys."
+  },
+  {
+    "id": 138,
+    "category": "Business & Big Companies",
+    "prediction": "A national chain of car washes introduces a subscription service that washes the car entirely with mildly scented, lukewarm chamomile tea."
+  },
+  {
+    "id": 139,
+    "category": "Business & Big Companies",
+    "prediction": "The most successful new product on a major e-commerce platform is revealed to be a simple, aesthetically pleasing pile of smooth gray pebbles."
+  },
+  {
+    "id": 140,
+    "category": "Business & Big Companies",
+    "prediction": "A famous cereal brand accidentally releases a limited edition box that contains the complete, detailed floor plan of their corporate headquarters."
+  },
+  {
+    "id": 141,
+    "category": "Business & Big Companies",
+    "prediction": "A new type of eco-friendly plastic is invented that can be safely eaten by cows without harm and tastes like subtle mint."
+  },
+  {
+    "id": 142,
+    "category": "Business & Big Companies",
+    "prediction": "A major phone company announces it will discontinue all smartphones and only produce high-quality, non-electronic abacuses."
+  },
+  {
+    "id": 143,
+    "category": "Business & Big Companies",
+    "prediction": "A global conglomerate specializing in complex machinery releases a new robot whose only function is to gently push clouds across the sky."
+  },
+  {
+    "id": 144,
+    "category": "Business & Big Companies",
+    "prediction": "A popular children's juice box is recalled after it is found to contain microscopic, non-toxic, edible paper cranes."
+  },
+  {
+    "id": 145,
+    "category": "Business & Big Companies",
+    "prediction": "A new viral marketing trend sees companies promoting products by only using slow-motion footage of people blinking rapidly."
+  },
+  {
+    "id": 146,
+    "category": "Business & Big Companies",
+    "prediction": "A major shoe manufacturer accidentally ships a thousand pairs of shoes where the laces are made of extremely stiff, non-toxic licorice."
+  },
+  {
+    "id": 147,
+    "category": "Business & Big Companies",
+    "prediction": "The world's largest advertising firm wins a major award for its campaign that featured absolutely no visual or auditory content."
+  },
+  {
+    "id": 148,
+    "category": "Business & Big Companies",
+    "prediction": "A highly successful online service is forced to shut down when its administrator forgets to renew the domain name, which is immediately bought by a potato enthusiast."
+  },
+  {
+    "id": 149,
+    "category": "Business & Big Companies",
+    "prediction": "A major travel company introduces a highly anticipated, exclusive cruise that only travels in a precise, continuous zig-zag pattern."
+  },
+  {
+    "id": 150,
+    "category": "Business & Big Companies",
+    "prediction": "A famous energy corporation announces a new initiative to replace all its corporate offices with giant, highly efficient, passive solar greenhouses."
+  }
+]

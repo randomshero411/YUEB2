@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that is dedicated entirely to standardizing the dimensions of all public park benches."
+  },
+  {
+    "id": 2,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed nations unexpectedly sign a joint treaty agreeing to share all future discoveries regarding the perfect recipe for sourdough bread."
+  },
+  {
+    "id": 3,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national parliament unexpectedly debates and passes a measure to officially recognize the common rubber ducky as a protected cultural heritage item."
+  },
+  {
+    "id": 4,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government agency switches its primary communication method to a highly complex, but surprisingly efficient, system of interpretive mime."
+  },
+  {
+    "id": 5,
+    "category": "Political (Safe Mode)",
+    "prediction": "A historic, international summit is held, but the agenda is devoted entirely to the quiet, non-binding discussion of cloud formations."
+  },
+  {
+    "id": 6,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city council unexpectedly votes to replace all street names with the names of famous, non-controversial types of pasta."
+  },
+  {
+    "id": 7,
+    "category": "Political (Safe Mode)",
+    "prediction": "The entire national budget is unexpectedly printed in a cheerful, easy-to-read comic book format for maximum public clarity."
+  },
+  {
+    "id": 8,
+    "category": "Political (Safe Mode)",
+    "prediction": "A long-standing diplomatic impasse is suddenly resolved after all parties agree to settle the matter over a highly competitive game of rock-paper-scissors."
+  },
+  {
+    "id": 9,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's primary legislative body unexpectedly convenes a surprise, non-binding session to passionately debate the optimal number of holes in Swiss cheese."
+  },
+  {
+    "id": 10,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major public works project is announced that involves building a giant, functioning, non-political marble run across an entire state."
+  },
+  {
+    "id": 11,
+    "category": "Political (Safe Mode)",
+    "prediction": "The head of a major government department unexpectedly steps down to pursue a full-time career as a competitive whistler."
+  },
+  {
+    "id": 12,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan governmental regulation is introduced that mandates all official documents must contain at least one drawing of a cheerful, non-threatening animal."
+  },
+  {
+    "id": 13,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major nation's national anthem is temporarily changed to a newly commissioned piece consisting entirely of gentle, complex clockwork sounds."
+  },
+  {
+    "id": 14,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first international treaty is signed that officially regulates the use of brightly colored, non-toxic glitter in all public events."
+  },
+  {
+    "id": 15,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature passes a surprising law that makes it mandatory for all public speeches to conclude with a non-threatening, coordinated group bow."
+  },
+  {
+    "id": 16,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most complex procedural change in a legislative body is implemented and is immediately found to be entirely based on the rules of a common board game."
+  },
+  {
+    "id": 17,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government building is briefly evacuated when a security alarm is accidentally triggered by a sudden, non-threatening burst of synchronized humming."
+  },
+  {
+    "id": 18,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two rival nations unexpectedly partner on a large-scale project dedicated to perfecting the gentle, silent landing of paper airplanes."
+  },
+  {
+    "id": 19,
+    "category": "Political (Safe Mode)",
+    "prediction": "A surprising new policy mandates that all public transit announcements must be delivered in the style of a friendly, rhyming limerick."
+  },
+  {
+    "id": 20,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's largest diplomatic conference unexpectedly begins with a synchronized, non-political talent show featuring interpretive dance."
+  },
+  {
+    "id": 21,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national monument is temporarily closed for the installation of a giant, perpetually full, non-toxic bird bath."
+  },
+  {
+    "id": 22,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new law is passed that establishes a national reserve dedicated entirely to the protection of slightly wobbly, antique teacups."
+  },
+  {
+    "id": 23,
+    "category": "Political (Safe Mode)",
+    "prediction": "The leader of a major nation accidentally sends a crucial diplomatic note that is entirely written using high-quality, non-toxic crayons."
+  },
+  {
+    "id": 24,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise size and shape of all commercially available sponges."
+  },
+  {
+    "id": 25,
+    "category": "Political (Safe Mode)",
+    "prediction": "A city council unexpectedly debates and passes a resolution to officially recognize the subtle, non-political beauty of a freshly painted fire hydrant."
+  },
+  {
+    "id": 26,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first historic summit between two estranged nations is successfully held on a neutral, gently spinning carousel at a local fairground."
+  },
+  {
+    "id": 27,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major governmental policy change involves replacing all standard forms with miniature, easy-to-fill-out paper cranes."
+  },
+  {
+    "id": 28,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan procedural rule in a national assembly requires all members to wear brightly colored, non-toxic propeller beanies during all voting sessions."
+  },
+  {
+    "id": 29,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major environmental agency accidentally releases a report that is entirely printed on high-quality, lightly cinnamon-scented parchment paper."
+  },
+  {
+    "id": 30,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed political factions unexpectedly collaborate on a non-binding resolution to determine the world's most comfortable chair."
+  },
+  {
+    "id": 31,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's highest court unexpectedly rules that all future legal arguments must be presented in the form of complex, non-threatening marionette puppet shows."
+  },
+  {
+    "id": 32,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most significant bureaucratic breakthrough of the year is an efficient system based entirely on sorting documents using only oversized, non-toxic paper clips."
+  },
+  {
+    "id": 33,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major policy initiative is announced that involves replacing all public signage with highly decorative, non-political floral arrangements."
+  },
+  {
+    "id": 34,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature surprisingly passes a law requiring all televised governmental addresses to be delivered while juggling three non-toxic, bright-colored rubber balls."
+  },
+  {
+    "id": 35,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's most powerful diplomatic organization agrees to hold all future high-level meetings at a small, regional competitive bird calling convention."
+  },
+  {
+    "id": 36,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government website suffers a non-threatening glitch that temporarily changes all official text to a calming, non-political purple font."
+  },
+  {
+    "id": 37,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two major legislative bodies unexpectedly exchange gifts of highly specialized, ceremonial, non-toxic paper cranes as a sign of respect."
+  },
+  {
+    "id": 38,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan policy mandates that all public servants must spend 15 minutes daily attempting to find the most perfectly symmetrical cloud."
+  },
+  {
+    "id": 39,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city's official government seal is temporarily replaced with a highly detailed, non-political drawing of a happy badger."
+  },
+  {
+    "id": 40,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major diplomatic event is successfully conducted entirely in the neutral, invented language of a popular, non-political science fiction franchise."
+  },
+  {
+    "id": 41,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise shade of beige used in all official government buildings."
+  },
+  {
+    "id": 42,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposing factions unexpectedly collaborate on a major public works project dedicated to building the world's largest, perfectly coiled rope."
+  },
+  {
+    "id": 43,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national parliament unexpectedly debates and passes a measure to officially recognize the subtle, non-political sound of a perfectly tuned wind chime."
+  },
+  {
+    "id": 44,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government agency switches its primary communication method to a highly complex, but surprisingly efficient, system of synchronized flag signaling."
+  },
+  {
+    "id": 45,
+    "category": "Political (Safe Mode)",
+    "prediction": "A historic, international summit is held, but the agenda is devoted entirely to the quiet, non-binding discussion of the proper method for brewing tea."
+  },
+  {
+    "id": 46,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city council unexpectedly votes to replace all street lights with custom-made, non-toxic lanterns that softly glow in the shape of garden gnomes."
+  },
+  {
+    "id": 47,
+    "category": "Political (Safe Mode)",
+    "prediction": "The entire national budget is unexpectedly printed on miniature, biodegradable scrolls, distributed by tiny, non-threatening drones."
+  },
+  {
+    "id": 48,
+    "category": "Political (Safe Mode)",
+    "prediction": "A long-standing bureaucratic deadlock is suddenly resolved after all involved parties agree to settle the matter over a highly competitive game of hopscotch."
+  },
+  {
+    "id": 49,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's primary legislative body unexpectedly convenes a surprise, non-binding session to passionately debate the optimal length of a single shoelace."
+  },
+  {
+    "id": 50,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major public works project is announced that involves building a giant, functioning, non-political abacus in the center of a major city square."
+  },
+  {
+    "id": 51,
+    "category": "Political (Safe Mode)",
+    "prediction": "The head of a major government department unexpectedly steps down to pursue a full-time career as a professional, highly competitive bubble blower."
+  },
+  {
+    "id": 52,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan governmental regulation is introduced that mandates all official meetings must include a mandatory five-minute session of silent, shared meditation."
+  },
+  {
+    "id": 53,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major nation's national anthem is temporarily changed to a newly commissioned piece consisting entirely of gentle, complex recordings of water flowing over smooth stones."
+  },
+  {
+    "id": 54,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first international treaty is signed that officially regulates the consistent, non-toxic use of oversized novelty pencils in all public schools."
+  },
+  {
+    "id": 55,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature passes a surprising law that makes it mandatory for all public speeches to include a brief, enthusiastic description of a nearby potted plant."
+  },
+  {
+    "id": 56,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most complex procedural change in a legislative body is implemented and is immediately found to be entirely based on the choreography of a minor musical number."
+  },
+  {
+    "id": 57,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government building is briefly evacuated when a security alarm is accidentally triggered by a sudden, non-threatening burst of synchronized, polite coughing."
+  },
+  {
+    "id": 58,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed nations unexpectedly sign a joint treaty agreeing to share all future research regarding the quietest way to peel a hard-boiled egg."
+  },
+  {
+    "id": 59,
+    "category": "Political (Safe Mode)",
+    "prediction": "A surprising new policy mandates that all public transit announcements must be delivered in the style of a friendly, non-threatening opera recital."
+  },
+  {
+    "id": 60,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's largest diplomatic conference unexpectedly begins with a synchronized, non-political talent show featuring competitive finger snapping."
+  },
+  {
+    "id": 61,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national monument is temporarily closed for the installation of a giant, perpetually full, non-toxic bird feeder designed to attract colorful, rare birds."
+  },
+  {
+    "id": 62,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new law is passed that establishes a national reserve dedicated entirely to the protection of slightly wobbly, antique rocking horses."
+  },
+  {
+    "id": 63,
+    "category": "Political (Safe Mode)",
+    "prediction": "The leader of a major nation accidentally sends a crucial diplomatic note that is entirely composed of cheerful, non-controversial landscape photography."
+  },
+  {
+    "id": 64,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise shade of green used for all public-facing recycling bins."
+  },
+  {
+    "id": 65,
+    "category": "Political (Safe Mode)",
+    "prediction": "A city council unexpectedly debates and passes a resolution to officially recognize the subtle, non-political aroma of a freshly mown hay field."
+  },
+  {
+    "id": 66,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first historic summit between two estranged nations is successfully held on a neutral, gently rocking rowboat on a small, peaceful lake."
+  },
+  {
+    "id": 67,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major governmental policy change involves replacing all standard forms with miniature, easy-to-fill-out, non-toxic origami flowers."
+  },
+  {
+    "id": 68,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan procedural rule in a national assembly requires all members to wear brightly colored, non-toxic, oversized safety vests during all committee hearings."
+  },
+  {
+    "id": 69,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major environmental agency accidentally releases a report that is entirely printed on high-quality, lightly vanilla-scented rice paper."
+  },
+  {
+    "id": 70,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed political factions unexpectedly collaborate on a non-binding resolution to determine the most aesthetically pleasing shape for a common garden hose."
+  },
+  {
+    "id": 71,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's highest court unexpectedly rules that all future legal arguments must be presented in the form of complex, non-threatening shadow puppet theater."
+  },
+  {
+    "id": 72,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most significant bureaucratic breakthrough of the year is an efficient system based entirely on sorting documents using only oversized, non-toxic rubber bands."
+  },
+  {
+    "id": 73,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major policy initiative is announced that involves replacing all public signage with highly decorative, non-political arrangements of dried herbs and spices."
+  },
+  {
+    "id": 74,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature surprisingly passes a law requiring all televised governmental addresses to be delivered while gracefully balancing a single, ripe orange on their head."
+  },
+  {
+    "id": 75,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's most powerful diplomatic organization agrees to hold all future high-level meetings at a small, regional competitive paper airplane contest."
+  },
+  {
+    "id": 76,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government website suffers a non-threatening glitch that temporarily changes all official text to a calming, non-political font that resembles perfect, slightly wobbly cursive."
+  },
+  {
+    "id": 77,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two major legislative bodies unexpectedly exchange gifts of highly specialized, ceremonial, non-toxic hand-stitched quilts as a sign of intellectual respect."
+  },
+  {
+    "id": 78,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan policy mandates that all public servants must spend 15 minutes daily attempting to identify the non-political, subtle scent of a nearby potted plant."
+  },
+  {
+    "id": 79,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city's official government seal is temporarily replaced with a highly detailed, non-political drawing of a very contented hedgehog."
+  },
+  {
+    "id": 80,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major diplomatic event is successfully conducted entirely in the neutral, non-political, invented language of a popular children's animated show."
+  },
+  {
+    "id": 81,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise size and shape of all commercially available kitchen sponges."
+  },
+  {
+    "id": 82,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposing factions unexpectedly collaborate on a major public works project dedicated to building the world's largest, perfectly organized stamp collection display."
+  },
+  {
+    "id": 83,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national parliament unexpectedly debates and passes a measure to officially recognize the subtle, non-political beauty of a perfectly arranged stack of books."
+  },
+  {
+    "id": 84,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government agency switches its primary communication method to a highly complex, but surprisingly efficient, system of synchronized mime involving tiny bells."
+  },
+  {
+    "id": 85,
+    "category": "Political (Safe Mode)",
+    "prediction": "A historic, international summit is held, but the agenda is devoted entirely to the quiet, non-binding discussion of different types of high-quality notebook paper."
+  },
+  {
+    "id": 86,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city council unexpectedly votes to replace all street names with the names of famous, non-controversial types of breakfast cereal."
+  },
+  {
+    "id": 87,
+    "category": "Political (Safe Mode)",
+    "prediction": "The entire national budget is unexpectedly printed on miniature, biodegradable, non-toxic wood chips, distributed by small, helpful robots."
+  },
+  {
+    "id": 88,
+    "category": "Political (Safe Mode)",
+    "prediction": "A long-standing bureaucratic deadlock is suddenly resolved after all involved parties agree to settle the matter over a highly competitive game of hide-and-seek."
+  },
+  {
+    "id": 89,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's primary legislative body unexpectedly convenes a surprise, non-binding session to passionately debate the optimal angle for resting a bicycle against a wall."
+  },
+  {
+    "id": 90,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major public works project is announced that involves building a giant, functioning, non-political sundial in the center of a major park."
+  },
+  {
+    "id": 91,
+    "category": "Political (Safe Mode)",
+    "prediction": "The head of a major government department unexpectedly steps down to pursue a full-time career as a professional, highly competitive potato sculptor."
+  },
+  {
+    "id": 92,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan governmental regulation is introduced that mandates all official meetings must include a mandatory five-minute session of synchronized, gentle stretching."
+  },
+  {
+    "id": 93,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major nation's national anthem is temporarily changed to a newly commissioned piece consisting entirely of gentle, complex recordings of a perfectly tuned wind chime."
+  },
+  {
+    "id": 94,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first international treaty is signed that officially regulates the consistent, non-toxic use of oversized, brightly colored chalk in all public squares."
+  },
+  {
+    "id": 95,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature passes a surprising law that makes it mandatory for all public speeches to conclude with a non-threatening, coordinated, gentle sneeze."
+  },
+  {
+    "id": 96,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most complex procedural change in a legislative body is implemented and is immediately found to be entirely based on the movements of a complex origami design."
+  },
+  {
+    "id": 97,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government building is briefly evacuated when a security alarm is accidentally triggered by a sudden, non-threatening burst of synchronized, gentle whistling."
+  },
+  {
+    "id": 98,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed nations unexpectedly sign a joint treaty agreeing to share all future research regarding the quietest way to fold a beach towel."
+  },
+  {
+    "id": 99,
+    "category": "Political (Safe Mode)",
+    "prediction": "A surprising new policy mandates that all public transit announcements must be delivered in the style of a friendly, non-threatening, slightly out-of-tune ukulele solo."
+  },
+  {
+    "id": 100,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's largest diplomatic conference unexpectedly begins with a synchronized, non-political talent show featuring competitive bubble blowing."
+  },
+  {
+    "id": 101,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national monument is temporarily closed for the installation of a giant, perpetually full, non-toxic fountain that dispenses sparkling water."
+  },
+  {
+    "id": 102,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new law is passed that establishes a national reserve dedicated entirely to the protection of slightly wobbly, antique children's wagons."
+  },
+  {
+    "id": 103,
+    "category": "Political (Safe Mode)",
+    "prediction": "The leader of a major nation accidentally sends a crucial diplomatic note that is entirely composed of cheerful, non-controversial landscape watercolors."
+  },
+  {
+    "id": 104,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise shade of blue used for all public-facing recycling bins."
+  },
+  {
+    "id": 105,
+    "category": "Political (Safe Mode)",
+    "prediction": "A city council unexpectedly debates and passes a resolution to officially recognize the subtle, non-political texture of a perfectly smooth wooden spoon."
+  },
+  {
+    "id": 106,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first historic summit between two estranged nations is successfully held on a neutral, gently floating, non-toxic lily pad in a small pond."
+  },
+  {
+    "id": 107,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major governmental policy change involves replacing all standard forms with miniature, easy-to-fill-out, non-toxic paper sailboats."
+  },
+  {
+    "id": 108,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan procedural rule in a national assembly requires all members to wear brightly colored, non-toxic, oversized novelty mustaches during all public votes."
+  },
+  {
+    "id": 109,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major environmental agency accidentally releases a report that is entirely printed on high-quality, lightly lavender-scented silk paper."
+  },
+  {
+    "id": 110,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed political factions unexpectedly collaborate on a non-binding resolution to determine the most aesthetically pleasing knot for a simple piece of string."
+  },
+  {
+    "id": 111,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's highest court unexpectedly rules that all future legal arguments must be presented in the form of complex, non-threatening, synchronized ribbon dancing."
+  },
+  {
+    "id": 112,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most significant bureaucratic breakthrough of the year is an efficient system based entirely on sorting documents using only oversized, non-toxic, wooden alphabet blocks."
+  },
+  {
+    "id": 113,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major policy initiative is announced that involves replacing all public signage with highly decorative, non-political arrangements of dried pasta and beans."
+  },
+  {
+    "id": 114,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature surprisingly passes a law requiring all televised governmental addresses to be delivered while gracefully balancing a miniature, non-toxic rubber ducky on their shoulder."
+  },
+  {
+    "id": 115,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's most powerful diplomatic organization agrees to hold all future high-level meetings at a small, regional competitive basket weaving convention."
+  },
+  {
+    "id": 116,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government website suffers a non-threatening glitch that temporarily changes all official text to a calming, non-political font that resembles perfect, slightly wobbly block lettering."
+  },
+  {
+    "id": 117,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two major legislative bodies unexpectedly exchange gifts of highly specialized, ceremonial, non-toxic, hand-carved wooden whistles as a sign of mutual respect."
+  },
+  {
+    "id": 118,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan policy mandates that all public servants must spend 15 minutes daily attempting to perfectly fold a fitted sheet in one attempt."
+  },
+  {
+    "id": 119,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city's official government seal is temporarily replaced with a highly detailed, non-political drawing of a very contented, sleeping fox."
+  },
+  {
+    "id": 120,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major diplomatic event is successfully conducted entirely in the neutral, non-political, invented sign language of a popular science fiction movie."
+  },
+  {
+    "id": 121,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise angle at which all commercially available paper clips must be bent."
+  },
+  {
+    "id": 122,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposing factions unexpectedly collaborate on a major public works project dedicated to building the world's largest, perfectly sorted collection of buttons."
+  },
+  {
+    "id": 123,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national parliament unexpectedly debates and passes a measure to officially recognize the subtle, non-political beauty of a perfectly organized drawer of mismatched socks."
+  },
+  {
+    "id": 124,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government agency switches its primary communication method to a highly complex, but surprisingly efficient, system of synchronized fan waving."
+  },
+  {
+    "id": 125,
+    "category": "Political (Safe Mode)",
+    "prediction": "A historic, international summit is held, but the agenda is devoted entirely to the quiet, non-binding discussion of different types of high-quality watercolor paint."
+  },
+  {
+    "id": 126,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major city council unexpectedly votes to replace all street names with the names of famous, non-controversial types of dessert pastries."
+  },
+  {
+    "id": 127,
+    "category": "Political (Safe Mode)",
+    "prediction": "The entire national budget is unexpectedly printed on miniature, biodegradable, non-toxic birdseed packets, distributed by non-threatening automated systems."
+  },
+  {
+    "id": 128,
+    "category": "Political (Safe Mode)",
+    "prediction": "A long-standing bureaucratic deadlock is suddenly resolved after all involved parties agree to settle the matter over a highly competitive game of checkers played with decorative soap pieces."
+  },
+  {
+    "id": 129,
+    "category": "Political (Safe Mode)",
+    "prediction": "A country's primary legislative body unexpectedly convenes a surprise, non-binding session to passionately debate the optimal length of time to hold a peaceful, contented sigh."
+  },
+  {
+    "id": 130,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major public works project is announced that involves building a giant, functioning, non-political balance scale in the center of a major public square."
+  },
+  {
+    "id": 131,
+    "category": "Political (Safe Mode)",
+    "prediction": "The head of a major government department unexpectedly steps down to pursue a full-time career as a professional, highly competitive, small-scale boat builder."
+  },
+  {
+    "id": 132,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan governmental regulation is introduced that mandates all official meetings must include a mandatory five-minute session of perfectly mimed, silent applause."
+  },
+  {
+    "id": 133,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major nation's national anthem is temporarily changed to a newly commissioned piece consisting entirely of gentle, complex recordings of a perfectly tuned harp."
+  },
+  {
+    "id": 134,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first international treaty is signed that officially regulates the consistent, non-toxic use of oversized, brightly colored felt pens in all public libraries."
+  },
+  {
+    "id": 135,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national legislature passes a surprising law that makes it mandatory for all public speeches to conclude with a non-threatening, coordinated, gentle wink."
+  },
+  {
+    "id": 136,
+    "category": "Political (Safe Mode)",
+    "prediction": "The most complex procedural change in a legislative body is implemented and is immediately found to be entirely based on the patterns of migratory bird flight."
+  },
+  {
+    "id": 137,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major government building is briefly evacuated when a security alarm is accidentally triggered by a sudden, non-threatening burst of synchronized, gentle laughter."
+  },
+  {
+    "id": 138,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed nations unexpectedly sign a joint treaty agreeing to share all future research regarding the quietest way to open a bag of chips."
+  },
+  {
+    "id": 139,
+    "category": "Political (Safe Mode)",
+    "prediction": "A surprising new policy mandates that all public transit announcements must be delivered in the style of a friendly, non-threatening haiku."
+  },
+  {
+    "id": 140,
+    "category": "Political (Safe Mode)",
+    "prediction": "The world's largest diplomatic conference unexpectedly begins with a synchronized, non-political talent show featuring competitive gentle knitting."
+  },
+  {
+    "id": 141,
+    "category": "Political (Safe Mode)",
+    "prediction": "A national monument is temporarily closed for the installation of a giant, perpetually full, non-toxic, community-focused toy box."
+  },
+  {
+    "id": 142,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new law is passed that establishes a national reserve dedicated entirely to the protection of slightly wobbly, antique picture frames."
+  },
+  {
+    "id": 143,
+    "category": "Political (Safe Mode)",
+    "prediction": "The leader of a major nation accidentally sends a crucial diplomatic note that is entirely composed of cheerful, non-controversial photographs of sleeping animals."
+  },
+  {
+    "id": 144,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major legislative body unexpectedly passes a bill unanimously that regulates the precise shade of lavender used for all public-facing recycling bins."
+  },
+  {
+    "id": 145,
+    "category": "Political (Safe Mode)",
+    "prediction": "A city council unexpectedly debates and passes a resolution to officially recognize the subtle, non-political beauty of a perfectly circular piece of toast."
+  },
+  {
+    "id": 146,
+    "category": "Political (Safe Mode)",
+    "prediction": "The first historic summit between two estranged nations is successfully held on a neutral, gently floating, non-toxic inner tube in a small, clean pool."
+  },
+  {
+    "id": 147,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major governmental policy change involves replacing all standard forms with miniature, easy-to-fill-out, non-toxic paper pinwheels."
+  },
+  {
+    "id": 148,
+    "category": "Political (Safe Mode)",
+    "prediction": "A new, non-partisan procedural rule in a national assembly requires all members to wear brightly colored, non-toxic, oversized finger puppets during all press conferences."
+  },
+  {
+    "id": 149,
+    "category": "Political (Safe Mode)",
+    "prediction": "A major environmental agency accidentally releases a report that is entirely printed on high-quality, lightly bubblegum-scented recycled paper."
+  },
+  {
+    "id": 150,
+    "category": "Political (Safe Mode)",
+    "prediction": "Two traditionally opposed political factions unexpectedly collaborate on a non-binding resolution to determine the most aesthetically pleasing way to fold a newspaper."
+  }
+]

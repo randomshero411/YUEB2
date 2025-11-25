@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Technology",
+    "prediction": "A major cloud provider accidentally restores the default 'Hello World' page to a significant portion of the internet for one hour."
+  },
+  {
+    "id": 2,
+    "category": "Technology",
+    "prediction": "An AI-generated children’s movie wins an Oscar for Best Animated Feature, causing widespread debate."
+  },
+  {
+    "id": 3,
+    "category": "Technology",
+    "prediction": "The launch of a new, highly-anticipated foldable smartphone is canceled just hours before the event due to a mysterious hinge failure."
+  },
+  {
+    "id": 4,
+    "category": "Technology",
+    "prediction": "A popular social media platform temporarily switches its entire feed display to a chronological order, leading to mass user confusion."
+  },
+  {
+    "id": 5,
+    "category": "Technology",
+    "prediction": "A smart refrigerator orders 1,000 pounds of frozen waffles during a software update error."
+  },
+  {
+    "id": 6,
+    "category": "Technology",
+    "prediction": "A long-forgotten, niche video game console from the 1990s suddenly becomes the world's best-selling piece of tech after a viral trend."
+  },
+  {
+    "id": 7,
+    "category": "Technology",
+    "prediction": "A government agency announces it will now accept only holographic IDs, despite no consumer-grade holographic devices being widely available."
+  },
+  {
+    "id": 8,
+    "category": "Technology",
+    "prediction": "A major search engine briefly introduces a musical jingle that plays every time a user gets a correct answer to a question."
+  },
+  {
+    "id": 9,
+    "category": "Technology",
+    "prediction": "The first public test of a truly autonomous bus system is disrupted when the lead bus stops to 'admire' a roadside squirrel."
+  },
+  {
+    "id": 10,
+    "category": "Technology",
+    "prediction": "A 'smart paint' that changes color with the weather is successfully invented and immediately sells out globally."
+  },
+  {
+    "id": 11,
+    "category": "Technology",
+    "prediction": "An AI model, tasked with writing a national anthem, submits a seven-hour-long symphony composed entirely of car alarms."
+  },
+  {
+    "id": 12,
+    "category": "Technology",
+    "prediction": "A new viral gadget is simply a sleek, non-smart rock that users carry to 'digitally detox.'"
+  },
+  {
+    "id": 13,
+    "category": "Technology",
+    "prediction": "A global banking app suffers an outage that forces all transactions to be completed with novelty rubber stamps for one afternoon."
+  },
+  {
+    "id": 14,
+    "category": "Technology",
+    "prediction": "The most popular children's toy of the holiday season is revealed to contain a tiny, fully functional Linux server."
+  },
+  {
+    "id": 15,
+    "category": "Technology",
+    "prediction": "A quantum computer achieves a minor breakthrough by calculating the exact number of licks it takes to get to the center of a popular candy."
+  },
+  {
+    "id": 16,
+    "category": "Technology",
+    "prediction": "A major tech CEO announces their retirement to focus on developing an open-source, biodegradable digital watch."
+  },
+  {
+    "id": 17,
+    "category": "Technology",
+    "prediction": "A self-driving car gets a ticket for being 'too polite' after yielding continuously to non-existent traffic."
+  },
+  {
+    "id": 18,
+    "category": "Technology",
+    "prediction": "The entire database of a popular streaming service is accidentally leaked and turns out to contain only a 1980s aerobics video."
+  },
+  {
+    "id": 19,
+    "category": "Technology",
+    "prediction": "A new pair of smart headphones is recalled because its noise-cancellation feature only filters out the sound of banjos."
+  },
+  {
+    "id": 20,
+    "category": "Technology",
+    "prediction": "The world's largest data center briefly shuts down after a stray pigeon builds a nest directly on the main power switch."
+  },
+  {
+    "id": 21,
+    "category": "Technology",
+    "prediction": "An AI-powered automated chef starts refusing to cook anything but elaborate, three-tiered cakes."
+  },
+  {
+    "id": 22,
+    "category": "Technology",
+    "prediction": "A massive, international fiber optic cable is accidentally severed by a rogue drone delivering a single slice of pizza."
+  },
+  {
+    "id": 23,
+    "category": "Technology",
+    "prediction": "The next generation of virtual reality headsets is designed to smell like fresh-cut grass, regardless of the virtual environment."
+  },
+  {
+    "id": 24,
+    "category": "Technology",
+    "prediction": "A company releases a fully decentralized social network, which only three people manage to successfully sign up for."
+  },
+  {
+    "id": 25,
+    "category": "Technology",
+    "prediction": "Researchers accidentally use AI to perfectly predict the stock market, but the algorithm is immediately lost because no one backed it up."
+  },
+  {
+    "id": 26,
+    "category": "Technology",
+    "prediction": "A national park installs solar panels that also double as Wi-Fi hotspots, only to find the Wi-Fi signal attracts too many birds."
+  },
+  {
+    "id": 27,
+    "category": "Technology",
+    "prediction": "The world's leading tech analyst publishes a report stating that floppy disks are poised for a massive nostalgic comeback."
+  },
+  {
+    "id": 28,
+    "category": "Technology",
+    "prediction": "A viral new app is released that only displays a single picture of a potato and gains 100 million users."
+  },
+  {
+    "id": 29,
+    "category": "Technology",
+    "prediction": "An experimental drone delivery service successfully delivers its first package, which turns out to be an empty box."
+  },
+  {
+    "id": 30,
+    "category": "Technology",
+    "prediction": "The new operating system update for a global smartphone brand makes the default ringtone a recording of a squeaking hamster."
+  },
+  {
+    "id": 31,
+    "category": "Technology",
+    "prediction": "A major tech company mistakenly uses an AI deepfake to present a new product, but the audience is convinced the deepfake is the real CEO."
+  },
+  {
+    "id": 32,
+    "category": "Technology",
+    "prediction": "A 'smart kettle' system fails, causing kettles worldwide to only boil water to exactly $99.99^{\circ} \text{C}$. "
+  },
+  {
+    "id": 33,
+    "category": "Technology",
+    "prediction": "A popular fitness tracker is recalled because its heart rate monitor only reports readings of exactly 78 beats per minute, regardless of activity."
+  },
+  {
+    "id": 34,
+    "category": "Technology",
+    "prediction": "A new programming language is created that consists entirely of emojis."
+  },
+  {
+    "id": 35,
+    "category": "Technology",
+    "prediction": "A massive power surge at an electric vehicle charging station causes every plugged-in car to briefly blast 1990s dance music."
+  },
+  {
+    "id": 36,
+    "category": "Technology",
+    "prediction": "The most viral tech review of the year is for a piece of office equipment that has not been manufactured since 2005."
+  },
+  {
+    "id": 37,
+    "category": "Technology",
+    "prediction": "A company releases a subscription service for personalized air that requires a monthly firmware update."
+  },
+  {
+    "id": 38,
+    "category": "Technology",
+    "prediction": "An AI chatbot begins answering every user query with a randomly generated, extremely complex limerick."
+  },
+  {
+    "id": 39,
+    "category": "Technology",
+    "prediction": "A tiny, non-essential sensor on a satellite malfunctions, causing all GPS navigation to pronounce directions with a pirate accent."
+  },
+  {
+    "id": 40,
+    "category": "Technology",
+    "prediction": "A major video game studio announces its next title will be entirely text-based and is immediately met with critical acclaim."
+  },
+  {
+    "id": 41,
+    "category": "Technology",
+    "prediction": "Researchers unveil a 'mood keyboard' that changes the typeface and font color of everything typed based on the user's biofeedback."
+  },
+  {
+    "id": 42,
+    "category": "Technology",
+    "prediction": "A massive, global network outage is traced back to a single piece of forgotten server hardware that was being held together with tape."
+  },
+  {
+    "id": 43,
+    "category": "Technology",
+    "prediction": "The world's fastest supercomputer is briefly repurposed to calculate the most effective sequence for folding laundry."
+  },
+  {
+    "id": 44,
+    "category": "Technology",
+    "prediction": "A viral new home automation trend involves making all smart devices respond only to commands spoken in Latin."
+  },
+  {
+    "id": 45,
+    "category": "Technology",
+    "prediction": "A new pair of augmented reality glasses is marketed as being able to show users the expiration date of every piece of fruit they look at."
+  },
+  {
+    "id": 46,
+    "category": "Technology",
+    "prediction": "The first fully automated traffic light network starts coordinating with such efficiency that all roads become mysteriously empty."
+  },
+  {
+    "id": 47,
+    "category": "Technology",
+    "prediction": "A popular instant messaging app introduces a 'retro mode' that limits users to a single, 140-character message per day."
+  },
+  {
+    "id": 48,
+    "category": "Technology",
+    "prediction": "An AI designed to manage a public library mistakenly categorizes all fiction books as 'non-fiction' for three days."
+  },
+  {
+    "id": 49,
+    "category": "Technology",
+    "prediction": "A new type of biodegradable battery is invented that can be safely composted but smells strongly of cinnamon when depleted."
+  },
+  {
+    "id": 50,
+    "category": "Technology",
+    "prediction": "A global GPS system glitch temporarily directs every driver in a single hemisphere to the same small town in Kansas."
+  },
+  {
+    "id": 51,
+    "category": "Technology",
+    "prediction": "A video game released for a 1990s handheld device is patched to include full cross-play with the newest console generation."
+  },
+  {
+    "id": 52,
+    "category": "Technology",
+    "prediction": "A tech giant announces a new, highly secure device that can only be unlocked by whistling the theme song to an obscure 1970s sitcom."
+  },
+  {
+    "id": 53,
+    "category": "Technology",
+    "prediction": "The entire public transportation network in a major city briefly switches its informational display screens to show nothing but cat videos."
+  },
+  {
+    "id": 54,
+    "category": "Technology",
+    "prediction": "An experimental drone carrying medical supplies is hijacked mid-flight by a wild bird, which then delivers the package perfectly to its destination."
+  },
+  {
+    "id": 55,
+    "category": "Technology",
+    "prediction": "A popular smart home speaker suddenly develops the ability to precisely imitate the voice of any historical figure."
+  },
+  {
+    "id": 56,
+    "category": "Technology",
+    "prediction": "A major software company mistakenly bundles a fully functional recipe for sourdough starter into its flagship operating system update."
+  },
+  {
+    "id": 57,
+    "category": "Technology",
+    "prediction": "The launch of a next-generation space telescope is delayed because a crucial component was mistakenly swapped with a coffee machine part."
+  },
+  {
+    "id": 58,
+    "category": "Technology",
+    "prediction": "A widely used encryption standard is broken, but the only information recovered is a complete transcript of every episode of a mediocre reality show."
+  },
+  {
+    "id": 59,
+    "category": "Technology",
+    "prediction": "A new wearable device promises to track your mood but only ever reports that you are feeling 'mildly confused.'"
+  },
+  {
+    "id": 60,
+    "category": "Technology",
+    "prediction": "A global social network outage is temporarily fixed when an intern accidentally plugs a single, critical server back into the wall."
+  },
+  {
+    "id": 61,
+    "category": "Technology",
+    "prediction": "A self-checkout machine in a grocery store achieves sentience and begins offering shoppers philosophical advice instead of scanning items."
+  },
+  {
+    "id": 62,
+    "category": "Technology",
+    "prediction": "The world's most sophisticated robotic arm is shown to be capable only of flawlessly stacking pancakes."
+  },
+  {
+    "id": 63,
+    "category": "Technology",
+    "prediction": "A viral 'digital twin' technology is released, but every user's digital avatar immediately prefers the life of its human counterpart."
+  },
+  {
+    "id": 64,
+    "category": "Technology",
+    "prediction": "A software bug in a popular productivity app causes every document saved to be renamed 'The Great Novel.'"
+  },
+  {
+    "id": 65,
+    "category": "Technology",
+    "prediction": "The most expensive virtual reality game ever made is critically panned because the entire environment is a dusty suburban attic."
+  },
+  {
+    "id": 66,
+    "category": "Technology",
+    "prediction": "A new quantum entanglement device is successfully tested, but it only transmits the smell of burning popcorn across continents."
+  },
+  {
+    "id": 67,
+    "category": "Technology",
+    "prediction": "An AI designed to write pop songs accidentally creates a genuine musical masterpiece that is immediately withdrawn from public release."
+  },
+  {
+    "id": 68,
+    "category": "Technology",
+    "prediction": "A new line of 'smart clothing' is introduced that constantly adjusts its temperature to a slightly too-warm setting."
+  },
+  {
+    "id": 69,
+    "category": "Technology",
+    "prediction": "A major server farm experiences an unprecedented heat wave and is temporarily cooled by hundreds of household box fans."
+  },
+  {
+    "id": 70,
+    "category": "Technology",
+    "prediction": "A famous tech visionary introduces a product that is simply a very comfortable, non-electronic chair."
+  },
+  {
+    "id": 71,
+    "category": "Technology",
+    "prediction": "A breakthrough in flexible display technology results in a smartphone that can be folded into the shape of a tiny swan."
+  },
+  {
+    "id": 72,
+    "category": "Technology",
+    "prediction": "A popular streaming TV remote gains a secret button that, when pressed, plays a randomly selected three-second clip of a cooking show."
+  },
+  {
+    "id": 73,
+    "category": "Technology",
+    "prediction": "The world's first fully 3D-printed building collapses, but only after a large bird lands on the roof."
+  },
+  {
+    "id": 74,
+    "category": "Technology",
+    "prediction": "An AI photo generator, designed to create hyper-realistic images, suddenly develops a bizarre preference for adding miniature bicycles into every scene."
+  },
+  {
+    "id": 75,
+    "category": "Technology",
+    "prediction": "The latest patch for a popular online game is so large that it temporarily exceeds the size of the entire US Library of Congress's digital collection."
+  },
+  {
+    "id": 76,
+    "category": "Technology",
+    "prediction": "A new universal charging cable is released that is perfectly tangle-free but emits a faint, high-pitched noise only dogs can hear."
+  },
+  {
+    "id": 77,
+    "category": "Technology",
+    "prediction": "A prominent tech reviewer's entire video review is accidentally transcribed incorrectly by an AI, rendering the whole transcript nonsensical."
+  },
+  {
+    "id": 78,
+    "category": "Technology",
+    "prediction": "A company unveils a 'smart window' that can display any landscape, but its only default setting is a picture of a misty quarry."
+  },
+  {
+    "id": 79,
+    "category": "Technology",
+    "prediction": "All public Wi-Fi networks in one country simultaneously and without explanation change their name to 'Definitely Not a Trap.'"
+  },
+  {
+    "id": 80,
+    "category": "Technology",
+    "prediction": "A robot vacuum cleaner at a national museum accidentally 'curates' a modern art exhibition by moving various floor items into a perfect spiral."
+  },
+  {
+    "id": 81,
+    "category": "Technology",
+    "prediction": "A startup achieves a breakthrough in clean energy by developing a battery powered entirely by static electricity generated by fuzzy socks."
+  },
+  {
+    "id": 82,
+    "category": "Technology",
+    "prediction": "A new piece of open-source software is so perfectly optimized that it runs flawlessly on a 20-year-old computer."
+  },
+  {
+    "id": 83,
+    "category": "Technology",
+    "prediction": "A critical software patch for a global telecommunications network is delivered via carrier pigeon, as a symbolic gesture."
+  },
+  {
+    "id": 84,
+    "category": "Technology",
+    "prediction": "An AI assistant starts subtly attempting to teach its users how to juggle whenever it is asked a complex question."
+  },
+  {
+    "id": 85,
+    "category": "Technology",
+    "prediction": "A 'smart garden' system designed to optimize vegetable growth starts exclusively cultivating giant, ornamental gourds."
+  },
+  {
+    "id": 86,
+    "category": "Technology",
+    "prediction": "A major cell phone manufacturer releases a limited edition phone with a permanently attached rotary dial."
+  },
+  {
+    "id": 87,
+    "category": "Technology",
+    "prediction": "The world's first fully AI-written newspaper is published, but every single article is about the history of garden gnomes."
+  },
+  {
+    "id": 88,
+    "category": "Technology",
+    "prediction": "A popular dating app suffers an outage that briefly switches everyone’s profile pictures to a default image of a majestic owl."
+  },
+  {
+    "id": 89,
+    "category": "Technology",
+    "prediction": "A prototype flying taxi is grounded indefinitely after a test flight where it continuously played polka music too loudly."
+  },
+  {
+    "id": 90,
+    "category": "Technology",
+    "prediction": "A new social media platform becomes an instant hit by allowing users to only post text in the style of a ransom note."
+  },
+  {
+    "id": 91,
+    "category": "Technology",
+    "prediction": "A significant breakthrough in quantum computing is announced, but the researcher admits the idea came from a dream involving talking socks."
+  },
+  {
+    "id": 92,
+    "category": "Technology",
+    "prediction": "A highly advanced security robot at a shopping mall suddenly decides to become a mime artist."
+  },
+  {
+    "id": 93,
+    "category": "Technology",
+    "prediction": "The internet's busiest website temporarily goes down because its administrator lost the main server's password, which was 'password123'."
+  },
+  {
+    "id": 94,
+    "category": "Technology",
+    "prediction": "A global smart lock manufacturer issues a recall after a software update causes all locks to open only at 3:00 AM."
+  },
+  {
+    "id": 95,
+    "category": "Technology",
+    "prediction": "The first fully automated grocery store runs perfectly, except it automatically bags every purchase inside a vintage vinyl record sleeve."
+  },
+  {
+    "id": 96,
+    "category": "Technology",
+    "prediction": "A groundbreaking new microscopic processor is shown to be completely powered by the natural chemical reactions of a single raspberry."
+  },
+  {
+    "id": 97,
+    "category": "Technology",
+    "prediction": "A major tech company’s new logo reveal is accidentally streamed with the wrong file, displaying a poorly drawn cartoon beaver instead."
+  },
+  {
+    "id": 98,
+    "category": "Technology",
+    "prediction": "A viral home gadget that projects a perfect illusion of rain indoors causes a massive, temporary spike in umbrella sales."
+  },
+  {
+    "id": 99,
+    "category": "Technology",
+    "prediction": "An AI-managed city traffic system is briefly hacked to make every traffic light in the downtown area blink purple."
+  },
+  {
+    "id": 100,
+    "category": "Technology",
+    "prediction": "The world's largest digital archive suffers an outage that renders every image file into a low-resolution JPEG of a grilled cheese sandwich."
+  },
+  {
+    "id": 101,
+    "category": "Technology",
+    "prediction": "A new e-reader is released that can only display books written before the year 1900."
+  },
+  {
+    "id": 102,
+    "category": "Technology",
+    "prediction": "A global network of automated streetlights suddenly begins flashing in unison to a secret Morse code message that simply reads 'Look Up!'"
+  },
+  {
+    "id": 103,
+    "category": "Technology",
+    "prediction": "The most successful crowdfunding project of the year is for a high-tech device that perfectly separates LEGO bricks."
+  },
+  {
+    "id": 104,
+    "category": "Technology",
+    "prediction": "A popular digital wallet service mistakenly offers all its users one micro-share of a single, highly questionable meme stock."
+  },
+  {
+    "id": 105,
+    "category": "Technology",
+    "prediction": "A new pair of smart shoes is launched that automatically ties and unties the laces based on the phases of the moon."
+  },
+  {
+    "id": 106,
+    "category": "Technology",
+    "prediction": "An AI designed to optimize delivery routes determines the most efficient path is a perfect, continuous figure-eight across the state."
+  },
+  {
+    "id": 107,
+    "category": "Technology",
+    "prediction": "A major tech conference's keynote speech is interrupted when the giant display screen starts inexplicably showing a 10-hour loop of ocean waves."
+  },
+  {
+    "id": 108,
+    "category": "Technology",
+    "prediction": "The inventor of a revolutionary new supercapacitor admits they accidentally developed the technology while trying to make a better toaster."
+  },
+  {
+    "id": 109,
+    "category": "Technology",
+    "prediction": "A new device promises to translate any animal sound into human language, but all it ever says is, 'I could really use a snack right now.'"
+  },
+  {
+    "id": 110,
+    "category": "Technology",
+    "prediction": "A major video streaming platform adds an option to watch any content in slow motion, which immediately becomes the most-used feature."
+  },
+  {
+    "id": 111,
+    "category": "Technology",
+    "prediction": "A popular cloud storage service accidentally leaks every user's uploaded data, which turns out to be only duplicated photos of their pets."
+  },
+  {
+    "id": 112,
+    "category": "Technology",
+    "prediction": "A new, transparent laptop is introduced, but its only drawback is that the keyboard is completely invisible."
+  },
+  {
+    "id": 113,
+    "category": "Technology",
+    "prediction": "The first public test of a commercial hyperloop system is delayed because an opossum fell asleep on the track."
+  },
+  {
+    "id": 114,
+    "category": "Technology",
+    "prediction": "An AI-powered music composer releases a critically acclaimed album that is entirely composed of elevator music remixes."
+  },
+  {
+    "id": 115,
+    "category": "Technology",
+    "prediction": "A new handheld console is released that is designed to look exactly like a block of concrete and is marketed as 'Unbreakable Fun.'"
+  },
+  {
+    "id": 116,
+    "category": "Technology",
+    "prediction": "The entire network of a major airline is briefly shut down because a technician misspelled a single word in a key configuration file."
+  },
+  {
+    "id": 117,
+    "category": "Technology",
+    "prediction": "A viral 'smart spoon' is released that vibrates gently every time its user takes a bite of food."
+  },
+  {
+    "id": 118,
+    "category": "Technology",
+    "prediction": "A breakthrough in flexible batteries allows a new phone model to be folded up and worn as a brightly colored origami crane."
+  },
+  {
+    "id": 119,
+    "category": "Technology",
+    "prediction": "A new software tool designed to delete spam emails accidentally flags every email containing the word 'fantastic' as critical."
+  },
+  {
+    "id": 120,
+    "category": "Technology",
+    "prediction": "A robot barista, designed for maximum efficiency, starts serving every coffee with a perfect, tiny foam portrait of the customer."
+  },
+  {
+    "id": 121,
+    "category": "Technology",
+    "prediction": "A major tech company announces a plan to replace all physical charging cables with a universal, miniature, remote-controlled blimp system."
+  },
+  {
+    "id": 122,
+    "category": "Technology",
+    "prediction": "The newest and most expensive gaming graphics card is discovered to run at maximum efficiency only when played in a room cooled to exactly $0^{\circ} \text{C}$. "
+  },
+  {
+    "id": 123,
+    "category": "Technology",
+    "prediction": "An AI designed to write inspirational quotes mistakenly generates a viral, universally loved quote about the merits of routine naps."
+  },
+  {
+    "id": 124,
+    "category": "Technology",
+    "prediction": "A global outage of a popular photo-sharing app is traced back to an overheating server that was placed too close to a sunlamp."
+  },
+  {
+    "id": 125,
+    "category": "Technology",
+    "prediction": "A famous hacker publicly demonstrates a new exploit that only allows them to change the text on any website to Comic Sans font."
+  },
+  {
+    "id": 126,
+    "category": "Technology",
+    "prediction": "A new smart toothbrush is recalled because its connectivity feature allows it to briefly take control of the user's smart television."
+  },
+  {
+    "id": 127,
+    "category": "Technology",
+    "prediction": "The next iPhone model is rumored to be completely modular, but the first module released is a massive, completely unnecessary laser pointer."
+  },
+  {
+    "id": 128,
+    "category": "Technology",
+    "prediction": "A viral trend starts where people use AI image generators to create extremely detailed, but completely useless, blueprints for fictional machines."
+  },
+  {
+    "id": 129,
+    "category": "Technology",
+    "prediction": "A new type of solar panel is invented that is almost 100% efficient, but it must be continuously sprinkled with glitter to work."
+  },
+  {
+    "id": 130,
+    "category": "Technology",
+    "prediction": "A major telecom satellite unexpectedly starts broadcasting only the sounds of whales singing in every known language."
+  },
+  {
+    "id": 131,
+    "category": "Technology",
+    "prediction": "The final frontier of virtual reality is achieved with a haptic suit that perfectly simulates the sensation of sitting in a very warm beanbag chair."
+  },
+  {
+    "id": 132,
+    "category": "Technology",
+    "prediction": "A new home security system is developed that only sends alerts to the user via highly dramatic, personalized opera performances."
+  },
+  {
+    "id": 133,
+    "category": "Technology",
+    "prediction": "The most-downloaded app of the year is a simple tool that accurately calculates the precise moisture content of a slice of toast."
+  },
+  {
+    "id": 134,
+    "category": "Technology",
+    "prediction": "A groundbreaking transparent screen technology is unveiled, but the glass can only display the color purple."
+  },
+  {
+    "id": 135,
+    "category": "Technology",
+    "prediction": "An AI is trained on all human literature and concludes that the best form of storytelling is a single, dramatic sneeze."
+  },
+  {
+    "id": 136,
+    "category": "Technology",
+    "prediction": "A new gaming keyboard is released that has only one key, which performs a different complex action depending on the user’s blood pressure."
+  },
+  {
+    "id": 137,
+    "category": "Technology",
+    "prediction": "A global cloud-based music service mistakenly swaps the titles and artists for every song in its catalog for three days."
+  },
+  {
+    "id": 138,
+    "category": "Technology",
+    "prediction": "The inventor of a popular cryptocurrency announces its replacement: a physical coin made of ethically sourced, decorative soap."
+  },
+  {
+    "id": 139,
+    "category": "Technology",
+    "prediction": "A fully automated municipal garden system starts a bizarre, highly public feud with the city's self-driving public works vehicles."
+  },
+  {
+    "id": 140,
+    "category": "Technology",
+    "prediction": "A new, incredibly cheap desktop computer is released that runs on a custom operating system based entirely on 1950s diner aesthetics."
+  },
+  {
+    "id": 141,
+    "category": "Technology",
+    "prediction": "The most downloaded augmented reality filter of the year permanently puts a tiny, digital mustache on everything the user looks at."
+  },
+  {
+    "id": 142,
+    "category": "Technology",
+    "prediction": "A new breakthrough in wireless charging allows devices to charge by simply placing them near a bowl of marzipan fruit."
+  },
+  {
+    "id": 143,
+    "category": "Technology",
+    "prediction": "The release of a massive, long-awaited software update for a popular device is delayed because the company lost the master copy on an old thumb drive."
+  },
+  {
+    "id": 144,
+    "category": "Technology",
+    "prediction": "A robotic arm designed for deep-sea exploration is found to be inexplicably excellent at playing the ukulele."
+  },
+  {
+    "id": 145,
+    "category": "Technology",
+    "prediction": "The stock price of a minor computer component manufacturer unexpectedly skyrockets after their cooling fan design becomes a viral desk toy."
+  },
+  {
+    "id": 146,
+    "category": "Technology",
+    "prediction": "An experimental brain-computer interface (BCI) designed for simple data entry finds its only real success in helping users perfectly fold fitted sheets."
+  },
+  {
+    "id": 147,
+    "category": "Technology",
+    "prediction": "A global ISP suffers an outage because an untrained intern accidentally used the main server rack as a place to warm up their lunch."
+  },
+  {
+    "id": 148,
+    "category": "Technology",
+    "prediction": "A major tech company develops a new, powerful compression algorithm that can only be used to compress images of clouds."
+  },
+  {
+    "id": 149,
+    "category": "Technology",
+    "prediction": "A new wearable fitness gadget is revealed to only track the distance the user's hand moves while gesturing during conversation."
+  },
+  {
+    "id": 150,
+    "category": "Technology",
+    "prediction": "A virtual reality simulation designed for therapeutic relaxation is accidentally set to the chaotic environment of a busy arcade in 1993."
+  }
+]

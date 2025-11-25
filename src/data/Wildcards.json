@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Wildcards",
+    "prediction": "A common rubber chicken is unexpectedly recognized by a major international art foundation as a historically significant piece of conceptual sculpture."
+  },
+  {
+    "id": 2,
+    "category": "Wildcards",
+    "prediction": "The world's largest non-military blimp unexpectedly begins playing high-quality recordings of a goat happily chewing grass wherever it flies."
+  },
+  {
+    "id": 3,
+    "category": "Wildcards",
+    "prediction": "A widely used map application accidentally reroutes all major traffic in one city through a local community petting zoo for three hours."
+  },
+  {
+    "id": 4,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees millions of people attempting to perfectly recreate famous paintings using only discarded chewing gum."
+  },
+  {
+    "id": 5,
+    "category": "Wildcards",
+    "prediction": "An ancient, previously unknown stone monolith is discovered, and its only inscription is a perfectly accurate recipe for banana bread."
+  },
+  {
+    "id": 6,
+    "category": "Wildcards",
+    "prediction": "The national currency of a small country is temporarily replaced with brightly colored, non-toxic, edible gummy bears."
+  },
+  {
+    "id": 7,
+    "category": "Wildcards",
+    "prediction": "A large statue of a historical figure is secretly modified overnight to be holding a comically oversized, realistic birthday cake."
+  },
+  {
+    "id": 8,
+    "category": "Wildcards",
+    "prediction": "The entire back catalog of a major classical music library is accidentally mixed with the sound effects from a 1990s video game."
+  },
+  {
+    "id": 9,
+    "category": "Wildcards",
+    "prediction": "A worldwide shortage of decorative garden gnomes is announced after they are deemed highly effective at deterring house flies."
+  },
+  {
+    "id": 10,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, non-threatening flash mob occurs simultaneously in every capital city, consisting entirely of people silently juggling socks."
+  },
+  {
+    "id": 11,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all ambient background sounds in one hemisphere to be amplified and perfectly synchronized to a gentle waltz."
+  },
+  {
+    "id": 12,
+    "category": "Wildcards",
+    "prediction": "The world's leading expert on highly complex clock mechanisms publicly announces that their only goal is to perfectly time the boiling of a single egg."
+  },
+  {
+    "id": 13,
+    "category": "Wildcards",
+    "prediction": "A global trend starts where people politely leave half-peeled oranges in the pockets of strangers' coats as a sign of respect."
+  },
+  {
+    "id": 14,
+    "category": "Wildcards",
+    "prediction": "The entire population of a remote village unexpectedly decides to communicate only through a highly expressive, non-verbal system of dramatic eyebrow movements."
+  },
+  {
+    "id": 15,
+    "category": "Wildcards",
+    "prediction": "A common household sponge unexpectedly wins a highly prestigious international award for its contribution to textile science."
+  },
+  {
+    "id": 16,
+    "category": "Wildcards",
+    "prediction": "A major sporting event is unexpectedly delayed when a flock of pigeons wearing tiny, brightly colored novelty hats lands on the field."
+  },
+  {
+    "id": 17,
+    "category": "Wildcards",
+    "prediction": "The world’s largest rubber band ball, previously a minor tourist attraction, is unexpectedly purchased for an astronomical sum by a famous recluse."
+  },
+  {
+    "id": 18,
+    "category": "Wildcards",
+    "prediction": "A new, highly sophisticated voice-recognition software is released that only responds to commands spoken in the exact tone of a friendly, contented sigh."
+  },
+  {
+    "id": 19,
+    "category": "Wildcards",
+    "prediction": "A famous celebrity's private jet is briefly grounded because the pilot insisted on using a non-regulation, custom-made, silk rudder."
+  },
+  {
+    "id": 20,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, peacefully napping house cat."
+  },
+  {
+    "id": 21,
+    "category": "Wildcards",
+    "prediction": "A global search for a supposedly rare antique is concluded when the item is found to be a common, non-toxic, plastic flamingo lawn ornament."
+  },
+  {
+    "id": 22,
+    "category": "Wildcards",
+    "prediction": "The entire water system of a major city accidentally dispenses lukewarm, mildly pineapple-flavored water for exactly four hours."
+  },
+  {
+    "id": 23,
+    "category": "Wildcards",
+    "prediction": "A popular online food delivery service mistakenly sends all its customers a single, perfectly spherical, unpeeled potato instead of their order."
+  },
+  {
+    "id": 24,
+    "category": "Wildcards",
+    "prediction": "The world's largest clock tower unexpectedly begins playing a different, non-threatening nursery rhyme every hour on the hour."
+  },
+  {
+    "id": 25,
+    "category": "Wildcards",
+    "prediction": "A mysterious event causes all elevator music worldwide to be replaced with high-quality recordings of a person enthusiastically clipping their fingernails."
+  },
+  {
+    "id": 26,
+    "category": "Wildcards",
+    "prediction": "A famous tech mogul starts a highly successful second business specializing in the restoration and display of forgotten rubber bands."
+  },
+  {
+    "id": 27,
+    "category": "Wildcards",
+    "prediction": "The sudden, brief lapse in the global power grid is later traced back to a single, forgotten server being accidentally powered by a stationary bicycle."
+  },
+  {
+    "id": 28,
+    "category": "Wildcards",
+    "prediction": "A major international art exhibition unveils a piece that is simply a meticulously organized, non-toxic pile of miniature candy corns."
+  },
+  {
+    "id": 29,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people trying to perfectly mimic the complex sound of a vacuum cleaner turning off."
+  },
+  {
+    "id": 30,
+    "category": "Wildcards",
+    "prediction": "A large, non-threatening cloud of non-toxic, colored smoke unexpectedly appears over a major city and slowly takes the shape of a giant, smiling taco."
+  },
+  {
+    "id": 31,
+    "category": "Wildcards",
+    "prediction": "The world's largest library announces it is dedicating an entire wing to the study and appreciation of exceptionally comfortable socks."
+  },
+  {
+    "id": 32,
+    "category": "Wildcards",
+    "prediction": "A new, successful business model involves renting out small, non-threatening, well-behaved goats to attend boring business meetings for emotional support."
+  },
+  {
+    "id": 33,
+    "category": "Wildcards",
+    "prediction": "A random social media post featuring a close-up of a particularly nice shade of blue causes a massive, inexplicable spike in the world cotton market."
+  },
+  {
+    "id": 34,
+    "category": "Wildcards",
+    "prediction": "A mysterious, non-threatening anomaly causes all clocks in a single city to temporarily tick in a perfect, continuous, rhythmic clap."
+  },
+  {
+    "id": 35,
+    "category": "Wildcards",
+    "prediction": "The entire audience of a major televised event spontaneously and simultaneously breaks out into a perfectly synchronized, non-threatening sneezing fit."
+  },
+  {
+    "id": 36,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees people exchanging extremely specific, handwritten lists of things they intend to accomplish on a Tuesday afternoon."
+  },
+  {
+    "id": 37,
+    "category": "Wildcards",
+    "prediction": "A massive, international effort successfully documents every single forgotten shopping cart in a major hemisphere."
+  },
+  {
+    "id": 38,
+    "category": "Wildcards",
+    "prediction": "The world's most sensitive seismograph unexpectedly registers a series of soft, rhythmic taps that are later determined to be a small turtle walking across the roof."
+  },
+  {
+    "id": 39,
+    "category": "Wildcards",
+    "prediction": "A renowned astrophysicist publishes a paper concluding that the key to eternal happiness is a perfectly balanced diet of non-toxic glitter and high-quality cheese."
+  },
+  {
+    "id": 40,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide phenomenon occurs where millions of people simultaneously start wearing brightly colored, non-toxic paper crowns in public."
+  },
+  {
+    "id": 41,
+    "category": "Wildcards",
+    "prediction": "A new, highly exclusive cryptocurrency is launched whose entire transaction history is recorded on a series of miniature, hand-stitched quilts."
+  },
+  {
+    "id": 42,
+    "category": "Wildcards",
+    "prediction": "A major public transit system briefly malfunctions, causing all its display screens to show only a rotating, non-threatening image of a very contented cucumber."
+  },
+  {
+    "id": 43,
+    "category": "Wildcards",
+    "prediction": "The world's tallest flagpole is unexpectedly modified to display a giant, non-threatening flag depicting a sleeping badger."
+  },
+  {
+    "id": 44,
+    "category": "Wildcards",
+    "prediction": "A new viral trend involves people attempting to fold extremely complex origami while politely negotiating the price of a small tomato."
+  },
+  {
+    "id": 45,
+    "category": "Wildcards",
+    "prediction": "The mysterious discovery of a forgotten warehouse reveals it is completely filled with millions of perfectly preserved, unopened boxes of 1990s breakfast cereal."
+  },
+  {
+    "id": 46,
+    "category": "Wildcards",
+    "prediction": "A major global telecommunications satellite unexpectedly starts broadcasting only the sound of a highly content cat purring across all frequencies."
+  },
+  {
+    "id": 47,
+    "category": "Wildcards",
+    "prediction": "A new, widely adopted international hand gesture is established to indicate a desire to quietly and politely share a slice of marble cake."
+  },
+  {
+    "id": 48,
+    "category": "Wildcards",
+    "prediction": "A famous author releases a surprise new book that is revealed to be a complete, highly detailed catalog of every non-toxic color of yarn ever produced."
+  },
+  {
+    "id": 49,
+    "category": "Wildcards",
+    "prediction": "A widespread, non-threatening software glitch causes all digital photos stored in one country to temporarily display a tiny, non-harmful digital rubber ducky in the corner."
+  },
+  {
+    "id": 50,
+    "category": "Wildcards",
+    "prediction": "The world's most famous monument is temporarily covered with thousands of small, non-toxic, brightly colored, perfectly folded paper boats."
+  },
+  {
+    "id": 51,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people publicly exchanging small, non-toxic, polished stones and whispering compliments to them."
+  },
+  {
+    "id": 52,
+    "category": "Wildcards",
+    "prediction": "A highly successful tech CEO announces their retirement to focus on competitive, high-altitude kite flying using only silk thread."
+  },
+  {
+    "id": 53,
+    "category": "Wildcards",
+    "prediction": "The winner of a major international cooking competition is a dish consisting only of a perfectly boiled, unpeeled potato served on a tiny silver tray."
+  },
+  {
+    "id": 54,
+    "category": "Wildcards",
+    "prediction": "A rare atmospheric event causes all static electricity generated on Earth for one hour to smell strongly and pleasantly of fresh lilacs."
+  },
+  {
+    "id": 55,
+    "category": "Wildcards",
+    "prediction": "A major global financial market unexpectedly crashes for three hours because a crucial trading algorithm was accidentally set to the tune of 'Mary Had a Little Lamb.'"
+  },
+  {
+    "id": 56,
+    "category": "Wildcards",
+    "prediction": "A large, non-threatening cloud of tiny, iridescent bubbles appears over a major city and slowly floats away after spelling out a cheerful greeting."
+  },
+  {
+    "id": 57,
+    "category": "Wildcards",
+    "prediction": "A new, universally recognized international holiday is established to celebrate the subtle joy of finding a perfectly symmetrical cloud."
+  },
+  {
+    "id": 58,
+    "category": "Wildcards",
+    "prediction": "The most exclusive reservation of the year is for a pop-up restaurant that only serves various dishes made entirely of highly complex, artisanal pasta."
+  },
+  {
+    "id": 59,
+    "category": "Wildcards",
+    "prediction": "A famous philosopher announces that the meaning of life is contained entirely within the subtle sound made by a perfectly organized junk drawer."
+  },
+  {
+    "id": 60,
+    "category": "Wildcards",
+    "prediction": "A viral trend starts where people attempt to perfectly stack a precarious tower of brightly colored, non-toxic bath bombs."
+  },
+  {
+    "id": 61,
+    "category": "Wildcards",
+    "prediction": "The world's largest paper clip is successfully created and immediately begins transmitting low-frequency, non-threatening humming sounds."
+  },
+  {
+    "id": 62,
+    "category": "Wildcards",
+    "prediction": "A major public transportation system is briefly halted when a small, non-threatening goat is found calmly reading a newspaper in the conductor's seat."
+  },
+  {
+    "id": 63,
+    "category": "Wildcards",
+    "prediction": "A new, highly successful social media platform launches where users can only post images of comfortable, slightly wobbly chairs."
+  },
+  {
+    "id": 64,
+    "category": "Wildcards",
+    "prediction": "A widely released video game is patched to include a highly sought-after, secret level that is simply a perfectly rendered simulation of a dusty, quiet attic."
+  },
+  {
+    "id": 65,
+    "category": "Wildcards",
+    "prediction": "The most expensive auction item of the year is a single, non-toxic, slightly bent plastic drinking straw with a famous person's signature."
+  },
+  {
+    "id": 66,
+    "category": "Wildcards",
+    "prediction": "A mysterious event causes all traffic lights worldwide to simultaneously turn green for exactly one peaceful, brief minute."
+  },
+  {
+    "id": 67,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves participants attempting to perfectly align 100 random objects in a perfectly straight line using only a piece of spaghetti."
+  },
+  {
+    "id": 68,
+    "category": "Wildcards",
+    "prediction": "The entire public transportation network of a major city accidentally plays a single, non-threatening, continuous recording of a kitten purring over its intercom system."
+  },
+  {
+    "id": 69,
+    "category": "Wildcards",
+    "prediction": "A famous artist unveils their latest work: a massive, highly detailed sculpture made entirely of meticulously organized, slightly chewed pencil ends."
+  },
+  {
+    "id": 70,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people publicly wearing brightly colored, non-toxic, oversized safety glasses as a sign of intellectual readiness."
+  },
+  {
+    "id": 71,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the quiet determination of a perfectly tied shoelace."
+  },
+  {
+    "id": 72,
+    "category": "Wildcards",
+    "prediction": "The world's largest non-military aerial drone fleet briefly appears over a remote desert and perfectly spells out a non-threatening, cheerful haiku."
+  },
+  {
+    "id": 73,
+    "category": "Wildcards",
+    "prediction": "A famous philosopher publishes a highly anticipated treatise on the subtle, overlooked wisdom contained within the structural integrity of a cardboard box."
+  },
+  {
+    "id": 74,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, loose glitter outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 75,
+    "category": "Wildcards",
+    "prediction": "The world’s most renowned cartographer unexpectedly announces their retirement to dedicate their life to mapping the invisible dust motes in a single, large room."
+  },
+  {
+    "id": 76,
+    "category": "Wildcards",
+    "prediction": "A major global food company releases a highly anticipated new product that is revealed to be a single, perfectly spherical, non-toxic, edible marble."
+  },
+  {
+    "id": 77,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people publicly carrying around a single, non-toxic, brightly colored, perfectly wobbly gelatin cube."
+  },
+  {
+    "id": 78,
+    "category": "Wildcards",
+    "prediction": "The largest recorded international collaboration is achieved by scientists working together to perfectly balance a single, raw, large, unpeeled potato on its tip."
+  },
+  {
+    "id": 79,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people attempting to fold the world's most complex origami creation using only their feet."
+  },
+  {
+    "id": 80,
+    "category": "Wildcards",
+    "prediction": "The entire stock market momentarily halts trading after a rogue AI trading algorithm attempts to buy and sell nothing but antique paper fans."
+  },
+  {
+    "id": 81,
+    "category": "Wildcards",
+    "prediction": "A mysterious event causes all public park benches in one city to gently and briefly sway back and forth in a perfect, synchronized rhythm."
+  },
+  {
+    "id": 82,
+    "category": "Wildcards",
+    "prediction": "The world's largest paper airplane is successfully launched and lands perfectly inside a giant, inflatable, non-threatening castle."
+  },
+  {
+    "id": 83,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people politely leaving small, non-harmful, highly specific notes of thanks taped to random public telephones."
+  },
+  {
+    "id": 84,
+    "category": "Wildcards",
+    "prediction": "The most exclusive reservation of the year is for a restaurant that only serves food that is entirely purple and requires guests to eat with novelty tweezers."
+  },
+  {
+    "id": 85,
+    "category": "Wildcards",
+    "prediction": "A renowned linguist unexpectedly announces they have discovered a sophisticated, previously unknown language that consists entirely of the subtle sounds of paper rustling."
+  },
+  {
+    "id": 86,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, perfectly buttered piece of toast."
+  },
+  {
+    "id": 87,
+    "category": "Wildcards",
+    "prediction": "The world's largest collection of slightly used, non-toxic, brightly colored paper clips is unexpectedly stolen, then returned a day later, perfectly organized."
+  },
+  {
+    "id": 88,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of a perfectly executed, gentle yawn."
+  },
+  {
+    "id": 89,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all outdoor plastic buckets in a single region to briefly and harmlessly levitate exactly one inch off the ground."
+  },
+  {
+    "id": 90,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people publicly wearing brightly colored, non-toxic, oversized novelty bow ties as a sign of non-specific optimism."
+  },
+  {
+    "id": 91,
+    "category": "Wildcards",
+    "prediction": "A famous theoretical physicist publicly announces that the entire cosmos is secretly held together by a single, giant, ancient piece of non-toxic adhesive tape."
+  },
+  {
+    "id": 92,
+    "category": "Wildcards",
+    "prediction": "The entire water system of a major city accidentally dispenses lukewarm, mildly cucumber-flavored water for exactly one non-threatening hour."
+  },
+  {
+    "id": 93,
+    "category": "Wildcards",
+    "prediction": "A global trend starts where people politely leave small, non-harmful, intricately knotted pieces of string on the handlebars of strangers' bicycles."
+  },
+  {
+    "id": 94,
+    "category": "Wildcards",
+    "prediction": "The world's largest non-military drone is repurposed to fly continuously over a remote desert, broadcasting recordings of gentle, calming folk music."
+  },
+  {
+    "id": 95,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people trying to perfectly mimic the complex sound of a zipper being smoothly closed on a large bag."
+  },
+  {
+    "id": 96,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide phenomenon occurs where millions of people simultaneously start wearing brightly colored, non-toxic, oversized oven mitts in public."
+  },
+  {
+    "id": 97,
+    "category": "Wildcards",
+    "prediction": "The world's largest clock tower unexpectedly begins playing a different, non-threatening, slightly out-of-tune sea shanty every half hour."
+  },
+  {
+    "id": 98,
+    "category": "Wildcards",
+    "prediction": "A new, universally recognized international hand gesture is established to politely inquire about the ripeness of a nearby piece of fruit."
+  },
+  {
+    "id": 99,
+    "category": "Wildcards",
+    "prediction": "The entire back catalog of a major rock band is accidentally mixed with the sound effects from a 1980s public television documentary about regional flower growth."
+  },
+  {
+    "id": 100,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, perfectly peeled banana."
+  },
+  {
+    "id": 101,
+    "category": "Wildcards",
+    "prediction": "A non-threatening anomaly causes all digital advertisements in a single city to temporarily display a single, non-political, inspirational quote about comfortable footwear."
+  },
+  {
+    "id": 102,
+    "category": "Wildcards",
+    "prediction": "The largest gathering of people in history occurs solely to witness a non-threatening, perfectly symmetrical stack of 100 empty coffee mugs."
+  },
+  {
+    "id": 103,
+    "category": "Wildcards",
+    "prediction": "A famous author releases a surprise new book that is revealed to be a complete, highly detailed guide on the proper care and folding of handkerchiefs."
+  },
+  {
+    "id": 104,
+    "category": "Wildcards",
+    "prediction": "A mysterious event causes all glass bottles left outdoors in one region to briefly emit a faint, calming scent of freshly baked sourdough."
+  },
+  {
+    "id": 105,
+    "category": "Wildcards",
+    "prediction": "The entire audience of a major televised event spontaneously and simultaneously begins performing a perfectly synchronized, non-threatening interpretive dance about the life cycle of a single maple leaf."
+  },
+  {
+    "id": 106,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees people attempting to perfectly recreate famous architectural landmarks using only non-toxic, slightly wobbly gelatin cubes."
+  },
+  {
+    "id": 107,
+    "category": "Wildcards",
+    "prediction": "A prominent tech mogul starts a highly successful second business specializing in the ethical, non-toxic harvesting and polishing of antique doorknobs."
+  },
+  {
+    "id": 108,
+    "category": "Wildcards",
+    "prediction": "The world's largest paper airplane competition is unexpectedly won by a design that is simply a single sheet of paper gently rolled into a tube."
+  },
+  {
+    "id": 109,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide movement sees people politely leaving small, non-harmful, miniature paper origami cranes on the tops of public mailboxes."
+  },
+  {
+    "id": 110,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of an uncracked windshield."
+  },
+  {
+    "id": 111,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, brightly colored lint left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 112,
+    "category": "Wildcards",
+    "prediction": "The world's most sensitive scientific instrument unexpectedly registers a clear, non-threatening recording of a perfectly tuned ukulele being played very gently."
+  },
+  {
+    "id": 113,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide trend sees people publicly wearing brightly colored, non-toxic, oversized swimming goggles as a sign of non-specific clarity."
+  },
+  {
+    "id": 114,
+    "category": "Wildcards",
+    "prediction": "The entire water system of a major city accidentally dispenses lukewarm, mildly mint-flavored water for exactly three non-threatening hours."
+  },
+  {
+    "id": 115,
+    "category": "Wildcards",
+    "prediction": "A global trend starts where people politely leave small, non-harmful, perfectly polished pieces of smooth driftwood on the dashboards of strangers' cars."
+  },
+  {
+    "id": 116,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people trying to perfectly mimic the complex sound of a door being softly and thoroughly dusted."
+  },
+  {
+    "id": 117,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, peacefully spinning dreidel."
+  },
+  {
+    "id": 118,
+    "category": "Wildcards",
+    "prediction": "The world's largest collection of slightly used, non-toxic, brightly colored paper clips is unexpectedly stolen, then returned a day later, perfectly sorted by color gradient."
+  },
+  {
+    "id": 119,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of finding a perfectly sharpened pencil."
+  },
+  {
+    "id": 120,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, plastic beach toys left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 121,
+    "category": "Wildcards",
+    "prediction": "The entire audience of a major televised event spontaneously and simultaneously begins performing a perfectly synchronized, non-threatening mime routine about trying to open a jar."
+  },
+  {
+    "id": 122,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees people attempting to perfectly recreate famous pieces of pottery using only non-toxic, brightly colored modeling clay."
+  },
+  {
+    "id": 123,
+    "category": "Wildcards",
+    "prediction": "A prominent tech mogul starts a highly successful second business specializing in the ethical, non-toxic selection and display of common, beautifully shaped river stones."
+  },
+  {
+    "id": 124,
+    "category": "Wildcards",
+    "prediction": "The world's largest paper airplane competition is unexpectedly won by a design that is simply a single sheet of paper folded once, perfectly in half."
+  },
+  {
+    "id": 125,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide movement sees people politely leaving small, non-harmful, intricately folded paper hats on the heads of public statues."
+  },
+  {
+    "id": 126,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of an efficiently organized pantry."
+  },
+  {
+    "id": 127,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, discarded buttons left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 128,
+    "category": "Wildcards",
+    "prediction": "The entire water system of a major city accidentally dispenses lukewarm, mildly chamomile-scented water for exactly two non-threatening hours."
+  },
+  {
+    "id": 129,
+    "category": "Wildcards",
+    "prediction": "A global trend starts where people politely leave small, non-harmful, perfectly tied pieces of brightly colored ribbon on the branches of public trees."
+  },
+  {
+    "id": 130,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people trying to perfectly mimic the complex sound of a gentle stream flowing over perfectly smooth rocks."
+  },
+  {
+    "id": 131,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, peacefully floating cloud."
+  },
+  {
+    "id": 132,
+    "category": "Wildcards",
+    "prediction": "The world's largest collection of slightly used, non-toxic, brightly colored building blocks is unexpectedly stolen, then returned a day later, perfectly built into a model of the town."
+  },
+  {
+    "id": 133,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of a perfectly peeled hard-boiled egg."
+  },
+  {
+    "id": 134,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, small plastic animals left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 135,
+    "category": "Wildcards",
+    "prediction": "The entire audience of a major televised event spontaneously and simultaneously begins performing a perfectly synchronized, non-threatening whistling tune about friendship."
+  },
+  {
+    "id": 136,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees people attempting to perfectly recreate famous movie scenes using only non-toxic, brightly colored sugar cubes."
+  },
+  {
+    "id": 137,
+    "category": "Wildcards",
+    "prediction": "A prominent tech mogul starts a highly successful second business specializing in the ethical, non-toxic display and organization of antique keys."
+  },
+  {
+    "id": 138,
+    "category": "Wildcards",
+    "prediction": "The world's largest paper airplane competition is unexpectedly won by a design that is simply a single sheet of paper perfectly balanced on its edge."
+  },
+  {
+    "id": 139,
+    "category": "Wildcards",
+    "prediction": "A spontaneous, worldwide movement sees people politely leaving small, non-harmful, hand-stitched, slightly wobbly cloth stars on the seats of public transit."
+  },
+  {
+    "id": 140,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of a perfectly fitting lid on a plastic container."
+  },
+  {
+    "id": 141,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, small foam balls left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 142,
+    "category": "Wildcards",
+    "prediction": "The entire water system of a major city accidentally dispenses lukewarm, mildly lavender-scented water for exactly one non-threatening hour."
+  },
+  {
+    "id": 143,
+    "category": "Wildcards",
+    "prediction": "A global trend starts where people politely leave small, non-harmful, miniature clay sculptures of happy animals on the window ledges of strangers."
+  },
+  {
+    "id": 144,
+    "category": "Wildcards",
+    "prediction": "A new viral challenge involves people trying to perfectly mimic the complex sound of a squeaky, well-oiled wheel turning very slowly."
+  },
+  {
+    "id": 145,
+    "category": "Wildcards",
+    "prediction": "A massive, non-threatening drone fleet briefly appears over a major city and forms the shape of a giant, peacefully organized pile of laundry."
+  },
+  {
+    "id": 146,
+    "category": "Wildcards",
+    "prediction": "The world's largest collection of slightly used, non-toxic, brightly colored rubber bands is unexpectedly stolen, then returned a day later, perfectly woven into a giant net."
+  },
+  {
+    "id": 147,
+    "category": "Wildcards",
+    "prediction": "A new, globally recognized international holiday is established to celebrate the subtle joy of finding a comfortable, non-squeaky floorboard."
+  },
+  {
+    "id": 148,
+    "category": "Wildcards",
+    "prediction": "A mysterious atmospheric phenomenon causes all non-harmful, small plastic beads left outside to briefly hover and swirl in a mesmerizing, non-threatening spiral."
+  },
+  {
+    "id": 149,
+    "category": "Wildcards",
+    "prediction": "The entire audience of a major televised event spontaneously and simultaneously begins performing a perfectly synchronized, non-threatening humming tune about peaceful relaxation."
+  },
+  {
+    "id": 150,
+    "category": "Wildcards",
+    "prediction": "A new viral trend sees people attempting to perfectly recreate famous historical battle scenes using only non-toxic, brightly colored gummy worms."
+  }
+]

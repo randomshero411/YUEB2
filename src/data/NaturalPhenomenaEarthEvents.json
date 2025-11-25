@@ -1,0 +1,752 @@
+[
+  {
+    "id": 1,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A famously dormant volcano suddenly emits a massive, non-toxic plume of thick, pleasantly scented strawberry mist."
+  },
+  {
+    "id": 2,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare meteorological event causes rain to fall as highly carbonated, non-alcoholic sparkling water across an entire state."
+  },
+  {
+    "id": 3,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common earthworms in one hemisphere briefly emerges to perform a perfectly synchronized, harmless ground dance."
+  },
+  {
+    "id": 4,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening earthquake is immediately followed by a brief, gentle shower of colorful, non-toxic paper confetti."
+  },
+  {
+    "id": 5,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The largest solar flare in decades briefly causes all the world's streetlights to flash perfectly in the rhythm of a popular 1970s song."
+  },
+  {
+    "id": 6,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare cloud formation appears over a major city that perfectly resembles a giant, calm, contented badger napping."
+  },
+  {
+    "id": 7,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-toxic bloom of phosphorescent plankton briefly causes the Atlantic Ocean to glow a mesmerizing, iridescent turquoise."
+  },
+  {
+    "id": 8,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's magnetic field briefly and harmlessly shifts, causing all compass needles to point directly toward the nearest slice of pie."
+  },
+  {
+    "id": 9,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A flock of migratory birds unexpectedly changes its flight path to draw a giant, perfect, non-threatening heart shape in the sky."
+  },
+  {
+    "id": 10,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A newly discovered species of deep-sea jellyfish is found to flash its light exclusively in the complex rhythm of a samba beat."
+  },
+  {
+    "id": 11,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening swarm of brightly colored, harmless butterflies descends upon a major city, briefly covering all surfaces."
+  },
+  {
+    "id": 12,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "An ancient geyser that has been dormant for 500 years suddenly erupts with a massive, continuous spray of lukewarm, non-toxic lemonade."
+  },
+  {
+    "id": 13,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all snowflakes in one region to fall in the shape of miniature, non-toxic plastic ducks."
+  },
+  {
+    "id": 14,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized snoring."
+  },
+  {
+    "id": 15,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A pod of whales near a major coastline unexpectedly performs a perfectly choreographed, non-threatening, synchronized water ballet."
+  },
+  {
+    "id": 16,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening ice formation breaks off an arctic glacier and is perfectly shaped like a giant, peaceful teddy bear."
+  },
+  {
+    "id": 17,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare double rainbow appears that is clearly colored in shades of black and white, startling observers."
+  },
+  {
+    "id": 18,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A localized environmental anomaly causes all trees in a small forest to simultaneously bloom with bright, blue, edible flowers."
+  },
+  {
+    "id": 19,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, non-threatening burst of aurora borealis is visible worldwide and appears to briefly resemble a giant, smiling cartoon face."
+  },
+  {
+    "id": 20,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various pasta noodles."
+  },
+  {
+    "id": 21,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed chocolate sprinkles."
+  },
+  {
+    "id": 22,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A major tectonic shift causes a small, uninhabited island to rise from the ocean that is perfectly shaped like a giant, comfortable chair."
+  },
+  {
+    "id": 23,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The most famous desert in the world unexpectedly experiences a flash bloom of flowers that only emit a calming, lavender scent."
+  },
+  {
+    "id": 24,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar storm causes all digital photos taken worldwide for one hour to display a tiny, non-harmful digital mustache on every face."
+  },
+  {
+    "id": 25,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A flock of rare, non-threatening birds is observed building a massive nest entirely out of miniature, colorful rubber bands."
+  },
+  {
+    "id": 26,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A newly discovered phenomenon causes certain river rocks to emit a faint, non-harmful, musical humming sound when wet."
+  },
+  {
+    "id": 27,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive migration of land tortoises is observed moving in a perfectly straight, synchronized line toward a single, large patch of clover."
+  },
+  {
+    "id": 28,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's atmosphere briefly and harmlessly refracts light, causing all shadows worldwide to appear in a shocking, vibrant pink."
+  },
+  {
+    "id": 29,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A major volcano unexpectedly erupts with a slow-moving, non-toxic flow of thick, shimmering, slightly chewy taffy."
+  },
+  {
+    "id": 30,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare, non-toxic atmospheric phenomenon causes all small plastic objects left outside to briefly float exactly two inches above the ground."
+  },
+  {
+    "id": 31,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A large forest of trees is discovered that, when the wind blows, naturally produces the sound of a perfectly tuned ukulele."
+  },
+  {
+    "id": 32,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, non-threatening flash of light causes all dogs in a single hemisphere to simultaneously let out a short, polite, single bark."
+  },
+  {
+    "id": 33,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive underground cavern is discovered that, when explored, smells intensely and pleasantly of fresh popcorn."
+  },
+  {
+    "id": 34,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The world’s largest recorded hailstorm is entirely composed of perfectly spherical, non-toxic, non-melting cubes of fruit gelatin."
+  },
+  {
+    "id": 35,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, multicolored glass beads."
+  },
+  {
+    "id": 36,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new species of glow-in-the-dark mushroom is discovered that only illuminates in the pattern of a famous historical dance routine."
+  },
+  {
+    "id": 37,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored rubber duckies in bathtubs worldwide to briefly perform a synchronized wobble."
+  },
+  {
+    "id": 38,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The largest recorded aggregation of marine life involves millions of tiny, non-threatening shrimp forming the shape of a giant, smiling face."
+  },
+  {
+    "id": 39,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic surfaces in a major city to briefly smell strongly of spearmint."
+  },
+  {
+    "id": 40,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare geological phenomenon causes a massive beach area to be entirely covered in perfectly polished, non-toxic, colorful glass pebbles."
+  },
+  {
+    "id": 41,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire lake to turn a startling, but beautiful, shade of vibrant coral."
+  },
+  {
+    "id": 42,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The quiet purring of a single, highly contented house cat is unexpectedly picked up by a seismic monitoring station 50 miles away."
+  },
+  {
+    "id": 43,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, silvery dust into the atmosphere."
+  },
+  {
+    "id": 44,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric wave causes all non-harmful bubbles (soap, soda, etc.) to briefly float horizontally instead of vertically."
+  },
+  {
+    "id": 45,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive flock of migrating geese is observed flying in a perfect, continuous, non-threatening circle for a full 24 hours."
+  },
+  {
+    "id": 46,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A deep-sea thermal vent is discovered that consistently emits not steam, but a gentle, highly localized cloud of lukewarm cocoa vapor."
+  },
+  {
+    "id": 47,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The world’s most famous waterfall briefly and harmlessly changes its flow to a cascade of perfectly smooth, miniature glass spheres."
+  },
+  {
+    "id": 48,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare celestial alignment causes all shadows worldwide to subtly and non-threateningly shimmer with iridescence for one hour."
+  },
+  {
+    "id": 49,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening, coordinated flight of millions of tiny, non-biting flying insects briefly forms a giant, legible 'Hello' in the sky."
+  },
+  {
+    "id": 50,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A mysterious atmospheric phenomenon causes all outdoor clothing left hanging on a line to become perfectly and quickly folded."
+  },
+  {
+    "id": 51,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare type of non-threatening, luminous dust falls in a desert region, causing the entire landscape to glow a gentle, warm yellow."
+  },
+  {
+    "id": 52,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A spontaneous, massive bloom of tiny, non-toxic white mushrooms covers a small town, making the area look like a miniature fantasy landscape."
+  },
+  {
+    "id": 53,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening seismic event causes all the bells in a major city to briefly chime perfectly in the key of C major."
+  },
+  {
+    "id": 54,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all passing clouds to briefly reflect a perfectly inverted image of the ground below."
+  },
+  {
+    "id": 55,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A species of tiny, non-threatening desert beetle is discovered that can perfectly mimic the sound of a well-tuned violin."
+  },
+  {
+    "id": 56,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new, non-harmful volcanic gas is emitted that briefly gives all local wildlife a soft, slightly pink glow."
+  },
+  {
+    "id": 57,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive gathering of sea otters near a major harbor is observed to be peacefully holding hands in a perfect, continuous, non-threatening circle."
+  },
+  {
+    "id": 58,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar storm causes all analog wristwatches worldwide to briefly and simultaneously stop at exactly 11:11."
+  },
+  {
+    "id": 59,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The world’s largest desert dune unexpectedly and harmlessly turns a smooth, vibrant shade of deep teal for a single afternoon."
+  },
+  {
+    "id": 60,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare meteorological phenomenon causes the sound of all thunder to be temporarily replaced by the gentle, non-threatening sound of someone softly giggling."
+  },
+  {
+    "id": 61,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new species of harmless, colorful frog is discovered that can instantly change its color to perfectly match any common shade of blue."
+  },
+  {
+    "id": 62,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A localized environmental anomaly causes all puddles in a park to briefly shimmer with a non-toxic, pearlescent glow."
+  },
+  {
+    "id": 63,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening school of fish near a coastline forms the shape of a giant, peacefully sleeping cat."
+  },
+  {
+    "id": 64,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all shadows cast by large trees to appear in the shape of giant, peaceful cartoon hedgehogs."
+  },
+  {
+    "id": 65,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening seismic event causes all outdoor wind chimes in a single region to play a complex, harmonious melody simultaneously."
+  },
+  {
+    "id": 66,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all printed advertisements worldwide to briefly smell strongly of fresh vanilla."
+  },
+  {
+    "id": 67,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed miniature plastic cranes."
+  },
+  {
+    "id": 68,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's magnetic field briefly shifts, causing all mobile phones worldwide to temporarily display a calming, blue screen saver of a peaceful cloud."
+  },
+  {
+    "id": 69,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A flock of local birds is observed building a massive, intricate nest entirely out of miniature, colorful novelty buttons."
+  },
+  {
+    "id": 70,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new, non-harmful volcanic gas is emitted that briefly gives all local human hair a soft, temporary, purple tint."
+  },
+  {
+    "id": 71,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all overhead drones in a single region to briefly and harmlessly hover in a perfectly still, synchronized pyramid formation."
+  },
+  {
+    "id": 72,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening ice formation breaks off an arctic glacier and is perfectly shaped like a giant, non-toxic garden gnome."
+  },
+  {
+    "id": 73,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare, non-toxic weather pattern causes localized 'rain' consisting entirely of tiny, perfectly formed, non-melting cubes of brightly colored, sugar-free jelly."
+  },
+  {
+    "id": 74,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's crust briefly and harmlessly contracts, causing all trees worldwide to shed a single, perfectly spherical, iridescent leaf."
+  },
+  {
+    "id": 75,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening swarm of harmless, non-biting ladybugs descends upon a major park, briefly forming the shape of a giant bow tie."
+  },
+  {
+    "id": 76,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire reservoir to turn a startling, but beautiful, shade of calming lavender."
+  },
+  {
+    "id": 77,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening seismic event causes all nearby grandfather clocks to briefly chime perfectly in the rhythm of a sea shanty."
+  },
+  {
+    "id": 78,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The world’s largest desert dune unexpectedly and harmlessly turns a smooth, vibrant shade of electric lime green for a single day."
+  },
+  {
+    "id": 79,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar storm causes all television screens worldwide to briefly display a single, peaceful, high-resolution image of a sleeping puppy."
+  },
+  {
+    "id": 80,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various historical hats."
+  },
+  {
+    "id": 81,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric wave causes all non-harmful soap bubbles released outdoors to briefly emit a faint, high-pitched, pleasant whistling sound."
+  },
+  {
+    "id": 82,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common squirrels in one hemisphere briefly engages in a perfectly synchronized, harmless tree-climbing routine."
+  },
+  {
+    "id": 83,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A famously cold river unexpectedly and harmlessly changes its water temperature to precisely $75^{\circ} \text{F}$ for a single afternoon."
+  },
+  {
+    "id": 84,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, non-threatening swarm of luminous fireflies descends upon a major park, briefly illuminating the area in the exact pattern of a famous piece of music."
+  },
+  {
+    "id": 85,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening seismic event causes all unanchored decorative pillows in houses worldwide to briefly and gently bounce once."
+  },
+  {
+    "id": 86,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new, non-harmful volcanic gas is emitted that briefly makes all local non-metal objects feel slightly warmer to the touch."
+  },
+  {
+    "id": 87,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all small clouds in a single region to briefly and harmlessly resemble miniature, perfectly formed top hats."
+  },
+  {
+    "id": 88,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The most remote, isolated hot spring on Earth unexpectedly and harmlessly begins bubbling with a stream of perfectly carbonated, plain seltzer water."
+  },
+  {
+    "id": 89,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all public fountains worldwide to briefly dispense water that smells strongly of fresh lilac."
+  },
+  {
+    "id": 90,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive flock of storks is observed flying in a perfect, continuous, non-threatening spiral formation for an entire day."
+  },
+  {
+    "id": 91,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried basil leaves."
+  },
+  {
+    "id": 92,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized whistling."
+  },
+  {
+    "id": 93,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, orange-scented mist into the atmosphere."
+  },
+  {
+    "id": 94,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all human voices in a small valley to briefly sound perfectly pitched and melodious."
+  },
+  {
+    "id": 95,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire pond to turn a startling, but beautiful, shade of calming jade green."
+  },
+  {
+    "id": 96,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The world’s largest tide pool is discovered to contain a non-threatening, thriving ecosystem of miniature sea creatures that only swim in square patterns."
+  },
+  {
+    "id": 97,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all hanging potted plants in a single region to briefly and gently swing in a perfect, synchronized arc."
+  },
+  {
+    "id": 98,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare cloud formation appears over a major mountain range that perfectly resembles a giant, peaceful, slightly wobbly stack of pancakes."
+  },
+  {
+    "id": 99,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all non-harmful electronic doorbells worldwide to briefly play the tune of a simple nursery rhyme."
+  },
+  {
+    "id": 100,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive migration of hedgehogs is observed moving in a perfect, continuous, non-threatening line toward a single, large patch of raspberries."
+  },
+  {
+    "id": 101,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A new species of harmless, colorful spider is discovered that only weaves webs in the shape of complex, non-threatening geometric formulas."
+  },
+  {
+    "id": 102,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried pasta bows."
+  },
+  {
+    "id": 103,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized banjo playing."
+  },
+  {
+    "id": 104,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, bubblegum-scented mist into the atmosphere."
+  },
+  {
+    "id": 105,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all overhead balloons in a single region to briefly and harmlessly resemble miniature, perfectly formed paper swans."
+  },
+  {
+    "id": 106,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire bay to turn a startling, but beautiful, shade of calming coral pink."
+  },
+  {
+    "id": 107,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common butterflies in one hemisphere briefly engages in a perfectly synchronized, harmless aerial choreography."
+  },
+  {
+    "id": 108,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored soup bowls in a single region to briefly and gently spin once, perfectly balancing their contents."
+  },
+  {
+    "id": 109,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic sculptures worldwide to briefly emit a faint, high-pitched, pleasant singing sound."
+  },
+  {
+    "id": 110,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various garden tools."
+  },
+  {
+    "id": 111,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, non-melting cubes of brightly colored, sugar-free jelly."
+  },
+  {
+    "id": 112,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized finger snapping."
+  },
+  {
+    "id": 113,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, cotton candy-scented mist into the atmosphere."
+  },
+  {
+    "id": 114,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all outdoor shadows worldwide to briefly change their shape to resemble a giant, peaceful rubber ducky."
+  },
+  {
+    "id": 115,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire river to turn a startling, but beautiful, shade of calming tangerine."
+  },
+  {
+    "id": 116,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common houseflies in one hemisphere briefly engages in a perfectly synchronized, harmless, aerial march."
+  },
+  {
+    "id": 117,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored teacups in a single region to briefly and gently rock back and forth in a perfect, synchronized rhythm."
+  },
+  {
+    "id": 118,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic spoons worldwide to briefly emit a faint, high-pitched, pleasant bell-like chime."
+  },
+  {
+    "id": 119,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various breakfast foods."
+  },
+  {
+    "id": 120,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried thyme leaves."
+  },
+  {
+    "id": 121,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized accordion playing."
+  },
+  {
+    "id": 122,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, freshly cut grass-scented mist into the atmosphere."
+  },
+  {
+    "id": 123,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all small ponds in a single region to briefly reflect a perfectly inverted image of a peaceful cloud formation."
+  },
+  {
+    "id": 124,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire small lake to turn a startling, but beautiful, shade of calming pale yellow."
+  },
+  {
+    "id": 125,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common ladybugs in one hemisphere briefly engages in a perfectly synchronized, harmless, slow-motion flight."
+  },
+  {
+    "id": 126,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored house plants in a single region to briefly and gently nod their leaves once."
+  },
+  {
+    "id": 127,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic staplers worldwide to briefly emit a faint, high-pitched, pleasant xylophone sound."
+  },
+  {
+    "id": 128,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various musical instruments."
+  },
+  {
+    "id": 129,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried mint leaves."
+  },
+  {
+    "id": 130,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized kazoo playing."
+  },
+  {
+    "id": 131,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, clean linen-scented mist into the atmosphere."
+  },
+  {
+    "id": 132,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all overhead streetlights in a single region to briefly and harmlessly flash in a perfectly synchronized spiral."
+  },
+  {
+    "id": 133,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire coastal area to turn a startling, but beautiful, shade of calming powder blue."
+  },
+  {
+    "id": 134,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common dragonflies in one hemisphere briefly engages in a perfectly synchronized, harmless, non-threatening dance routine."
+  },
+  {
+    "id": 135,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored stacks of books in a single region to briefly and gently shift one millimeter to the left."
+  },
+  {
+    "id": 136,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic door handles worldwide to briefly emit a faint, high-pitched, pleasant mandolin sound."
+  },
+  {
+    "id": 137,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various garden gnomes."
+  },
+  {
+    "id": 138,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried cilantro leaves."
+  },
+  {
+    "id": 139,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized mouth trumpeting."
+  },
+  {
+    "id": 140,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, bubble bath-scented mist into the atmosphere."
+  },
+  {
+    "id": 141,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all overhead kites in a single region to briefly and harmlessly hover in a perfectly still, synchronized V-formation."
+  },
+  {
+    "id": 142,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A sudden, harmless bloom of algae causes an entire bay to turn a startling, but beautiful, shade of calming violet."
+  },
+  {
+    "id": 143,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The entire population of common goldfish in one hemisphere briefly engages in a perfectly synchronized, harmless underwater ballet."
+  },
+  {
+    "id": 144,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening seismic event causes all unanchored coffee mugs in a single region to briefly and gently clink together once."
+  },
+  {
+    "id": 145,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A non-threatening solar anomaly causes all metallic belt buckles worldwide to briefly emit a faint, high-pitched, pleasant triangle sound."
+  },
+  {
+    "id": 146,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A massive, deep-sea exploration finds a non-threatening, thriving ecosystem of plants that only grow in the shape of various office supplies."
+  },
+  {
+    "id": 147,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare weather pattern causes brief, localized 'rain' consisting entirely of tiny, non-toxic, perfectly formed, dried rosemary leaves."
+  },
+  {
+    "id": 148,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "The Earth's ambient background noise unexpectedly and briefly switches to the sound of gentle, non-threatening, synchronized beatboxing."
+  },
+  {
+    "id": 149,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A minor, non-threatening volcanic eruption sprays a massive, harmless cloud of shimmering, non-toxic, bubblegum-scented mist into the atmosphere."
+  },
+  {
+    "id": 150,
+    "category": "Natural Phenomena & Earth Events",
+    "prediction": "A rare atmospheric event causes all outdoor flags in a single region to briefly and harmlessly resemble miniature, perfectly formed paper fans."
+  }
+]
